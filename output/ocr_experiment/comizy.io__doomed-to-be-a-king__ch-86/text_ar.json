@@ -1,0 +1,1296 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "86",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter86:Whatthe Hell DoYou Want? ASSISTANTS:MENG XIAOSHAN/A2-X/LINGZAI ADAPTEDFROMTHENOVELOF THESAME TITLE",
+          "confidence": 0.945,
+          "text_ar": "الفصل 86: بحق الجحيم، ماذا تريدين؟ المساعدون: مينغ شياوشان / A2-X / لينغزاي مقتبس من الرواية التي تحمل نفس الاسم"
+        },
+        {
+          "text": "CHOPPER!",
+          "confidence": 0.996,
+          "text_ar": "ساطور!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "GOD!",
+          "confidence": 0.978,
+          "text_ar": "يا إلهي!"
+        },
+        {
+          "text": "STOP,SHISHI!",
+          "confidence": 0.988,
+          "text_ar": "توقفي، يا شيشي!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.953,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "OH, NO!",
+          "confidence": 0.951,
+          "text_ar": "أوه، لا!"
+        },
+        {
+          "text": "WHAT'S GOING ON?!",
+          "confidence": 0.975,
+          "text_ar": "ما الذي يجري هنا؟!"
+        },
+        {
+          "text": "I KNEW IT...",
+          "confidence": 0.919,
+          "text_ar": "كنت أعلم..."
+        },
+        {
+          "text": "TWO OPPONENTS..",
+          "confidence": 0.937,
+          "text_ar": "خصمان..."
+        },
+        {
+          "text": "WELL,GET USED TO IT...",
+          "confidence": 0.924,
+          "text_ar": "حسناً، اعتادوا على الأمر..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "WHAT?!",
+          "confidence": 0.986,
+          "text_ar": "ماذا?!"
+        },
+        {
+          "text": "SISTER SHISHI?!",
+          "confidence": 0.987,
+          "text_ar": "الأخت شيشي؟!"
+        },
+        {
+          "text": "WHAT'S THIS STYLE?I'VE NEVERSEEN THIS BEFORE.",
+          "confidence": 0.966,
+          "text_ar": "ما هذا الأسلوب؟ لم أره من قبل."
+        },
+        {
+          "text": "MR.SU.",
+          "confidence": 0.982,
+          "text_ar": "السيد سو."
+        },
+        {
+          "text": "ANOTHER HARD-ASS TRUMP",
+          "confidence": 0.986,
+          "text_ar": "ورقة رابحة أخرى صعبة المراس"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "CARD?!",
+          "confidence": 0.988,
+          "text_ar": "وارقة رابحة؟!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.971,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "CLAP",
+          "confidence": 0.971,
+          "text_ar": "تصفيق"
+        },
+        {
+          "text": "MAY IUSE",
+          "confidence": 0.933,
+          "text_ar": "هل لي أن أستخدم"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "YOUR HERBAL GARDEN?",
+          "confidence": 0.947,
+          "text_ar": "حديقة الأعشاب الخاصة بك؟"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.966,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "EXCUSE ME?",
+          "confidence": 0.951,
+          "text_ar": "عذراً؟"
+        },
+        {
+          "text": "- WHAT ARE THEY YELLING ABOUT?",
+          "confidence": 0.436,
+          "text_ar": "- عما يصرخون؟"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "I NEED TO MAKE AN ICE LOTUS PILL FOR MY TEACHER.MAY I GROW ANICE LOTUS IN YOUR GARDEN?",
+          "confidence": 0.918,
+          "text_ar": "أحتاج لصنع حبة اللوتس الجليدي لمعلمي. هل يمكنني زرع لوتس جليدي في حديقتك؟"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "PLEASE...WHY ARE YOU HOLDING A CHOPPER?",
+          "confidence": 0.941,
+          "text_ar": "رجاءً... لماذا تمسكين بساطور؟"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "OH, UM...SURE.",
+          "confidence": 0.871,
+          "text_ar": "أوه، أم... بالطبع."
+        },
+        {
+          "text": "I, UH, WAS GONNA SHARPEN IT. UM...YOU SEE, THE WEATHER IS NICE TODAY.",
+          "confidence": 0.841,
+          "text_ar": "أنا، أم، كنت أخطط لشحذه. أم... كما ترين، الطقس جميل اليوم."
+        },
+        {
+          "text": "THE AGRICULTURE IS IMPORTANT IN THEKING MOUNTAIN,SO I TAKE THE CHOPPER WHEREVER IGO. HOWDEDICATEDIAM!",
+          "confidence": 0.929,
+          "text_ar": "الزراعة مهمة في جبل الملك، لذا أخذ الساطور أينما ذهبت. كم أنا تفانٍ!"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "aWEBNOVEL h",
+          "confidence": 0.27,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "OK, SO MUCH FOR THE EXPLANATIONS. DO YOU HAVE THE SEED?",
+          "confidence": 0.941,
+          "text_ar": "حسناً، يكفي هذا القدر من التوضيحات. هل تمتلكين البذرة؟"
+        },
+        {
+          "text": "I TOOK THE CHOPPEROUT FROMEXPERIENCE AND BYINSTINCT. SHE NEEDS MY HELP.I CAN'T HIT OR SCOLD HER.",
+          "confidence": 0.919,
+          "text_ar": "أخرجت الساطور بدافع الخبرة والغريزة. إنها تحتاج لمساعدتي. لا يمكنني ضربها أو توبيخها."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "SOEMBARRASSING! I'M NOT AFRAID OF HER!ISWEAR!",
+          "confidence": 0.903,
+          "text_ar": "يا للإحراج! أنا لست خائفاً منها! أقسم!"
+        },
+        {
+          "text": "HERE...",
+          "confidence": 0.973,
+          "text_ar": "تفضلي..."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "ISN'T IT YOUR NECKLACE?",
+          "confidence": 0.975,
+          "text_ar": "أليست هذه قلادتك؟"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.922,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "YES.IT'S MADE OF AQUAMARINE, WHICHIS CHI-PROOF, AIR-PROOF, WATER-PROOF,AND FIRE-PROOF.",
+          "confidence": 0.953,
+          "text_ar": "نجل. إنها مصنوعة من الزبرجد، وهي مقاومة لتشِي، ومقاومة للهواء، ومقاومة للماء، ومقاومة للنار."
+        },
+        {
+          "text": "AND THE BEST QUALITYICE CORE SEALEDANDFROZE THESEED.LET ME UNSEALIT...",
+          "confidence": 0.923,
+          "text_ar": "وأفضل قلب جليدي بجودة عالية قام بختم وتجميد البذرة. دعيني أفعل الختم..."
+        },
+        {
+          "text": "SO COMPLICATED? WHATLEVEL IS THIS...",
+          "confidence": 0.922,
+          "text_ar": "أمر معقد هكذا؟ ما هو مستوى هذا..."
+        },
+        {
+          "text": "ICE LOTUS SEED,ALV.7 MAGIC MEDICINE",
+          "confidence": 0.964,
+          "text_ar": "بذرة لوتس جليدي، دواء سحري مستوى 7"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "DETECTED!",
+          "confidence": 0.992,
+          "text_ar": "تم الكشف عنها!"
+        },
+        {
+          "text": "CONDITION, ENDURANCE, SPEED,STRENGTH, CHI CEILING,IQ, +7RESPECTIVELY!",
+          "confidence": 0.962,
+          "text_ar": "الحالة، التحمل، السرعة، القوة، سقف التشِي، الذكاء، +7 على التوالي!"
+        },
+        {
+          "text": "ALL THE PARAMETERS ARE SET.THE HOST IS READY TO GET TO THE HIGHER LEVEL OF THE CAPTION...",
+          "confidence": 0.939,
+          "text_ar": "تم ضبط جميع المعايير. المضيف مستعد للوصول إلى المستوى الأعلى من التسميات التوضيحية..."
+        },
+        {
+          "text": "OH MY...",
+          "confidence": 0.934,
+          "text_ar": "يا إلهي..."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "AT ANY TIME! ALL THINGS THAT YOU HAVE FORGOTTEN ARE BACK NOW.",
+          "confidence": 0.93,
+          "text_ar": "في أي وقت! كل الأشياء التي نسيتها عادت الآن."
+        },
+        {
+          "text": "WEB",
+          "confidence": 0.977,
+          "text_ar": "شبكة"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "GOD?!",
+          "confidence": 0.982,
+          "text_ar": "يا إلهي؟!"
+        },
+        {
+          "text": "THE SEED OF ICE LOTUS, A LV.7 MAGIC MEDICINE!",
+          "confidence": 0.921,
+          "text_ar": "بذرة اللوتس الجليدي، دواء سحري بمستوى 7!"
+        },
+        {
+          "text": "HOWPOWERFUL ITIS! I COULDN'T PROGRESS JUSTBECAUSEI FORGOT TOTAKELENG SHISHI IN,WHICH KEPT DISTRACTINGME",
+          "confidence": 0.951,
+          "text_ar": "كم هي قوية! لم أستطيع التقدم فقط لأنني نسيت إدخال لينغ شيشي، مما جعلني مشتتاً"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "BUITHER SEED SEEMSTOHAVE SOLVEDALL THE PROBLEMS.",
+          "confidence": 0.918,
+          "text_ar": "لكن يبدو أن بذرتها قد حلت جميع المشاكل."
+        },
+        {
+          "text": "SHE'SJUST THE KEY FIGURE IN ALL OF THIS, ISN'T SHE?",
+          "confidence": 0.93,
+          "text_ar": "إنها الشخصية الرئيسية في كل هذا، أليس كذلك؟"
+        },
+        {
+          "text": "IS SHE STUCK WITH ME? THAT'S NOT GOOD...",
+          "confidence": 0.924,
+          "text_ar": "هل علقت معي؟ هذا ليس جيداً..."
+        },
+        {
+          "text": "MR.SU?",
+          "confidence": 0.986,
+          "text_ar": "السيد سو؟"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "MR. SU?",
+          "confidence": 0.918,
+          "text_ar": "السيد سو؟"
+        },
+        {
+          "text": "OOPS~",
+          "confidence": 0.893,
+          "text_ar": "عفواً~"
+        },
+        {
+          "text": "EBNOVEL",
+          "confidence": 0.989,
+          "text_ar": "رواية"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "SORRY.I WAS INTRIGUED.I'VE NEVER SEEN A LV.7 MAGICMEDICINE.",
+          "confidence": 0.958,
+          "text_ar": "عذراً. لقد كنت مندهشاً. لم أكن أرى دواء سحرياً بمستوى 7 من قبل."
+        },
+        {
+          "text": "OH, I THOUGHT YOU WERE GONNA TAKE BACK YOUR WORDS",
+          "confidence": 0.929,
+          "text_ar": "أوه، ظننت أنك ستتراجع عن كلامك"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "ORTAKEAWAYMY SEED.IALMOST PULLED OUT MY SWORD...",
+          "confidence": 0.934,
+          "text_ar": "أو تأخذ بذرتي. كدت أن أستل سيفي..."
+        },
+        {
+          "text": "SEEDS AT THIS LEVEL MUST BE PLANTED IN A HIGH-END HERBAL GARDEN,AND PROTECTED BY HERB CLOUDS..",
+          "confidence": 0.911,
+          "text_ar": "البذور في هذا المستوى يجب أن تُزرع في حديقة أعشاب راقية، وتحميها سحب الأعشاب..."
+        },
+        {
+          "text": "SO,YOU MUST BE AWARE THAT WE'RE WELL-EQUIPPED.",
+          "confidence": 0.939,
+          "text_ar": "لذا، يجب أن تكون على دراية بأننا مجهزون جيداً."
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "WHICH I'VE NEVER TOLD YOU BEFORE. HOW DID YOU KNOW THAT? IS THIS WHY YOU CAME BACK WITH ME? HUMMING",
+          "confidence": 0.912,
+          "text_ar": "الذي لم أخبرك به من قبل. كيف عرفت ذلك؟ هل هذا هو سبب عودتك معي؟ همهمة"
+        },
+        {
+          "text": "ONCE YOU GET EVERYTHING ON MY MOUNTAIN, YOU CAN CALL SHOTS HERE HENCEFORWARD?!",
+          "confidence": 0.93,
+          "text_ar": "بمجرد حصولك على كل شيء على جبلي، يمكنك إصدار الأوامر هنا من الآن فصاعداً؟!"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "I'M AFRAID THAT YOU OWE ME AN ANSWER, MISS LENG!",
+          "confidence": 0.941,
+          "text_ar": "أخشى أنك تدين لي بإجابة، الآنسة لينغ!"
+        },
+        {
+          "text": "BROTHER SU...",
+          "confidence": 0.953,
+          "text_ar": "الأخ سو..."
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.947,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "THIS IS WHAT HAPPENED.SINCE YOU CAME BACK...",
+          "confidence": 0.888,
+          "text_ar": "هذا ما حدث. منذ أن عُدت..."
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "HMM. YEAH...",
+          "confidence": 0.972,
+          "text_ar": "همم. نعم..."
+        },
+        {
+          "text": "SORRY THAT I MISUNDERSTOOD You...",
+          "confidence": 0.827,
+          "text_ar": "آسف لأنني إساءة فهمك..."
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 34,
+      "sentences": []
+    },
+    {
+      "page": 32,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "SHE WENT THIS FAR JUSTFOR HER TEACHER!SHE'S WEIRD,BUT NOT MY ENEMY.",
+          "confidence": 0.949,
+          "text_ar": "لقد ذهبت إلى هذا الحد لأجل معلمها! إنها غريبة، لكنها ليست عدوتي."
+        },
+        {
+          "text": "IT'S OK.I CAN UNDERSTAND...",
+          "confidence": 0.942,
+          "text_ar": "لا بأس. يمكنني أن أتفهم..."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "CONCERNING THAT HER SEED HAS HELPED ME ALOT,I'LL HELP HER.",
+          "confidence": 0.942,
+          "text_ar": "بما أن بذرتها قد ساعدتني كثيراً، فسأساعدها."
+        },
+        {
+          "text": "LING TIANYI, IT'S ALL YOURS!",
+          "confidence": 0.953,
+          "text_ar": "لينغ تياني، الأمر كله لك!"
+        },
+        {
+          "text": "YOU CAN UNDERSTAND? YOU'RE NOT MAD?",
+          "confidence": 0.916,
+          "text_ar": "يمكنك الفهم؟ أستلست غاضباً؟"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.974,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "A LITTLE. BUT I MISUNDERSTOOD YOU AS WELL. SO, I DON'T CARE ABOUT IT...",
+          "confidence": 0.914,
+          "text_ar": "قليلاً. لكنني أسأت فهمك أيضاً. لذا، لا أهتم بالأمر..."
+        },
+        {
+          "text": "I THINK WE'RE EVEN. PEOPLE ARE ALWAYS AFRAIDTHATSOMEONE MIGHT DO HARM TO WHAT HE VALUES.",
+          "confidence": 0.927,
+          "text_ar": "أعتقد أننا متعادلان. الناس دائماً ما يخافون من أن يلحق شخص ما الضرر بما يقدّرونه."
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "\"EVEN\"...ALLRIGHT. WHAT IF IT WERE SOMEONE ELSE INSTEAD OF ME?",
+          "confidence": 0.929,
+          "text_ar": "تعادل... حسنًا. ماذا لو كان شخصٌ آخر غيري؟"
+        },
+        {
+          "text": "MR. SU, SHE WANTS ALL THE CLOUDS AT HER SERVICE.BE THAT CASE, WE CAN'T SHORTEN THE GROWING PERIODS OF ALL THE OTHER HERBS.",
+          "confidence": 0.915,
+          "text_ar": "السيد سو، إنها تريد تسخير كل السحب لخدمتها. في هذه الحالة، لا يمكننا تقصير فترات نمو الأعشاب الأخرى."
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 40,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.92,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 41,
+      "sentences": [
+        {
+          "text": "WELL,I GUESS I WOULD KICK HIS ASS FIRST.",
+          "confidence": 0.94,
+          "text_ar": "حسنًا، أظن أنني كنت سألقنه درسًا أولًا."
+        },
+        {
+          "text": "AFTER ALL,I'M THE DIRECTOR OF THE ICE LOTUS PALACE. I HAVE TO KEEP SOME DIGNITY~",
+          "confidence": 0.935,
+          "text_ar": "فوق كل شيء، أنا مدير قصر لوتس الجليد. يجب أن أحتفظ ببعض الكرامة~"
+        },
+        {
+          "text": "EXCUSE ME?! I'M NEVER GONNA BE YOUR FRIEND!",
+          "confidence": 0.936,
+          "text_ar": "عفوًا؟! لن أكون صديقتك أبدًا!"
+        },
+        {
+          "text": "ISEE,FIST FIRST,AND REASON LAST.",
+          "confidence": 0.966,
+          "text_ar": "أرى، العنف أولًا، والمنطق أخيرًا."
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "DIDN'T YOU HEAR ME?! JUST GET IT DONE!",
+          "confidence": 0.945,
+          "text_ar": "ألم تسمعني؟! فقط نفّذ الأمر!"
+        },
+        {
+          "text": "lijs",
+          "confidence": 0.662,
+          "text_ar": ""
+        },
+        {
+          "text": "SHE'S A DISTINGUISHED GUEST.WHAT'S WRONG WITH YOU?!",
+          "confidence": 0.948,
+          "text_ar": "إنها ضيفة مميزة. ما خطبك أنتَ؟!"
+        },
+        {
+          "text": "WHAT?!",
+          "confidence": 0.99,
+          "text_ar": "ماذا?!"
+        },
+        {
+          "text": "IJUST WANT HER TOLEAVE AT ANY COST!",
+          "confidence": 0.918,
+          "text_ar": "أنا فقط أريدها أن ترحل بأي ثمن!"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "OK!OK!I'LLFINISH IT RIGHT AWAY!DON'T KICK MYWAIST, PLEASE!",
+          "confidence": 0.954,
+          "text_ar": "حسناً! حسناً! سأنهيه فوراً! أرجوك لا تركل خصري!"
+        },
+        {
+          "text": "LOWEBNOVEL",
+          "confidence": 0.891,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "BURY THE SEED FIRST..",
+          "confidence": 0.954,
+          "text_ar": "اغرس البذرة أولاً.."
+        },
+        {
+          "text": "WHAT HAPPENED TO MR. SU? DID I SAY ; SOMETHING WRONG?",
+          "confidence": 0.409,
+          "text_ar": "ما بال السيد سو؟ هل قلتُ شيئاً خاطئاً؟"
+        },
+        {
+          "text": "ALNG",
+          "confidence": 0.61,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "SO CAPRICIOUS HE IS...SOMETIMES THINGS ARE PRETTY HARD FOR US...",
+          "confidence": 0.899,
+          "text_ar": "كم هو متقلب المزاج... أحياناً تصبح الأمور صعبة للغاية بالنسبة لنا..."
+        },
+        {
+          "text": "SET THE CHI-GATHERING FORMATION,AND ACTIVATE IT.",
+          "confidence": 0.975,
+          "text_ar": "أقم تشكيل تجميع الطاقة، وفعّله."
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.972,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "GATHER ALL THE HERB CLOUDS HERE...",
+          "confidence": 0.924,
+          "text_ar": "اجمع كل سحب الأعشاب هنا..."
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 48,
+      "sentences": [
+        {
+          "text": "IMITATE THE ENVIRONMENT...",
+          "confidence": 0.905,
+          "text_ar": "حاكِ البيئة..."
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "ACCELERATE THE GROWTH!",
+          "confidence": 0.985,
+          "text_ar": "عجل بالنمو!"
+        },
+        {
+          "text": "IT'S ALL SET. WITH THE HELPOF THISENVIRONMENT AND EODMATION IT",
+          "confidence": 0.828,
+          "text_ar": "كل شيء جاهز. بمساعدة هذه البيئة والتشكيل،"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 51,
+      "sentences": [
+        {
+          "text": "WILL GROW 30 TIMES FASTER.",
+          "confidence": 0.977,
+          "text_ar": "ستنمو أسرع بثلاثين مرة."
+        },
+        {
+          "text": "BRILLIANT!",
+          "confidence": 0.997,
+          "text_ar": "رائع!"
+        },
+        {
+          "text": "IF EVERYTHING GOES WELL,THE ICE LOTUS WILL RIPENIN THREE YEARS.",
+          "confidence": 0.941,
+          "text_ar": "إذا سارت الأمور على ما يرام، سينضج لوتس الجليد خلال ثلاث سنوات."
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "REST ASSURED. NO ONE HAS ACCESS TO THIS GARDENBUT ME, XIAOXIAO,AND MR.SU.",
+          "confidence": 0.917,
+          "text_ar": "اطمئن. لا أحد يمكنه دخول هذه الحديقة سواي، شياو شياو، والسيد سو."
+        },
+        {
+          "text": "EVEN MR.DOG CAN'T GET IN HERE EITHER,SO...",
+          "confidence": 0.927,
+          "text_ar": "حتى السيد كلب لا يمكنه الدخول إلى هنا أيضاً، لذا..."
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 54,
+      "sentences": [
+        {
+          "text": "HOWEVER,THE HERBAL GARDENIS DEFENSELESS...",
+          "confidence": 0.963,
+          "text_ar": "مع ذلك، حديقة الأعشاب مكشوفة بلا دفاعات..."
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "THERE ARE SO MANY RULES ON THIS KING MOLNTAIN... --",
+          "confidence": 0.517,
+          "text_ar": "هناك الكثير من القواعد على هذا الجبل الملكي... --"
+        },
+        {
+          "text": "THANK YOU, MR. SU. I'LL HAVE TWO PACKS OF MAGIC STONES DELIVERED",
+          "confidence": 0.939,
+          "text_ar": "شكراً لك، السيد سو. سأجعلهم يوصلون حزمتين من الأحجار السحرية"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "EVERYMONTH.ONEISUSED FORGROWING THE LOTUS,AND THEOTHERCOMPENSATESFOR DELAYING THE GROWTHS OF YOUR HERBS.",
+          "confidence": 0.953,
+          "text_ar": "كل شهر. واحدة تُستخدَم لإنبات اللوتس، والأخرى تعويضاً عن تأخير نمو أعشابك."
+        },
+        {
+          "text": "IF YOUNEED ANYTHING,JUST TELL ME.",
+          "confidence": 0.953,
+          "text_ar": "إذا احتجت إلى أي شيء، فقط أخبرني."
+        },
+        {
+          "text": "OK, DEAL.",
+          "confidence": 0.919,
+          "text_ar": "حسناً، اتفقنا."
+        },
+        {
+          "text": "WOW,SHE DOESHAVESOME MANNERS.INEVER SAW THISIN HER.",
+          "confidence": 0.921,
+          "text_ar": "يا للهول، إنها تمتلك بعض الأخلاق حقاً. لم ألاحظ هذا فيها من قبل."
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "ONE MORE QUESTION...",
+          "confidence": 0.964,
+          "text_ar": "سؤال آخر..."
+        },
+        {
+          "text": "YOUKNEWABOUT THE HERBAL GARDEN AFTER YOU HAD COME HERE,BUT I STILL CAN'T FIGURE OUT WHY YOU MUST COME WITH ME.",
+          "confidence": 0.92,
+          "text_ar": "لقد عرفتَ بشأن حديقة الأعشاب بعد مجيئك إلى هنا، لكني ما زلت لا أستطيع معرفة سبب إصرارك على المجيء معي."
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "image_id": 60,
+      "sentences": [
+        {
+          "text": "DOES IT MATTER? YOU WANNA GET RID OF ME SO BADLY?",
+          "confidence": 0.914,
+          "text_ar": "أيهمني الأمر؟ أترغب في التخلص مني إلى هذه الدرجة؟"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 61,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.96,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "HUH HUH HUH. THAT'S NOT TRUE.I STILL HAVE TO ISOLATE MYSELF AND PRACTICE SKILLS ALONE. BEFORE THAT,I'D LIKE TO MAKE SURE THAT EVERYTHING'SSETTLED.",
+          "confidence": 0.92,
+          "text_ar": "هه هه هه. ليس الأمر هكذا. لا يزال يتعين عليّ الاعتكاف وممارسة مهاراتي بمفردي. قبل ذلك، أود التأكد من أن كل شيء قد تم تسويته."
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "image_id": 63,
+      "sentences": [
+        {
+          "text": "ISN'T THAT OBVIOUS? WHO KNOWS WHAT YOU'RE GONNA DO AROUND HERE!",
+          "confidence": 0.927,
+          "text_ar": "أليس ذلك واضحاً؟ من يدري ماذا ستفعل هنا!و"
+        },
+        {
+          "text": "AND YOU TWO, MASTER ZHAOSENT YOU, RIGHT? HE HAD SOMETHINGTO TELL ME?",
+          "confidence": 0.916,
+          "text_ar": "وأنتما الاثنين، المعلم تشاو أرسلتكما، أليس كذلك؟ هل كان لديه ما يخبرني به؟"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "image_id": 64,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.972,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 65,
+      "sentences": [
+        {
+          "text": "THAT CAN WAIT. YOU GUYS MAY WANT TO WORK OUT YOUR PROBLEMS FIRST.",
+          "confidence": 0.958,
+          "text_ar": "يمكن لهذا الانتظار. ربما ترغبون أنتما الاثنين في تسوية مشاكلكم أولاً."
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "WELL,THERE IS SOMETHING THAT HAS TO BE DONE...",
+          "confidence": 0.926,
+          "text_ar": "حسناً، هناك شيء يجب القيام به..."
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "image_id": 67,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.934,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "image_id": 68,
+      "sentences": [
+        {
+          "text": "WHICH IS?",
+          "confidence": 0.95,
+          "text_ar": "وما هو؟"
+        },
+        {
+          "text": "SHE'S SO DEDICATED TO FINDING THE MEDICINEFOR HER TEACHER.IF SHE NEEDSAHAND,JUST GIVE HER WHAT SHE WANTS!",
+          "confidence": 0.935,
+          "text_ar": "إنها مكرسة جداً لإيجاد الدواء لمعلمها. إن احتجت إلى يد العون، فامنحها ما تريد!"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "image_id": 69,
+      "sentences": [
+        {
+          "text": "TO KEEP MY PROMISE.",
+          "confidence": 0.956,
+          "text_ar": "لأفي بوعدي."
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "WHAT PROMISE? IS IT ABOUT ME, OR THE KING MOUNTAIN?",
+          "confidence": 0.951,
+          "text_ar": "أي وعد؟ أهو بخصوصي، أم بخصوص الجبل الملكي؟"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.937,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "image_id": 71,
+      "sentences": [
+        {
+          "text": "THE PROMISE IS...",
+          "confidence": 0.968,
+          "text_ar": "الوعد هو..."
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "image_id": 72,
+      "sentences": [
+        {
+          "text": "I'M GONNA KILL YOU.",
+          "confidence": 0.946,
+          "text_ar": "سأقتلك."
+        },
+        {
+          "text": "It's not funny at all! You can't do this any more!",
+          "confidence": 0.935,
+          "text_ar": "هذا ليس مضحكاً بتاتاً! لا يمكنك فعل هذا بعد الآن!"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "image_id": 73,
+      "sentences": [
+        {
+          "text": "Now, I'm really pissed off!!!",
+          "confidence": 0.941,
+          "text_ar": "الآن، لقد فقدت صبري حقاً!!!"
+        },
+        {
+          "text": "LaJWEBNOVEL",
+          "confidence": 0.853,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "image_id": 74,
+      "sentences": []
+    },
+    {
+      "page": 68,
+      "image_id": 75,
+      "sentences": []
+    },
+    {
+      "page": 69,
+      "image_id": 76,
+      "sentences": [
+        {
+          "text": "家 我是霸玉",
+          "confidence": 0.105,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "image_id": 77,
+      "sentences": [
+        {
+          "text": "HERO VS EULTIVATOR",
+          "confidence": 0.442,
+          "text_ar": ""
+        },
+        {
+          "text": "WWW.MANGAECLIPSE.COM",
+          "confidence": 0.96,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "image_id": 78,
+      "sentences": [
+        {
+          "text": "霸天战皇 ooiW",
+          "confidence": 0.385,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "image_id": 79,
+      "sentences": [
+        {
+          "text": "mA L g R 0 D",
+          "confidence": 0.513,
+          "text_ar": ""
+        },
+        {
+          "text": "Story By Joshua Elder",
+          "confidence": 0.944,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "image_id": 80,
+      "sentences": [
+        {
+          "text": "The Avatar",
+          "confidence": 0.917,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "image_id": 81,
+      "sentences": [
+        {
+          "text": "女阅罗的 住务指南",
+          "confidence": 0.765,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "image_id": 82,
+      "sentences": []
+    },
+    {
+      "page": 76,
+      "image_id": 83,
+      "sentences": []
+    },
+    {
+      "page": 77,
+      "image_id": 84,
+      "sentences": []
+    },
+    {
+      "page": 78,
+      "image_id": 85,
+      "sentences": [
+        {
+          "text": "TheToly",
+          "confidence": 0.965,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 79,
+      "image_id": 86,
+      "sentences": []
+    },
+    {
+      "page": 80,
+      "image_id": 87,
+      "sentences": []
+    },
+    {
+      "page": 81,
+      "image_id": 88,
+      "sentences": [
+        {
+          "text": "目指せ“スッキリ”! 新感覚サスペンス",
+          "confidence": 0.876,
+          "text_ar": ""
+        },
+        {
+          "text": "F7マ77 7 2 。 著者：市川苦楽",
+          "confidence": 0.139,
+          "text_ar": ""
+        },
+        {
+          "text": "月 配信開始！",
+          "confidence": 0.911,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 82,
+      "image_id": 89,
+      "sentences": [
+        {
+          "text": "ANTSTUDIOX",
+          "confidence": 0.794,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 83,
+      "image_id": 90,
+      "sentences": [
+        {
+          "text": "uto 七 L",
+          "confidence": 0.1,
+          "text_ar": ""
+        },
+        {
+          "text": "大ート HCF プ",
+          "confidence": 0.188,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 84,
+      "image_id": 91,
+      "sentences": []
+    },
+    {
+      "page": 85,
+      "image_id": 92,
+      "sentences": []
+    },
+    {
+      "page": 86,
+      "image_id": 93,
+      "sentences": [
+        {
+          "text": "O No: Date?",
+          "confidence": 0.133,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 87,
+      "image_id": 94,
+      "sentences": []
+    },
+    {
+      "page": 88,
+      "image_id": 95,
+      "sentences": [
+        {
+          "text": "OAO",
+          "confidence": 0.605,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 89,
+      "image_id": 96,
+      "sentences": []
+    },
+    {
+      "page": 90,
+      "image_id": 97,
+      "sentences": [
+        {
+          "text": "侯爵夫人奴隷",
+          "confidence": 0.886,
+          "text_ar": ""
+        },
+        {
+          "text": "処女等る",
+          "confidence": 0.506,
+          "text_ar": ""
+        }
+      ]
+    }
+  ]
+}
