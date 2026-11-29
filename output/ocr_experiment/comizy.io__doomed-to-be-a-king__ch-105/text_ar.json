@@ -1,0 +1,995 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "105",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter105: Dare toKill My Horse? -Adapted from the novel of the same title-",
+          "confidence": 0.95,
+          "text_ar": "الفصل 105: أتجسر على قتل حصاني؟ —مقتبسة من الرواية التي تحمل نفس الاسم—"
+        },
+        {
+          "text": "ARE YOU SERIOUS? THE COUNTYPRINCESS IS THE THIRD PRINCESS?",
+          "confidence": 0.936,
+          "text_ar": "أأنت جاد؟ أميرة المقاطعة هي الأميرة الثالثة؟"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "THE TWO PRINCES SUFFEREDFREQUENT ASSASSINATIONBY POISON.",
+          "confidence": 0.99,
+          "text_ar": "تعرض الأميران لمحاولات اغتيال متكررة بالسم."
+        },
+        {
+          "text": "THEREFORE,AFTER THE EMPEROR GOT A DAUGHTER,HE SECRETLY GAVE HER TO THE COUNTY PRINCESS INORDER TO KEEPHISDAUGHTERFROM ASSASSINATION.",
+          "confidence": 0.95,
+          "text_ar": "لذلك، بعد أن رزق الإمبراطور بابنة، أعطاها سرًا لأميرة المقاطعة لحمايتها من الاغتيال."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "HOLD ON.WE HAVEN'T HEARD ABOUT THIS.WE ONLY KNOW THERE ARE TWO PRINCES.",
+          "confidence": 0.945,
+          "text_ar": "مهلاً. لم نسمع بهذا من قبل. نحن نعلم فقط أن هناك أميرين."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "HOWDIDYOU KNOW?",
+          "confidence": 0.986,
+          "text_ar": "كيف عرفت ذلك؟"
+        },
+        {
+          "text": "WELL,IWASONCEONEOF THE MEMBERSOFMMA'S MANAGEMENT.THECOUNTY KINGCAMESEVERALTIMESTO ASK MAGIC MEDICINE FROM MASTER ZHAO TOIMPROVE COUNTYPRINCESS'S TALENT.",
+          "confidence": 0.945,
+          "text_ar": "حسنًا، كنت في يوم من الأيام أحد أعضاء إدارة الرابطة. لقد جاء ملك المقاطعة عدة مرات ليطلب دواءً سحريًا من المعلم تشاو لتحسين موهبة أميرة المقاطعة."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "WAS 工 RESPONSIBLE FOR MASTER ZHAO'S LITTLE YARD AND OVERHEARD THIS SECRET.",
+          "confidence": 0.82,
+          "text_ar": "كنت مسؤولاً عن ساحة المعلم تشاو الصغيرة وسمعت هذا السر بالصدفة."
+        },
+        {
+          "text": "HOLD ON. NORMALLY SPEAKING,THEY SHOULD HAVE",
+          "confidence": 0.946,
+          "text_ar": "مهلاً. بطبيعة الحال، كان يجب عليهم..."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "KILLED YOU.",
+          "confidence": 0.942,
+          "text_ar": "أن يقتلوك."
+        },
+        {
+          "text": "YEAH.",
+          "confidence": 0.996,
+          "text_ar": "أجل."
+        },
+        {
+          "text": "WHENDID YOU HEAR THAT?",
+          "confidence": 0.936,
+          "text_ar": "متى سمعت ذلك؟"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.961,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "IT'S THAT MORNINGWHEN I TOOK YOUAND XIAOXIAO TO ZHAO'S YARD..",
+          "confidence": 0.895,
+          "text_ar": "في ذلك الصباح عندما أخذتك أنت وشياو شياو إلى ساحة تشاو.."
+        },
+        {
+          "text": "WAIT! SOMETHING WENT WRONG...",
+          "confidence": 0.933,
+          "text_ar": "انتظر! هناك خطب ما..."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "OH,MY TEACHER SAID THAT DAY,\"I WANNA KILL THIS LITTLE RASCAL WHO SCHEMED AGAINST MY DISCIPLE\".",
+          "confidence": 0.956,
+          "text_ar": "أوه، معلمي قال في ذلك اليوم: \"أريد قتل هذا اللقيط الصغير الذي تآمر ضد تلميذي\"."
+        },
+        {
+          "text": "REALLY?",
+          "confidence": 0.992,
+          "text_ar": "حقًا؟"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "MASTERZHAOWAS TOO HAPPY TO GET EVEN WITHME, THANKSTOXIAOXIAO AND HISMAJESTY'S TALENT. IF YOU FAIL, THIS GIRL SHOULD BE MY DISCIPLE! AND I WANNA KILL THIS LITTLE RASCAL WHO SCHEMED AGAINSTMY DISCIPLE~",
+          "confidence": 0.928,
+          "text_ar": "كان المعلم تشاو سعيدًا للغاية لأنه تمكن من الانتقام مني، بفضل شياو شياو وموهبة جلالة الملك. إذا فشلت، يجب أن تصبح هذه الفتاة تلميذتي! وأريد قتل هذا اللقيط الصغير الذي تآمر ضد تلميذي~"
+        },
+        {
+          "text": "HELP~",
+          "confidence": 0.988,
+          "text_ar": "النجدة~"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "YEAH.IF HE HADN'T OFFENSE ME,I WOULDN'THAVE GRABBED HER MAGIC MEDICINE~",
+          "confidence": 0.952,
+          "text_ar": "نعم. لو لم يئذني، لما خطفت دواءه السحري~"
+        },
+        {
+          "text": "OTHERWISE, I'MALREADYA DEAD PERSON NOW!",
+          "confidence": 0.954,
+          "text_ar": "وإلا لكنت في عداد الموتى الآن!"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "AFTER ALL,A TALENTED DISCIPLE IS FAR MORE IMPORTANTTHANA PRINCESS TO MASTER ZHAO!",
+          "confidence": 0.931,
+          "text_ar": "ففي النهاية، التلميذ الموهوب أهم بكثير لمعلم تشاو من الأميرة!"
+        },
+        {
+          "text": "IT'S GREAT TO RIDEON HIS MAJESTY'S COATTAILS!",
+          "confidence": 0.954,
+          "text_ar": "من الرائع الاستفادة من نفوذ جلالة الملك!"
+        },
+        {
+          "text": "YOUR MAJESTY! PLEASEPROTECT ME!INEEDYOUR HELP! THE WISEST THINGI'VE EVER DONEISTOBE YOUR FOLLOWER!",
+          "confidence": 0.956,
+          "text_ar": "يا جلالة الملك! أرجوك احمني! أحتاج لمساعدتك! أعظم شيء فعلته في حياتي هو أن أصبحت تابعك!"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "F*CK OFF! YOU WEREPLANNING TO DO HARM TO US THAT DAY!",
+          "confidence": 0.947,
+          "text_ar": "تبًّا لك! كنت تخطط لإيذائنا في ذلك اليوم!"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "HOLD ON! WE'RE STRAYINGFROMTHE POINT! THAT ISTO SAY, THE COUNTY PRINCESS IS IN DANGER?",
+          "confidence": 0.925,
+          "text_ar": "مهلاً! نحن نحيد عن الموضوع! هذا يعني أن أميرة المقاطعة في خطر؟"
+        },
+        {
+          "text": "I WASWORRIEDIF HIS MAJESTYHAD A CRUSH ON PRINCESS.HER IDENTITYISA TROUBLE.",
+          "confidence": 0.926,
+          "text_ar": "كنت قلقًا من أن يعجب جلالة الملك بالأميرة. هويتها تمثل مشكلة."
+        },
+        {
+          "text": "ANAAN NA",
+          "confidence": 0.716,
+          "text_ar": "آه هه آه"
+        },
+        {
+          "text": "AS EXPECTED! HE DID!",
+          "confidence": 0.941,
+          "text_ar": "كما توقعت! لقد فعل!"
+        },
+        {
+          "text": "BY THE",
+          "confidence": 0.965,
+          "text_ar": "بالمناسبة،"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "WAY,BRO TANG WENT WITH ME!",
+          "confidence": 0.943,
+          "text_ar": "الأخ تانغ ذهب معي!"
+        },
+        {
+          "text": "THE TWO SPIRITS ALSO SAID THAT THEREISBLACK SHEEPINSIDE THE PALACE!",
+          "confidence": 0.957,
+          "text_ar": "قال الروحان أيضًا إن هناك خائنًا داخل القصر!"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "AND IF THIS TIME THEY'RE AMBUSHEDBY THE SAME STRONG ENEMIES AS LAST NIGHT...",
+          "confidence": 0.897,
+          "text_ar": "وإذا تعرضوا كمين هذه المرة من قبل نفس الأعداء الأقوياء مثل الليلة الماضية..."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.965,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "THE OTHER TWO SPIRITS SAY THEY NEEDTO GO BACKTHE BOI TO ASK FOR INSTRUCTIONS...",
+          "confidence": 0.918,
+          "text_ar": "يقول الروحان الآخران إنهما بحاجة للعودة إلى الفتى لطلب التعليمات..."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "WAITING FOR THEIR INSTRUCTIONS WILL ONLY RESULT INBRO TANG'S DEATH!",
+          "confidence": 0.955,
+          "text_ar": "الانتظار حتى يتلقيا التعليمات لن يؤدي إلا إلى مقتل الأخ تانغ!"
+        },
+        {
+          "text": "ANYWAY!I NEED TO HELP THEM!",
+          "confidence": 0.943,
+          "text_ar": "على أي حال! يجب أن أساعدهم!"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "YOURMAJESTY! HERE'S THE MAP TO THE LUOYUN MOUNTAINS!",
+          "confidence": 0.955,
+          "text_ar": "يا جلالة الملك! ها هي خريطة جبال لويون!"
+        },
+        {
+          "text": "GREAT!I NEEDTO GO! YOU GUYS GUARD THE KING MOUNTAIN!",
+          "confidence": 0.859,
+          "text_ar": "عظيم! يجب أن أذهب! احرسوا أنتم جبل الملك!"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "HANDAPENG,TELL THE TWO SPIRITS AND MASTER ZHAO MYPREDICTION!I NEED TO GO NOW!",
+          "confidence": 0.94,
+          "text_ar": "يا هان دابينغ، أخبر الروحيين والمعلم تشاو بتوقعي! يجب أن أذهب الآن!"
+        },
+        {
+          "text": "YES, SIR!",
+          "confidence": 0.833,
+          "text_ar": "حاضر يا سيدي!"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.962,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "The Devil Beast Forest-Night Falls",
+          "confidence": 0.935,
+          "text_ar": "غابة الوحوش الشيطانية - حلول الظلام"
+        },
+        {
+          "text": "-CRACKLE-",
+          "confidence": 0.933,
+          "text_ar": "-طقطقة-"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "CRACKLE-",
+          "confidence": 0.927,
+          "text_ar": "-طقطقة-"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "I'VE \"TOUCHED” VARIOUS BEASTS ALONG THE WAY, AND MYATTRIBUTESHAVE BEENIMPROVED A LOT--",
+          "confidence": 0.868,
+          "text_ar": "\"لمست\" العديد من الوحوش على طول الطريق، وتحسنت خصائصي كثيراً--"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "BUT...",
+          "confidence": 0.927,
+          "text_ar": "لكن..."
+        },
+        {
+          "text": "Lv.2 Golden Snake",
+          "confidence": 0.971,
+          "text_ar": "ثعبان ذهبي - المستوى 2"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "WHYCAN'TI UNDERSTAND THIS MAP DRAWN BY NALAN?",
+          "confidence": 0.896,
+          "text_ar": "لماذا لا أستطيع فهم هذه الخريطة التي رسمتها نالان؟"
+        },
+        {
+          "text": "D*MN!I WON'T TRUST HER MAP ANY MORE--",
+          "confidence": 0.921,
+          "text_ar": "تبًّا! لن أثق بخريطتها بعد الآن--"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "HOW CAN SHE CALL THIS MAP?! I GOT LOST AGAIN!",
+          "confidence": 0.932,
+          "text_ar": "كيف يمكنها تسمية هذا خريطة؟! لقد ضعت مرة أخرى!"
+        },
+        {
+          "text": "THREE DAYS HAVE PASSED.BROTANG WILLDIEIFIFAIL TO FIND ANYONE TO ASK THE WAY!",
+          "confidence": 0.94,
+          "text_ar": "لقد مضت ثلاثة أيام. سيموت الأخ تانغ إن لم أجد أحداً لأستدل منه على الطريق!"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "HOWL WEBNOVEL",
+          "confidence": 0.832,
+          "text_ar": "عواء رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "WOLF NEARBY?",
+          "confidence": 0.996,
+          "text_ar": "ذئب بالقرب؟"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 38,
+      "sentences": []
+    },
+    {
+      "page": 31,
+      "image_id": 40,
+      "sentences": []
+    },
+    {
+      "page": 32,
+      "image_id": 41,
+      "sentences": [
+        {
+          "text": "HOW DARE YOU BITE MY HORSE?!",
+          "confidence": 0.923,
+          "text_ar": "أتدريور أن تعض حصاني؟!"
+        },
+        {
+          "text": "I'LL KILL YOU!",
+          "confidence": 0.871,
+          "text_ar": "سأقتلك!"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "PROTECT YOUNG MISSIE!",
+          "confidence": 0.992,
+          "text_ar": "احموا الآنسة الصغيرة!"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "HELP!",
+          "confidence": 0.93,
+          "text_ar": "النجدة!"
+        },
+        {
+          "text": "SO MANY WOLVES!THEY ARE BLACK-BACKED WOLFFLOCK! RUN!",
+          "confidence": 0.776,
+          "text_ar": "الكثير من الذئاب! إنه قطيع ذئاب الظهر الأسود! اهربوا!"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "THEY SURROUND US!BROS, LET FIGHT BACK!",
+          "confidence": 0.96,
+          "text_ar": "لقد حاصرونا! أيها الرجال، لنقاتل!"
+        },
+        {
+          "text": "HELP!",
+          "confidence": 0.995,
+          "text_ar": "النجدة!"
+        },
+        {
+          "text": "WOLF FLOCK? A PIECE OF CAKE. TAKEMY ATTACK!",
+          "confidence": 0.94,
+          "text_ar": "قطيع ذئاب؟ هذا سهل للغاية. خذوا هجومي!"
+        },
+        {
+          "text": "BUT THEY GREATLY OUTNUMBERED HOWL US!LET'SRUN SEPARATELY!",
+          "confidence": 0.873,
+          "text_ar": "لكن عددهم يفوقنا بكثير! لنهرب كل في دربه!"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "YOU MUST EXPLAIN TO ME WHY YOU ONLY BIT MY HORSE?!",
+          "confidence": 0.847,
+          "text_ar": "عليك أن توضح لي لماذا عضضت حصاني وحدي؟!"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 49,
+      "sentences": [
+        {
+          "text": "WITHOUT MY HORSE, PLUSLOSINGMY WAY,I MUST BE LATE TOFINDING THE LUOYUN MOUNTAINS!",
+          "confidence": 0.92,
+          "text_ar": "بدون حصاني، ومع ضياعي، لا بد أنني سأتأخر عن ايجاد جبال لويون!"
+        },
+        {
+          "text": "AND BRO TANG WILLDIED!",
+          "confidence": 0.955,
+          "text_ar": "وسيموت الأخ تانغ!"
+        },
+        {
+          "text": "DANGI",
+          "confidence": 0.872,
+          "text_ar": "تبًّا!"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "SO--I NEED TO KILL ALL OF YOU!",
+          "confidence": 0.886,
+          "text_ar": "لذا--عليّ قتلكم جميعا!"
+        },
+        {
+          "text": "MR.BIG, WHAT TO DO NOW?",
+          "confidence": 0.957,
+          "text_ar": "أيها الزعيم، ماذا سنفعل الآن؟"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 51,
+      "sentences": [
+        {
+          "text": "BE PATIENT. HAVE A LOOK FIRST.",
+          "confidence": 0.939,
+          "text_ar": "اصبر. لنراقب أولاً."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.986,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "THAT MAN CAN KILL ONE WOLF WITH ONE MOVE. AMAZING!WE'RE NOT HIS MATCH.",
+          "confidence": 0.948,
+          "text_ar": "هذا الرجل يمكنه قتل ذئب بضربة واحدة. مذهل! لسن ندًّا له."
+        },
+        {
+          "text": "PUFF~",
+          "confidence": 0.969,
+          "text_ar": "نفث~"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "NOW IFELL AVENGED...HMM?A LARGE WHITE WOLF? IS IT THE WOLF KING?",
+          "confidence": 0.942,
+          "text_ar": "أشعر بالرضا الآن... همم؟ ذئب أبيض كبير؟ أهو ملك الذئاب؟"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 55,
+      "sentences": [
+        {
+          "text": "STILL ALIVE ANDCLEAN. MAYBE YOU CANBEMY MOUNT.",
+          "confidence": 0.964,
+          "text_ar": "ما زلت حياً ונظيفاً. ربما يمكنك أن تكون مطيتي."
+        },
+        {
+          "text": "MY HORSE WAS BIT TO DEATH BY YOUR HENCHMAN.",
+          "confidence": 0.949,
+          "text_ar": "لقد عُض حصاني حتى الموت على يد أتباعك."
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "HOWL!",
+          "confidence": 0.989,
+          "text_ar": "عواء!"
+        },
+        {
+          "text": "GET DOWN!",
+          "confidence": 0.991,
+          "text_ar": "انزل!"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.856,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 58,
+      "sentences": []
+    },
+    {
+      "page": 46,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "IFYOU DON'T LISTEN TO ME,I'LL EAT YOU!",
+          "confidence": 0.693,
+          "text_ar": "إن لم تستمع إلي، فسآكلك!"
+        },
+        {
+          "text": "AMAZING BOY!",
+          "confidence": 0.987,
+          "text_ar": "فتى مذهل!"
+        },
+        {
+          "text": "HE DEFEATED THE WOLF KING BY ONLY ONE MOVE!",
+          "confidence": 0.939,
+          "text_ar": "لقد هزح ملك الذئاب بضربة واحدة فقط!"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 60,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.944,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 61,
+      "sentences": [
+        {
+          "text": "-SNIFF",
+          "confidence": 0.898,
+          "text_ar": "-شم-"
+        },
+        {
+          "text": "W M 清",
+          "confidence": 0.128,
+          "text_ar": "W M 清"
+        },
+        {
+          "text": "-SNIFF-",
+          "confidence": 0.859,
+          "text_ar": "-شم-"
+        },
+        {
+          "text": "AHA?A LITTLE FOX...?",
+          "confidence": 0.963,
+          "text_ar": "هاه؟ ثعلب صغير...؟"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "糖利酒",
+          "confidence": 0.235,
+          "text_ar": "糖利酒"
+        },
+        {
+          "text": "HOLD ON! WHY ARE",
+          "confidence": 0.924,
+          "text_ar": "مهلاً! لماذا"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 63,
+      "sentences": [
+        {
+          "text": "THERE SO MANYBEASTS AROUNDMETODAY?I GOT A BEAST TRAINER BUFF?",
+          "confidence": 0.917,
+          "text_ar": "يوجد الكثير من الوحوش حولي اليوم؟ هل حصلت على تعزيز ترويض الوحوش؟"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.977,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "image_id": 64,
+      "sentences": []
+    },
+    {
+      "page": 52,
+      "image_id": 65,
+      "sentences": []
+    },
+    {
+      "page": 53,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "家 我是霸玉",
+          "confidence": 0.105,
+          "text_ar": "家 我是霸玉"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 67,
+      "sentences": [
+        {
+          "text": "HERO VS EULTIVATOR",
+          "confidence": 0.442,
+          "text_ar": "HERO VS EULTIVATOR"
+        },
+        {
+          "text": "WWW.MANGAECLIPSE.COM",
+          "confidence": 0.96,
+          "text_ar": "WWW.MANGAECLIPSE.COM"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "image_id": 68,
+      "sentences": [
+        {
+          "text": "霸天战皇 ooiW",
+          "confidence": 0.385,
+          "text_ar": "霸天战皇 ooiW"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "image_id": 69,
+      "sentences": [
+        {
+          "text": "mA L g R 0 D",
+          "confidence": 0.513,
+          "text_ar": "mA L g R 0 D"
+        },
+        {
+          "text": "Story By Joshua Elder",
+          "confidence": 0.944,
+          "text_ar": "Story By Joshua Elder"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "The Avatar",
+          "confidence": 0.917,
+          "text_ar": "The Avatar"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 71,
+      "sentences": [
+        {
+          "text": "女阅罗的 住务指南",
+          "confidence": 0.765,
+          "text_ar": "女阅罗的 住务指南"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "image_id": 72,
+      "sentences": []
+    },
+    {
+      "page": 60,
+      "image_id": 73,
+      "sentences": []
+    },
+    {
+      "page": 61,
+      "image_id": 74,
+      "sentences": []
+    },
+    {
+      "page": 62,
+      "image_id": 75,
+      "sentences": [
+        {
+          "text": "TheToly",
+          "confidence": 0.965,
+          "text_ar": "TheToly"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "image_id": 76,
+      "sentences": [
+        {
+          "text": "偽物敵压さした",
+          "confidence": 0.823,
+          "text_ar": "偽物敵压さした"
+        },
+        {
+          "text": "本物 2日や 聖女 私 のようです",
+          "confidence": 0.131,
+          "text_ar": "本物 2日や 聖女 私 のようです"
+        },
+        {
+          "text": "内才卜有配 馬子",
+          "confidence": 0.642,
+          "text_ar": "内才卜有配 馬子"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "image_id": 77,
+      "sentences": []
+    },
+    {
+      "page": 65,
+      "image_id": 78,
+      "sentences": [
+        {
+          "text": "1622H OPEN",
+          "confidence": 0.762,
+          "text_ar": "1622H OPEN"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "image_id": 79,
+      "sentences": [
+        {
+          "text": "Beyond",
+          "confidence": 0.977,
+          "text_ar": "Beyond"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "image_id": 80,
+      "sentences": [
+        {
+          "text": "RE:START 【回帰プレイヤーの 【最强伝说】",
+          "confidence": 0.761,
+          "text_ar": "RE:START 【回帰プレイヤーの 【最强伝说】"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "image_id": 81,
+      "sentences": []
+    },
+    {
+      "page": 69,
+      "image_id": 82,
+      "sentences": [
+        {
+          "text": "BOM",
+          "confidence": 0.681,
+          "text_ar": "BOM"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "image_id": 83,
+      "sentences": []
+    },
+    {
+      "page": 71,
+      "image_id": 84,
+      "sentences": [
+        {
+          "text": "福 異世界無難 生きたい症候群 安泰",
+          "confidence": 0.067,
+          "text_ar": "福 異世界無難 生きたい症候群 安泰"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "image_id": 85,
+      "sentences": [
+        {
+          "text": "Feelyun",
+          "confidence": 0.639,
+          "text_ar": "Feelyun"
+        },
+        {
+          "text": "平 2012212 色，8机空",
+          "confidence": 0.332,
+          "text_ar": "平 2012212 色，8机空"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "image_id": 86,
+      "sentences": [
+        {
+          "text": "Tmmoral Lies",
+          "confidence": 0.973,
+          "text_ar": "Tmmoral Lies"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "image_id": 87,
+      "sentences": []
+    }
+  ]
+}
