@@ -1,0 +1,1196 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "135",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter135: The First Fight Shall Start with Me, Bai Xiaolong Adapted from the novel of the same title",
+          "confidence": 0.931,
+          "text_ar": "الفصل 135: أول معركة تبدأ معي، باي شياولونغ. مقتبس من الرواية التي تحمل نفس الاسم"
+        },
+        {
+          "text": "Tianyuan City",
+          "confidence": 0.932,
+          "text_ar": "مدينة تيانرون"
+        },
+        {
+          "text": "Tianyuan City",
+          "confidence": 0.968,
+          "text_ar": "مدينة تيانرون"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "ACCORDING TO THE INFORMATIONTHATWE LEARNEDFROMTHE HOTEL MANAGER,THESCHOOLTEST IS BEING HELD IN THIS TIANYUANCITY,BUT WE'RE ONE DAY LATE,IT HAS ALREADYBEGUN.",
+          "confidence": 0.911,
+          "text_ar": "وفقًا للمعلومات التي جمعناها من مدير الفندق، تُقام اختبارات المدرسة في مدينة تيانرون هذه، لكننا تأخرنا يومًا، فقد بدأت بالفعل."
+        },
+        {
+          "text": "Test Site, Tianyun Country",
+          "confidence": 0.973,
+          "text_ar": "موقع الاختبار، بلاد تيانيون"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "Test Site",
+          "confidence": 0.917,
+          "text_ar": "موقع الاختبار"
+        },
+        {
+          "text": "THE TEST WONT BEOVERIN10 DAYS.WECAN REGISTER ATANY TIME.",
+          "confidence": 0.958,
+          "text_ar": "لن ينتهي الاختبار خلال 10 أيام. يمكننا التسجيل في أي وقت."
+        },
+        {
+          "text": "THE TEST WON'T BE OVER IN 1O DAYS.WE CAN REGISTER AT ANY TIME.",
+          "confidence": 0.925,
+          "text_ar": "لن ينتهي الاختبار خلال 10 أيام. يمكننا التسجيل في أي وقت."
+        },
+        {
+          "text": "TAKE ALOOK!THE GOLD SPEAR SCHOOL IS RECRUITING DISCIPLES.WE'LL BE A LV.1SCHOOL TOMORROW. JOIN US NOW!",
+          "confidence": 0.946,
+          "text_ar": "انظروا! مدرسة الرمح الذهبي توظف تلاميذ جدد. سنصبح مدرسة من المستوى الأول غدًا. انضموا إلينا الآن!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "OUR IRON FIST SCHOOL IS GONNA TAKEAPLACE OFTHE FIRST THREE WINNERS! JOIN US BEFORE YOUREGRET IT!",
+          "confidence": 0.941,
+          "text_ar": "مدرسة القبضة الحديدية الخاصة بنا ستأخذ مكان الثلاثة الأوائل! انضموا إلينا قبل أن تندموا!"
+        },
+        {
+          "text": "SUGARCOATED HAWS...",
+          "confidence": 0.969,
+          "text_ar": "زعرور مغطى بالسكر..."
+        },
+        {
+          "text": "HEY,BUDDY.WANT SOME BOXINGSECRET RECORDS?",
+          "confidence": 0.969,
+          "text_ar": "أيها الصديق، أتريد بعض كتب أسرار فنون القتال؟"
+        },
+        {
+          "text": "PRE-BATTLE SCHOO ASSESSMENTS!RUMORSON THE GRAPEVINE!THEYONLY COST YOU1OMIQS!WHATA",
+          "confidence": 0.967,
+          "text_ar": "تقييمات المدارس قبل المعركة! شائعات من هنا وهناك! تكلفك 10 ميق فقط! يا لها من صفقة!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "BARGAIN!",
+          "confidence": 0.993,
+          "text_ar": "صفقة رائعة!"
+        },
+        {
+          "text": "HEE!",
+          "confidence": 0.982,
+          "text_ar": "هي!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": []
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "THE BUTTERFLY SHADOWSCHOOL WINS!YOUGOT ONE POINT!",
+          "confidence": 0.975,
+          "text_ar": "مدرسة ظل الفراشة تفوز! لقد حصلت على نقطة واحدة!"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.957,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "OUCH...THAT HURTS!",
+          "confidence": 0.921,
+          "text_ar": "آخ... هذا مؤلم!"
+        },
+        {
+          "text": "THE MARTIAL WORLD IS CRUEL...ALL I HAVE TO DO ISPRACTICE THE FLY-OVER-THE-GRASS SKILLS. MR. SU TOLD ME THAT IT'SOK TORUNIF - YOU CAN'T WIN!",
+          "confidence": 0.735,
+          "text_ar": "عالم فنون القتال قاسٍ... كل ما علي فعله هو ممارسة مهارات الطيران فوق العشب. أخبرني السيد سو أنه لا بأس بالهرب إن لم تستطع الفوز!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "WELL, IS HE TELLING THE TRUTH?",
+          "confidence": 0.935,
+          "text_ar": "حقًا، أهو يقول الحقيقة؟"
+        },
+        {
+          "text": "YEAH.GET USED TO IT.MR. SU'S NOT ALWAYS DOING THINGS BYTHEBOOK. HE'SA NICE GUY.",
+          "confidence": 0.931,
+          "text_ar": "نعم. اعتد على الأمر. السيد سو لا يلتزم دائما بالقواعد بحذافيرها. إنه شخص لطيف."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "THE ORGANIZERS ARE QUITE STINGY. WHATDOESIT HURT TO PUT SOME CHAIRS AND TABLES HERE?",
+          "confidence": 0.963,
+          "text_ar": "المنظمون بخلاء حقًا. ما الضير في وضع بعض الكراسي والطاولات هنا؟"
+        },
+        {
+          "text": "MR.SU...",
+          "confidence": 0.937,
+          "text_ar": "السيد سو..."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "WE'VEFIGURED OUT THE RULES.CHECK THIS OUT...",
+          "confidence": 0.942,
+          "text_ar": "لقد اكتشفنا القواعد. انظروا إلى هذا..."
+        },
+        {
+          "text": "REGISTER THE INFORMATIONOFTHE SCHOOL AND PARTICIPANTS WITH THE STAFFOFTHE SCHOOL ASSOCIATION,AND GET THE ENTRY CARDS.",
+          "confidence": 0.946,
+          "text_ar": "سجل معلومات المدرسة والتلاميذ لدى موظفي جمعية المدارس، واحصل على بطاقات الدخول."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "KUNGFU",
+          "confidence": 0.894,
+          "text_ar": "الكونغ فو"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "ARMED COMBAT",
+          "confidence": 0.975,
+          "text_ar": "القتال المسلح"
+        },
+        {
+          "text": "2.GET POINTS BY PARTICIPATINGALLFIVE KINDSOFBATTLES:KUNGFU (MARTIAL ARTS, BODY CULTIVATING SKILLS,BODY MOVEMENT SKILLS),ARMED COMBAT,ALCHEMY...",
+          "confidence": 0.938,
+          "text_ar": "2. احصل على النقاط من خلال المشاركة في جميع أنواع المعارك الخمسة: الكونغ فو (فنون القتال، مهارات زراعة الجسد، مهارات الحركة)، القتال المسلح، الكيمياء..."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "GROUPBATTLE",
+          "confidence": 0.972,
+          "text_ar": "معركة جماعية"
+        },
+        {
+          "text": "MARTIAL CHALLENGE",
+          "confidence": 0.953,
+          "text_ar": "التحدي القتالي"
+        },
+        {
+          "text": "GROUP BATTLE, AND",
+          "confidence": 0.965,
+          "text_ar": "المعركة الجماعية، و"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "MARTIALCHALLENGE. WHENALLTHESE DISCIPLE BATTLES ARE DONE,THERE WILL BE HOST BATTLES.",
+          "confidence": 0.954,
+          "text_ar": "التحدي القتالي. عندما تنتهي معارك التلاميذ هذه، ستكون هناك معارك الزعماء."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.972,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "3.ONEPOINT IN EVERY SET.THE INTERVAL BETWEEN THE SETSIS ONE HOUR.",
+          "confidence": 0.938,
+          "text_ar": "3. نقطة واحدة في كل جولة. الفاصل الزمني بين الجولات هو ساعة واحدة."
+        },
+        {
+          "text": "SUPERIORS ARE NOT ALLOWED TOPARTICIPATE, ONLY THE DISCIPLES ARE. EVERYSCHOOLCANSENDA MAXIMLMOF1ODISCIPLES.",
+          "confidence": 0.955,
+          "text_ar": "لا يُسمح للرؤساء بالمشاركة، بل للتلاميذ فقط. يمكن لكل مدرسة إرسال 10 تلاميذ كحد أقصى."
+        },
+        {
+          "text": "EACHOFTHEMCANBATTLE AT MOST THREE TIMES. THE SCORE OF DISCIPLE BATTLES ACCOUNTSFOR GO%.",
+          "confidence": 0.944,
+          "text_ar": "يمكن لكل منهم القتال ثلاث مرات على الأكثر. وتشكل نتيجة معارك التلاميذ 60%."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "4.THERE ARE THREE HOST BATTLES ATMOST,AT INTERVALSOFONE HOUR. TENPOINTS FOR EACH BATTLE.THE SCORE OF HOST BATTLE ACCOUNTS FOR 40%.",
+          "confidence": 0.935,
+          "text_ar": "4. هناك ثلاث معارك للزعماء على الأكثر، بفاصل زمني مدته ساعة واحدة. عشر نقاط لكل معركة. تشكل نتيجة معركة الزعماء 40%."
+        },
+        {
+          "text": "5.SCHOOL PLAGUES WILL BE AWARDED TO THE FIRST G WINNERS,CONSISTING OFONE LV.1 SCHOOL, TWO LV.2",
+          "confidence": 0.909,
+          "text_ar": "5. تمنح لافتات المدرسة لأول 6 فائزين، وتتكون من مدرسة واحدة من المستوى 1، ومدرستين من المستوى 2"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "SCHOOLSANDTHREELV.3 SCHOOLS.",
+          "confidence": 0.959,
+          "text_ar": "وثلاث مدارس من المستوى 3."
+        },
+        {
+          "text": "The score of disciple battles accounts for 60% of the total.",
+          "confidence": 0.952,
+          "text_ar": "تشكل نتيجة معارك التلاميذ 60% من الإجمالي."
+        },
+        {
+          "text": "Kungfu: 1 point per set",
+          "confidence": 0.914,
+          "text_ar": "الكونغ فو: نقطة واحدة لكل جولة"
+        },
+        {
+          "text": "Martial Challenge:1 point per set",
+          "confidence": 0.892,
+          "text_ar": "التحدي القتالي: نقطة واحدة لكل جولة"
+        },
+        {
+          "text": "Armed Combat: 1 point per Disciple Battle Alcemy4ntrouoarticmkillgteTeiret4d the rest lose 1 poiat) Group Battl:4ptspersetgroupsof participantsfightagainsteachothratthesame time. The winner gets4 points,and the rest losepaint)",
+          "confidence": 0.59,
+          "text_ar": "القتال المسلح: نقطة واحدة لكل معركة تلميذ. الكيمياء: نقاط للمشاركين الأوائل..."
+        },
+        {
+          "text": "Battie Types",
+          "confidence": 0.945,
+          "text_ar": "أنواع المعارك"
+        },
+        {
+          "text": "The score of host battle accounts for 40% of the total",
+          "confidence": 0.962,
+          "text_ar": "تشكل نتيجة معركة الزعماء 40% من الإجمالي"
+        },
+        {
+          "text": "1vs 1.10 points per set.The winner gets 10 Host Battle: points,the other loses 10 points.",
+          "confidence": 0.937,
+          "text_ar": "1 ضد 1. 10 نقاط لكل جولة. الفائز يحصل على 10 نقاط معركة الزعماء، والآخر يخسر 10 نقاط."
+        },
+        {
+          "text": "1.Each school is allowed to send a maximum of 10 disciples (Superiors are not allowed to participate).",
+          "confidence": 0.921,
+          "text_ar": "1. يُسمح لكل مدرسة بإرسال 10 تلاميذ كحد أقصى (لا يُسمح للرؤساء بالمشاركة)."
+        },
+        {
+          "text": "2.Each participant is allowed to fight three times at most.",
+          "confidence": 0.916,
+          "text_ar": "2. يُسمح لكل مشارك بالقتال ثلاث مرات على الأكثر."
+        },
+        {
+          "text": "School Test",
+          "confidence": 0.985,
+          "text_ar": "اختبار المدرسة"
+        },
+        {
+          "text": "3.Each participant can only challenge those at ahigher or the same level.When no one goes forward,there will berandommatches at thesame level with amaximumof5times. 4.Thereare at most5timesofmartial challenges between the twoparties.The winner gets 1pointthe other loses1point. 5.The interval between the sets is one hour.",
+          "confidence": 0.913,
+          "text_ar": "3. يمكن لكل مشارك تحدي أولئك الذين هم في مستوى أعلى أو نفس المستوى. عندما لا يتقدم أحد، ستكون هناك مباريات عشوائية في نفس المستوى بحد أقصى 5 مرات. 4. هناك 5 مرات على الأكثر للتحديات القتالية بين الطرفين. الفائز يحصل على نقطة واحدة والآخر يخسر نقطة واحدة. 5. الفاصل الزمني بين الجولات هو ساعة واحدة."
+        },
+        {
+          "text": "Battle Rules",
+          "confidence": 0.944,
+          "text_ar": "قواعد المعركة"
+        },
+        {
+          "text": "Lv.1 School:1",
+          "confidence": 0.915,
+          "text_ar": "مدرسة المستوى 1: 1"
+        },
+        {
+          "text": "Lv.2 School: 2",
+          "confidence": 0.922,
+          "text_ar": "مدرسة المستوى 2: 2"
+        },
+        {
+          "text": "Battle Result",
+          "confidence": 0.91,
+          "text_ar": "نتيجة المعركة"
+        },
+        {
+          "text": "Lv.3 School:3",
+          "confidence": 0.904,
+          "text_ar": "مدرسة المستوى 3: 3"
+        },
+        {
+          "text": "BUT THERE ARE OVER100 SCHOOLSPARTICIPATING IN THIS TEST...",
+          "confidence": 0.897,
+          "text_ar": "ولكن هناك أكثر من 100 مدرسة تشارك في هذا الاختبار..."
+        },
+        {
+          "text": "WE HAVE TOO MANY COMPETITORS,AND WE'REOUTNUMBERED,",
+          "confidence": 0.919,
+          "text_ar": "لدينا منافسون كثر، ونحن أقلية عددياً،"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "WHICHMEANSWE'REAT ADISADVANTAGE.",
+          "confidence": 0.969,
+          "text_ar": "مما يعني أننا في موقف ضعيف."
+        },
+        {
+          "text": "WELL,LET'S HOPE THAT WE WON'T HAVE TO FIGHT AGAINST SOMEONE TOO AGGRESSIVE...",
+          "confidence": 0.909,
+          "text_ar": "حسنًا، نأمل ألا نضطر للقتال ضد شخص عدواني للغاية..."
+        },
+        {
+          "text": "I THINK WE CAN GET ALV.3 SCHOOLPLAGUE, RIGHT?",
+          "confidence": 0.946,
+          "text_ar": "أعتقد أنه يمكننا الحصول على لافتة مدرسة من المستوى 3، أليس كذلك؟"
+        },
+        {
+          "text": "HARDTO SAY.SOME OLD SCHOOLS COULDN'T WINTHE PLAGUESFOR YEARS.IT HAS LITTLEINFLUENCEONMEMBER RECRUITING..",
+          "confidence": 0.943,
+          "text_ar": "صعب الجزم. بعض المدارس القديمة لم تستطع الفوز باللافتات لسنوات. ولها تأثير طفيف على توظيف الأعضاء..."
+        },
+        {
+          "text": "RUMOR SAYS THAT ALL THE HOLY SCHOOLS,AKA THOSE ALLEGEDLYLOCATEDINHOLY LANDS,WERE LV.1SCHOOLS",
+          "confidence": 0.935,
+          "text_ar": "تقول الشائعات أن جميع المدارس المقدسة، وتلك التي تقع زعماً في الأراضي المقدسة، كانت مدارس من المستوى 1"
+        },
+        {
+          "text": "BUT STILL,IT'S A MARTIAL ART",
+          "confidence": 0.919,
+          "text_ar": "ولكن مع ذلك، إنه لفن قتالي"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "IN THE TESTS.",
+          "confidence": 0.951,
+          "text_ar": "في الاختبارات."
+        },
+        {
+          "text": "CERTIFICATE...",
+          "confidence": 0.948,
+          "text_ar": "شهادة..."
+        },
+        {
+          "text": "IT'S KIND OF A CONVENTIONTHAT ONE NEVER SAYS HIS SCHOOL IS IN A HOLY LAND IF THEY'VE NEVER GOT A NO.1 IN THE TEST.",
+          "confidence": 0.932,
+          "text_ar": "إنه تقليد نوعاً ما ألا يقول المرء إن مدرسته في أرض مقسة إن لم يحصلوا أبداً على المركز الأول في الاختبار."
+        },
+        {
+          "text": "I'VE MADE UP MY MIND. WE'RE GETTING THE NO.1!",
+          "confidence": 0.938,
+          "text_ar": "لقد عقدت العزم. سنحصل على المركز الأول!"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "IN THAT WAY CAN I PROGRESSBYONE LEVEL!OTHERWISE,HOW SHOULD I ACCOMPLISH THEMAJORTASKTHAT MAKINGMYMOUNTAINA HOLYLAND?",
+          "confidence": 0.943,
+          "text_ar": "بهذه الطريقة فقط يمكنني التقدم بمستوى واحد! وإلا، فكيف أحقق المهمة الكبرى المتمثلة في جعل جبلنا أرضًا مقدسة؟"
+        },
+        {
+          "text": "HOW EMBARRASSING IT IS THAT YOUR SCHOOL IS IN A HOLYLANDBUT ACTUALLY ITISN'TA LV.1!",
+          "confidence": 0.918,
+          "text_ar": "كم هو محرج أن تكون مدرستك في أرض مقدسة لكنها في الواقع ليست من المستوى الأول!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.974,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "ISHE SERIOUS? NO.1?LV.1 SCHOOL?!",
+          "confidence": 0.972,
+          "text_ar": "أهو جاد؟ المركز الأول؟! مدرسة من المستوى الأول؟!"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "LISTEN TO ME,THE TRICKIS MARTIALCHALLENGE!GET MORE SCORESIN THESEBATTLESSO THAT WECANREMEDYTHE INADEQUATESTAFFING!",
+          "confidence": 0.95,
+          "text_ar": "استمعوا لي، الحيلة تكمن في التحدي القتالي! احصلوا على المزيد من النقاط في هذه المعارك حتى نتمكن من تعويض نقص الموظفين!"
+        },
+        {
+          "text": "WE DON'T KNOW WHY MR.SU IS GOING AFTERTHE NO.1,BUT SINCE HE HAS GIVEN THE ORDER,LET'SDOIT!",
+          "confidence": 0.933,
+          "text_ar": "لا نعرف لماذا يسعى السيد سو خلف المركز الأول، ولكن بما أنه أصدر الأمر، فلنفعلها!"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "HEHASBEENLOOKING OUT FOR US.THIS TIME,LET'SREPAY THE FAVOR!",
+          "confidence": 0.939,
+          "text_ar": "لقد كان يرعى شؤوننا طوال الوقت. هذه المرة، لنرد الجميل!"
+        },
+        {
+          "text": "IT'S DIFFICULT TO GET THE NO.1...BUT I'MNOT GIVINGUP!",
+          "confidence": 0.897,
+          "text_ar": "من الصعب الحصول على المركز الأول... لكنني لن أستسلم!"
+        },
+        {
+          "text": "I'MNEW HERE. I'LL LISTEN TO YOU GUYS.",
+          "confidence": 0.92,
+          "text_ar": "أنا جديد هنا. سأستمع إليكم أيها الشباب."
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "COME ON, BUDDIES!",
+          "confidence": 0.96,
+          "text_ar": "هيا يا أصدقاء!"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "TIMEFOR EVERYBODYTO GROWUP.HOWWILL THEY BECOME STRONG MENIF NOT HAVING EXPERIENCED HARDSHIPS?",
+          "confidence": 0.961,
+          "text_ar": "حان الوقت لكي ينضج الجميع. كيف سيصبحون رجالاً أوفياء إن لم يختبروا الصعاب؟"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "Register Center",
+          "confidence": 0.97,
+          "text_ar": "مركز التسجيل"
+        },
+        {
+          "text": "THE KING MOUNTAIN IN THE EAST COUNTY.5 DISCIPLES SIGNING UP...",
+          "confidence": 0.936,
+          "text_ar": "جبل الملك في المقاطعة الشرقية. 5 تلاميذ يقومون بالتسجيل..."
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 30,
+      "sentences": []
+    },
+    {
+      "page": 29,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "5? THAT'S ALL YOU GOT? IT WON'T DO YOU ANY GOOD IN THE CHALLENGES...",
+          "confidence": 0.914,
+          "text_ar": "5؟ هذا كل ما لديكم؟ لن يفيدكم ذلك بشيء في التحديات..."
+        },
+        {
+          "text": "WELL,WE JUST SET UP...AND THERE ARE 5 MOREDISCIPLESIN THE MOUNTAIN...",
+          "confidence": 0.941,
+          "text_ar": "حسنًا، لقد أنشأنا المدرسة للتو... وهناك 5 تلاميذ آخرين في الجبل..."
+        },
+        {
+          "text": "ANDANOTHER ONE HAS GONE TO THE ROYAL CITY. ALTHOUGH WE DON'T HAVE TOO MANY PEOPLE, EACH OF US IS COMPETENT!",
+          "confidence": 0.939,
+          "text_ar": "وآخر ذهب إلى المدينة الملكية. على الرغم من أننا ليس لدينا أفراد كثر، إلا أن كل واحد منا كفء!"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "5 DISCIPLES? WHAT KIND OF GREEN SCHOOL IS THIS? ARE YOU HERE TO OPEN YOUR EYES?",
+          "confidence": 0.933,
+          "text_ar": "5 تلاميذ؟ أي نوع من المدارس المبتدئة هذه؟ هل جئتم لتفتحوا أعينكم فحسب؟"
+        },
+        {
+          "text": "SAVEIT.YOU ONLY GOT 11 PEOPLE ALTOGETHER.",
+          "confidence": 0.975,
+          "text_ar": "كف عن هذا. ليس لديكم سوى 11 شخصًا بالمجمل."
+        },
+        {
+          "text": "Fang Yan of the Moon Worshiping School A lower Captain",
+          "confidence": 0.942,
+          "text_ar": "فانغ يان من مدرسة عبادة القمر، نقيب أدنى."
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "HUH HUH HUH HUH HUH!",
+          "confidence": 0.917,
+          "text_ar": "هه هه هه هه هه!"
+        },
+        {
+          "text": "HA HA HA HA HA!",
+          "confidence": 0.927,
+          "text_ar": "ها ها ها ها ها!"
+        },
+        {
+          "text": "HOWCOME EACHONEOF YOU IS COMPETENT? YOU MEAN,ASCOMPETENT\" ASALOWERTUTOR TRASH LIKE YOU?",
+          "confidence": 0.946,
+          "text_ar": "كيف يكون كل واحد منكم كفئًا؟ أتقصدون \"كفئًا\" مثل معلم أدنى حثالة مثلك؟"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "WHAT?",
+          "confidence": 0.997,
+          "text_ar": "ماذا؟"
+        },
+        {
+          "text": "AND YOUR HOST...IS ONLYA MID SPIRIT?",
+          "confidence": 0.941,
+          "text_ar": "ومضيفكم... مجرد روح متوسطة؟"
+        },
+        {
+          "text": "COME ON! ONE NEVER DARES TO SET UPA SCHOOL UNLFSS HE'S",
+          "confidence": 0.919,
+          "text_ar": "هيا! لا تجرؤ أي جهة على تأسيس مدرسة ما لم يكن فيها..."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "A PRINCIPAL.",
+          "confidence": 0.981,
+          "text_ar": "عميد."
+        },
+        {
+          "text": "HOW DARED HE DO THIS?",
+          "confidence": 0.979,
+          "text_ar": "كيف تجرأ على فعل هذا؟"
+        },
+        {
+          "text": "YOUR HOST OVERREACHED HIMSELF!",
+          "confidence": 0.982,
+          "text_ar": "لقد تجاوز مضيفكم قدره!"
+        },
+        {
+          "text": "YOUR MID SPIRIT REALLY GOT A NERVE, HUH? WOW!",
+          "confidence": 0.959,
+          "text_ar": "روحكم المتوسطة تتمتع بجرأة حقًا، أليس كذلك؟ يا له من أمر مذهل!"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "YOUR PART-TIME CLEANERS ARE TWO SPIRITS OF THE BOI?",
+          "confidence": 0.959,
+          "text_ar": "منظفوكم بدوام جزئي هما روحان من الفتيان؟"
+        },
+        {
+          "text": "HEY, KID. IF YOU DON'T MIND,I CANINVITE",
+          "confidence": 0.939,
+          "text_ar": "أيها الصبي، إن لم يكن لديك مانع، يمكنني دعوة..."
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "SOME BOIS OVER. THEY'REINCHARGE OF THE LOCAL SECURITY.",
+          "confidence": 0.938,
+          "text_ar": "بعض الفتيان إلى هنا. إنهم مسؤولون عن الأمن المحلي."
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.915,
+          "text_ar": "ووبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "OK.DO IT! BELIEVE IT OR NOT,THE BOIIS OUR...",
+          "confidence": 0.93,
+          "text_ar": "حسنًا، افعل ذلك! صدق أو لا تصدق، الفتيان هم..."
+        },
+        {
+          "text": "CHILL,BUDDY.WE'RE HERETOSIGNUP ONLY.IF YOU WANNA SHOWTHEMHOW",
+          "confidence": 0.962,
+          "text_ar": "اهدأ يا صديقي. نحن هنا للتسجيل فقط. إن كنت تريد أن تراويهم..."
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 40,
+      "sentences": [
+        {
+          "text": "GOODWE'RE,SAVEIT FOR THE BATTLES.",
+          "confidence": 0.939,
+          "text_ar": "كم نحن بارعون، فاحتفظ بذلك للمعارك."
+        },
+        {
+          "text": "YOUR SUPERIOR IS MASTER ZHAO?COMEON, BOY.I UNDERSTANDIF THISISABLUFFING,BUT WHYDID AMASTERCOME TO YOUR LITTLE SCHOOL...",
+          "confidence": 0.916,
+          "text_ar": "رئيسكم هو المعلم تشاو؟ هيا يا بني، أتفهم إن كان هذا مجرد خداع، ولكن لماذا يأتي معلم إلى مدرستكم الصغيرة..."
+        },
+        {
+          "text": "WITH11 DISCIPLES ONLY WHOSE HOST IS JUST AMID SPIRIT? WHAT GOOD ISTHEREINDOING THAT?",
+          "confidence": 0.913,
+          "text_ar": "مع 11 تلميذاً فقط ومضيفهم مجرد روح متوسطة؟ ما فائدة فعل ذلك؟"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 41,
+      "sentences": [
+        {
+          "text": "AND THIS MASTER IS ALCLUSE.WAS HE GETTINGBORED? OR AREYOU MAKING FUN OF ME?",
+          "confidence": 0.932,
+          "text_ar": "وهذا المعلم هو شخص منعزل. هل كان يشعر بالملل؟ أم أنكم تسخرون مني؟"
+        },
+        {
+          "text": "HA HA HA HA HA! HOW COULD A MASTER DO SOMETHING RIDICULOUS THAT MUCH!",
+          "confidence": 0.87,
+          "text_ar": "ها ها ها ها ها! كيف يمكن لمعلم أن يفعل شيئًا سخيفًا إلى هذا الحد!"
+        },
+        {
+          "text": "ONE MORE THING, THE GUARDIANBEASTISA \"PRESUMED-MASTER\" DOG?",
+          "confidence": 0.953,
+          "text_ar": "وشيء آخر، الوحش الحارس هو كلب \"يُفترض أنه معلم\"؟"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "WHOMMASTERZHAO COULDN'T DEFEAT.DO YOU KNOW WHAT A MASTER IS REALLY CAPABLE OF?",
+          "confidence": 0.936,
+          "text_ar": "الذي عجز المعلم تشاو عن هزيمته. هل تعرف حقًا ما الذي يمكن أن يفعله المعلم الحقيقي؟"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "I CAN'T BEARIT ANYMORE...YOUR GRANDMASTERISA PRESUMED GOD...",
+          "confidence": 0.884,
+          "text_ar": "لم يعد بإمكاني الاحتمال... سيدكم الأكبر هو إله مفترض..."
+        },
+        {
+          "text": "HESAID THAT MASTER ZHAOIS A SUPERIORINTHEIRSCHOOL JUST BECAUSE HECOULDN'T FIGHTAGAINSTADOG.GIVE ME5MINUTES TO LAUGH.HA HAHA..",
+          "confidence": 0.903,
+          "text_ar": "يقول إن المعلم تشاو هو متفوق في مدرستهم فقط لأنه لم يستطع محاربة كلب. امنحوني 5 دقائق لأضحك. ها ها ها.."
+        },
+        {
+          "text": "BULLSH*T!NO MATTER HOW DDIINKTAMATII",
+          "confidence": 0.862,
+          "text_ar": "هراء! بغض النظر عن مدى..."
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "NEVER TALK NONSENSE LIKE THAT...",
+          "confidence": 0.954,
+          "text_ar": "لا تتحدث بثل هذا الهراء أبدًا..."
+        },
+        {
+          "text": "GODS ONLY LIVE IN THE LEGENDS. HOWCOULD YOU BELIEVE THAT?",
+          "confidence": 0.93,
+          "text_ar": "الآلهة تعيش في الأساطير فقط. كيف يمكنك تصديق ذلك؟"
+        },
+        {
+          "text": "AND BRAGGING ABOUT IT TO OTHERS.ARE YOUOUT OF YOUR MIND?",
+          "confidence": 0.926,
+          "text_ar": "والتفاخر بذلك أمام الآخرين. هل فقدت صوابك؟"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "JUST BECAUSE YOU'VE NEVER SEEN OUR SCHOOL,AND DON'T BELIEVE WHAT I WROTE,DOESN'T MEAN THEY DON'T EXIST!",
+          "confidence": 0.944,
+          "text_ar": "مجرد أنك لم ترَ مدرستنا من قبل، ولا تصدق ما كتبته، لا يعني أنها غير موجودة!"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.932,
+          "text_ar": "ووبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "BUT IF YOU LAUGH AT US AGAIN WITH YOUR POOR LITTLEKNOWLEDGEOF THE WORLD...",
+          "confidence": 0.909,
+          "text_ar": "ولكن إذا سخر منا مرة أخرى بمعرفتك القليلة بالعالم..."
+        },
+        {
+          "text": "I SHALL ABANDONMY COURTESY!",
+          "confidence": 0.926,
+          "text_ar": "فسأترك جانباً كل مجاملة!"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "HUH HUH HUH HUH! COURTESY?LIKE YOU HAVEANY!",
+          "confidence": 0.935,
+          "text_ar": "هه هه هه هه! مجاملة؟ كأنك تمتلك أي منها أصلاً!"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 48,
+      "sentences": [
+        {
+          "text": "ALONER CAPTAIN'S MOMENTUM?",
+          "confidence": 0.796,
+          "text_ar": "هيبة نقيب أدنى؟"
+        },
+        {
+          "text": "SENIOR BROTHER FANG IS TAKING IT SERIOUSLY?",
+          "confidence": 0.958,
+          "text_ar": "هل يأخذ الأخ الأكبر فانغ الأمر بجدية؟"
+        },
+        {
+          "text": "YOU'RE JUST A LOWER TUTOR TRASH OF A FR*GGINGLITTLE SCHOOL.",
+          "confidence": 0.922,
+          "text_ar": "أنت مجرد معلم أدنى حثالة في مدرسة صغيرة لعينة."
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 49,
+      "sentences": [
+        {
+          "text": "DO IT, NOW!",
+          "confidence": 0.929,
+          "text_ar": "افعلها، الآن!"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "HE'SALOWER CAPTAIN AT SUCH A YOUNG AGE. THE DISCIPLES OF THE MOON WORSHIPING SCHOOL ARE NO JOKE!",
+          "confidence": 0.945,
+          "text_ar": "إنه نقيب أدنى في مثل هذا السن المبكر. تلاميذ مدرسة عبادة القمر ليسوا مزحة!"
+        },
+        {
+          "text": "BAI XIAOLONG...",
+          "confidence": 0.937,
+          "text_ar": "باي شياولونغ..."
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 51,
+      "sentences": [
+        {
+          "text": "NO WAY...HE'S JUST A LOWER TUTOR. WHY ISN'T HE FEELING ANYTHING ABOUT THE MOMENTUM? -",
+          "confidence": 0.406,
+          "text_ar": " مستحيل... إنه مجرد معلم أدنى. لماذا لا يشعر بأي شيء تجاه هذه الهيبة؟"
+        },
+        {
+          "text": "HEREBY...",
+          "confidence": 0.919,
+          "text_ar": "أعلن هنا..."
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "A LOWER TUTOR GREENIE'S SHOWING NO FEAROF ALOWER CAPTAIN'SMOMENTUM.. THIS KING MOUNTAINIS INTERESTING!",
+          "confidence": 0.94,
+          "text_ar": "معلم مبتدئ أدنى لا يظهر أي خوف من هيبة نقيب أدنى.. جبل الملك هذا مثير للاهتمام حقًا!"
+        },
+        {
+          "text": "CHALLENGE YOU...",
+          "confidence": 0.951,
+          "text_ar": "عن تحديك..."
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "THE FIRST FIGHT OF THE KING MOUNTAIN SHALL START WITRMEFL",
+          "confidence": 0.781,
+          "text_ar": "المعركة الأولى لجبل الملك ستبدأ معي!"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "image_id": 54,
+      "sentences": []
+    },
+    {
+      "page": 52,
+      "image_id": 55,
+      "sentences": []
+    },
+    {
+      "page": 53,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "家 我是霸玉",
+          "confidence": 0.105,
+          "text_ar": "أنا بايو"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "HERO VS EULTIVATOR",
+          "confidence": 0.442,
+          "text_ar": "البطل ضد المزارع"
+        },
+        {
+          "text": "WWW.MANGAECLIPSE.COM",
+          "confidence": 0.96,
+          "text_ar": "WWW.MANGAECLIPSE.COM"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "image_id": 58,
+      "sentences": [
+        {
+          "text": "霸天战皇 ooiW",
+          "confidence": 0.385,
+          "text_ar": "إمبراطور الحرب بااتيان"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "mA L g R 0 D",
+          "confidence": 0.513,
+          "text_ar": "مارك رود"
+        },
+        {
+          "text": "Story By Joshua Elder",
+          "confidence": 0.944,
+          "text_ar": "القصة بقلم جوشوا إلدر"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "image_id": 60,
+      "sentences": [
+        {
+          "text": "The Avatar",
+          "confidence": 0.917,
+          "text_ar": "الأفاتار"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 61,
+      "sentences": [
+        {
+          "text": "女阅罗的 住务指南",
+          "confidence": 0.765,
+          "text_ar": "دليل مهام الساحرة"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "image_id": 62,
+      "sentences": []
+    },
+    {
+      "page": 60,
+      "image_id": 63,
+      "sentences": []
+    },
+    {
+      "page": 61,
+      "image_id": 64,
+      "sentences": []
+    },
+    {
+      "page": 62,
+      "image_id": 65,
+      "sentences": [
+        {
+          "text": "TheToly",
+          "confidence": 0.965,
+          "text_ar": "القداسة"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "OHe T プ",
+          "confidence": 0.227,
+          "text_ar": "أوه إي تي"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "image_id": 67,
+      "sentences": []
+    },
+    {
+      "page": 65,
+      "image_id": 68,
+      "sentences": []
+    },
+    {
+      "page": 66,
+      "image_id": 69,
+      "sentences": []
+    },
+    {
+      "page": 67,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "妻不占尾",
+          "confidence": 0.799,
+          "text_ar": "زوجة لا تطاق"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "image_id": 71,
+      "sentences": [
+        {
+          "text": "ONLY",
+          "confidence": 0.364,
+          "text_ar": "فقط"
+        },
+        {
+          "text": "p g B",
+          "confidence": 0.277,
+          "text_ar": "بي جي"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "image_id": 72,
+      "sentences": [
+        {
+          "text": "となりの席のンが そういう目で見でくる- 今 c .",
+          "confidence": 0.192,
+          "text_ar": "الشخص الذي يجلس بجواري ينظر إلي بهذه النظرة - الآن."
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "image_id": 73,
+      "sentences": []
+    },
+    {
+      "page": 71,
+      "image_id": 74,
+      "sentences": [
+        {
+          "text": "Chom",
+          "confidence": 0.702,
+          "text_ar": "تشوم"
+        },
+        {
+          "text": "# 7EラE",
+          "confidence": 0.035,
+          "text_ar": "# 7EラE"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "image_id": 75,
+      "sentences": [
+        {
+          "text": "離婚いたしましょう 原作sasasa 構成お キャク一原案Gnenuy 制作SHERPASTUDIO",
+          "confidence": 0.76,
+          "text_ar": "دعنا نتطلق، القصة الأصلية بواسطة ساساسا، التنسيق بواسطة كياكو، الفكرة الأصلية بواسطة جينوي، الإنتاج بواسطة شيربا استوديو"
+        },
+        {
+          "text": "皇帝陛下 豚）",
+          "confidence": 0.83,
+          "text_ar": "جلالة الإمبراطور (خنزير)"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "image_id": 76,
+      "sentences": [
+        {
+          "text": "OAO",
+          "confidence": 0.605,
+          "text_ar": "أو إيه أو"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "image_id": 77,
+      "sentences": [
+        {
+          "text": "RE:START 【回帰プレイヤーの 【最强伝说】",
+          "confidence": 0.761,
+          "text_ar": "إعادة البدء: [الأسطورة الأعظم] للاعب العائد"
+        }
+      ]
+    }
+  ]
+}
