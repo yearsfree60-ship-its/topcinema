@@ -1,0 +1,188 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "142",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter142: So Much for Being Modest Adapted from the novel of the same title Fastest update by Novelmic.com",
+          "confidence": 0.941,
+          "text_ar": "الفصل 142: انتهى أمر التواضع مقتبس من الرواية التي تحمل نفس الاسم."
+        },
+        {
+          "text": "The next day, on the Alchemy Ground",
+          "confidence": 0.953,
+          "text_ar": "في اليوم التالي، في ساحة الكيمياء."
+        },
+        {
+          "text": "ALLCOMPETITORS,PLEASE STEP ONTO THE ALCHEMY GROUND,FIND YOURFURNACE ACCORDING TO YOUR NUMBER, AND GET PREPARED...",
+          "confidence": 0.923,
+          "text_ar": "أيها المتسابقون، تفضلوا بالصعود إلى ساحة الكيمياء، وابحثوا عن فراركم بناءً على أرقامكم، واستعدوا..."
+        },
+        {
+          "text": "YOU'REALL EQUIPPED WITH ANINSTRUCTION,A FURNACE,HERBS,AND WATER!",
+          "confidence": 0.954,
+          "text_ar": "لقد جُهِّزتُم جميعاً بتعليمات، وفرن، وأعشاب، ومياه!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "THERE ARE 32COMPETITORS IN THISCOMPETITION.THE CHAMPIONGETS1OPOINTS. THEFIRST RUNNER-UP GETS 5POINTS.THESECOND RUNNER-UP GETS 2 POINTS. THE OTHERRUNNER-UPS DO NOTLOSEANYPOINTS.",
+          "confidence": 0.94,
+          "text_ar": "هناك 32 متسابقاً في هذه المسابقة. البطل يحصل على 10 نقاط. الوصيف الأول يحصل على 5 نقاط. الوصيف الثاني يحصل على نقطتين. باقي المشاركين لا يفقدون أي نقاط."
+        },
+        {
+          "text": "THOSEWHOBLEWUPTHEIR FURNACESORWASTETHE PILLSLOSEONEPOINTS. YOU GOT FOUR HOURS.THE COMPETITIONSTARTSNOW!",
+          "confidence": 0.955,
+          "text_ar": "أولئك الذين تفجرت أفرانهم أو أهدروا حبوب الدواء يفقدون نقطة واحدة. أمامكم أربع ساعات. تبدأ المسابقة الآن!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "SO WE'RE MAKING THE LV.4BONE-REFINING PILL.THAT'S EASY.THEY GOTPLENTY OF GOOD HERBSANDCLEAR WATER...",
+          "confidence": 0.965,
+          "text_ar": "إذن نحن نصنع حبة صقل العظام من المستوى 4. هذا سهل. لديهم الكثير من الأعشاب الجيدة والمياه النقية..."
+        },
+        {
+          "text": "I入I",
+          "confidence": 0.269,
+          "text_ar": "هِمم."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "HMM?",
+          "confidence": 0.992,
+          "text_ar": "مم؟"
+        },
+        {
+          "text": "THISFURNACE IS DAMP?ITMAY EXPLODE WHILEI MAKEPILLS.",
+          "confidence": 0.957,
+          "text_ar": "هذا الفرن رطب؟ قد ينفجر أثناء صنع الحبوب."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "THEYMESSED WITH MYFURNACEON PURPOSE?IT'LL STALLMEA WHILE, BUT I CAN STILL FINDOUT.",
+          "confidence": 0.921,
+          "text_ar": "هل عبثوا بفرني عمداً؟ سيعطلني ذلك قليلاً، لكن لا يزال بإمكاني التدبير."
+        },
+        {
+          "text": "REFEREE,THIS FURNACEIS SOAKED IN WATER. I CAN'T MAKE PILLS WITH IT.",
+          "confidence": 0.937,
+          "text_ar": "أيها الحكم، هذا الفرن غارق في الماء. لا يمكنني صنع الحبوب به."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": []
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "YES, IT IS.IT MAY BLOWUP OR WASTE THE PILLS...",
+          "confidence": 0.921,
+          "text_ar": "نعم، هو كذلك. قد ينفجر أو يهدر الحبوب..."
+        },
+        {
+          "text": "HEY YOU,GET ME ANOTHER FURNACENOW!",
+          "confidence": 0.95,
+          "text_ar": "أنت، احضر لي فرناً آخر فوراً!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.958,
+          "text_ar": "ويبينوفيل"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "SORRYABOUTTHAT,REFEREE. THE OTHER DAY IT RAINED, WATERDRIPPEDFROM THE ROOFAND SOAKED ALL THE FURNACES.THIS HERE ISTHE ONLY ONE NOT THAT BAD..",
+          "confidence": 0.925,
+          "text_ar": "عذراً بشأن ذلك أيها الحكم. في اليوم الآخر مطرت، وتسرب الماء من السقف وبلل جميع الأفران. هذا هو الوحيد الذي ليس سيئاً جداً..."
+        },
+        {
+          "text": "Servant of the Storage Room",
+          "confidence": 0.951,
+          "text_ar": "خادم غرفة التخزين"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "HOWCOULDYOUBE SO NEGLIGENT? EVEN IFITRAINEDTHE OTHERDAY,WHYISIT STILL DAMP NOW?",
+          "confidence": 0.935,
+          "text_ar": "كيف تكون مهملاً هكذا؟ حتى لو أمطرت في اليوم الآخر، لما لا يزال رطباً الآن؟"
+        },
+        {
+          "text": "WE DIDN'T FIND OUTIN THEFIRST PLACE...COULDTHIS ALCHEMISTJUST IIIMP IT?",
+          "confidence": 0.758,
+          "text_ar": "لم نكتشف ذلك في البداية... هل يحاول هذا الخيميائي التلاعب بالأمر؟"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "LavI.",
+          "confidence": 0.345,
+          "text_ar": "هكذا إذن."
+        },
+        {
+          "text": "PERHAPS YOU'REA BRILLIANT ALCHEMIST. BESIDES,THISDAMP FURNACE WILL DRY OUT WHEN IT'S WOOD-FIRED...",
+          "confidence": 0.904,
+          "text_ar": "ربما أنت خيميائي بارع. علاوة على ذلك، سيجف هذا الفرن الرطب عندما يُشعل بالحطب..."
+        },
+        {
+          "text": "REFEREE, THE ORGANIZERS ARE SUPPOSED TO PROVIDE QUALIFIED FURNACES!",
+          "confidence": 0.951,
+          "text_ar": "أيها الحكم، من المفترض أن يوفر المنظمون أفرانًا صالحة للاستخدام!"
+        },
+        {
+          "text": "THE COMPETITION HAS STARTED,YET WE DON'T HAVE A GOOD FURNACE.HE MAY NOT HAVE ENOUGH TIME TO MAKE PILLS!",
+          "confidence": 0.942,
+          "text_ar": "لقد بدأت المسابقة، ومع ذلك ليس لدينا فرن جيد. قد لا يكون لديه وقت كافٍ لصنع الحبوب!"
+        }
+      ]
+    }
+  ]
+}
