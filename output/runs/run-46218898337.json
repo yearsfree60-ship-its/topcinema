@@ -266,6 +266,18 @@
           ],
           "originalBytes": 15310245,
           "compressedBytes": 1170030
+        },
+        {
+          "label": "الفصل 18",
+          "num": "18",
+          "chNum": 18.0,
+          "sourceUrl": "https://starzmanga.net/manga/doomed-to-be-a-king/18/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.net__doomed-to-be-a-king/ch-18/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.net__doomed-to-be-a-king/ch-18/002.webp"
+          ],
+          "originalBytes": 7769922,
+          "compressedBytes": 867654
         }
       ]
     }
