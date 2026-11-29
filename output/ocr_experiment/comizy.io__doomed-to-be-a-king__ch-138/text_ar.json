@@ -1,0 +1,198 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "138",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter138: That's Gonna Be Pretty Bad! Adapted from the novel of the same title Fastest update by Novelmic.com",
+          "confidence": 0.951,
+          "text_ar": "الفصل 138: سيكون هذا سيئاً للغاية! مقتبسة من الرواية التي تحمل نفس العنوان"
+        },
+        {
+          "text": "WHY DON'T YOU TEACHUS TAICHI WHEN WE GET BACK?",
+          "confidence": 0.934,
+          "text_ar": "لم لا تعلّمنا التاي تشي عندما نعود؟"
+        },
+        {
+          "text": "GOODFOR YOU,BAI!",
+          "confidence": 0.938,
+          "text_ar": "هنيئاً لك يا باي!"
+        },
+        {
+          "text": "YOU B*STARD GOT IN THE BATTLE FOR ONCE,BUT WON 6 POINTS!",
+          "confidence": 0.898,
+          "text_ar": "أيها اللعين، شاركت في القتال لمرة واحدة فقط وحصلت على 6 نقاط!"
+        },
+        {
+          "text": "OK,OK!NOT A PROBLEM!",
+          "confidence": 0.934,
+          "text_ar": "حسناً، حسناً! لا مشكلة!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "NICE WORK, BAI ARE YOU STILL FIGHTING? NO ONE WILL BE CHALLENGING YOU ANYMORE.",
+          "confidence": 0.927,
+          "text_ar": "عمل رائع يا باي. هل ما زلت تقاتل؟ لن يتحدّاك أحد بعد الآن."
+        },
+        {
+          "text": "OF COURSE NOT.HE'S INVINCIBLE AT THIS LEVEL.",
+          "confidence": 0.915,
+          "text_ar": "بالطبع لا. إنه لا يُقهر في هذا المستوى."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "I READ THE RULES.IN THECHALLENGEAND GROUPBATTLE,THERE ARE3OPPORTUNITIES TO FIGHT.THERE ARE AT MOST5RANDOM MATCHES.",
+          "confidence": 0.944,
+          "text_ar": "لقد قرأت القواعد. في التحدي ومعركة المجموعات، هناك 3 فرص للقتال. وهناك 5 مباريات عشوائية على الأكثر."
+        },
+        {
+          "text": "COUDDCODICADC AT",
+          "confidence": 0.751,
+          "text_ar": "صوت اصطدام"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "POURPEOPLEAREAT THE SAMELEVELASME, ANDNONEOFTHEM WILL CHALLENGE..",
+          "confidence": 0.834,
+          "text_ar": "أربعة أشخاص في نفس مستواي، ولن يتحداني أي منهم..."
+        },
+        {
+          "text": "I GOT G POINTS NOW.I USEDONEOPPORTUNITY, ANDI STILL HAVE TWO. ONEINCHALLENGE,THE OTHER IN THE GROUP BATTLE.",
+          "confidence": 0.924,
+          "text_ar": "لدي 6 نقاط الآن. استخدمت فرصة واحدة، وما زلت أمتلك اثنتين. واحدة في التحدي، والأخرى في معركة المجموعات."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "THAT MEANS I CAN ONLY GET 7 POINTS AT MOST.AS FOR THE REST, IT'S ON YOU GUYS.",
+          "confidence": 0.89,
+          "text_ar": "هذا يعني أنه يمكنني الحصول على 7 نقاط كحد أقصى. أما الباقي، فالأمر متروك لكم."
+        },
+        {
+          "text": "ALL RIGHT.I'LL GO NEXT!I'M JOINING THE ARMED COMBAT!",
+          "confidence": 0.952,
+          "text_ar": "حسناً. سأذهب أنا التالي! سأشارك في القتال المسلح!"
+        },
+        {
+          "text": "NAIL THE MOON WORSHIPING SCHOOL, HAN DAPENG!",
+          "confidence": 0.948,
+          "text_ar": "اقضِ على طقوس عبادة القمري، يا هان دابنغ!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": []
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "GOT IT. YOU'RE SUCH A BADBOY, HUH? BUT I LIKE IT!",
+          "confidence": 0.909,
+          "text_ar": "فهمت. أنت وغد مشاغب حقاً، أليس كذلك؟ لكن هذا يعجبني!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.962,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "WHY AM I FEELING A BIT ANXIOUS ABOUT THIS?",
+          "confidence": 0.949,
+          "text_ar": "لماذا أشعر ببعض القلق حيال هذا؟"
+        },
+        {
+          "text": "THEY JUST WON A BATTLE AND SO MANY POINTS.IT'S OK TO CELEBRATE.",
+          "confidence": 0.932,
+          "text_ar": "لقد فازوا للتو بمعركة وحصلوا على الكثير من النقاط. لا بأس في الاحتفال."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "A while later, Armed Combat Ring",
+          "confidence": 0.909,
+          "text_ar": "بعد ที่ حيز، حلبة القتال المسلح"
+        },
+        {
+          "text": "WHO ELSE?!",
+          "confidence": 0.991,
+          "text_ar": "من غيري؟!l"
+        },
+        {
+          "text": "Hong of the Moon Worshiping School, Mid Captain",
+          "confidence": 0.963,
+          "text_ar": "هونغ من مدرسة عبادة القمر، قائد متوسط"
+        },
+        {
+          "text": "AFTER THIS CHALLENGE, I'VE WON THREE BATTLES.",
+          "confidence": 0.94,
+          "text_ar": "بعد هذا التحدي، فزت بثلاث معارك."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "NOT BAD,HUH? HUMPH, I'M THE BEST COMBATANTIN THIS WHOLE TEST!",
+          "confidence": 0.911,
+          "text_ar": "ليس سيئاً، أليس كذلك؟ تبّاً، أنا أفضل مقاتل في هذا الاختبار بأكمله!"
+        },
+        {
+          "text": "HONG OF THE MOON WORSHIPING SCHOOL WINS!YOU GOT ONE MOREPOINT.ANYMID CAPTAIN OR LOWER THAN THATIS ALLOWED TO CHALLENGE.",
+          "confidence": 0.941,
+          "text_ar": "يفوز هونغ من مدرسة عبادة القمر! لقد حصلت على نقطة إضافية. يُسمح لأي قائد متوسط أو أقل بالتحدي."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "I'LL DO IT!HAN DAPENG OF THE KING MOUNTAIN,A HIGHER TUTOR,IS CHALLENGING!",
+          "confidence": 0.943,
+          "text_ar": "سأفعلها! هان دابنغ من جبل الملك، وهو معلم أعلى، يتقدم للتحدي!"
+        }
+      ]
+    }
+  ]
+}
