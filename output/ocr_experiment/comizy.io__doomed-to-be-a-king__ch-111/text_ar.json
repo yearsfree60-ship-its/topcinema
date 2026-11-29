@@ -1,0 +1,989 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "111",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter111:IShouldn'tHave Pretendedto BeMr.YipMan Adapted from the novel of the same title",
+          "confidence": 0.941,
+          "text_ar": "الفصل ١١١: ما كان لي أن أُدّعي أنني المعلم ييب مان - مقتبس عن الرواية التي تحمل نفس الاسم"
+        },
+        {
+          "text": "HMM...I SHOULDN'T HAVE BRAGGED ABOUT MYSELF.",
+          "confidence": 0.96,
+          "text_ar": "ممم... ما كان لي أن أبالغ في مدح نفسي."
+        },
+        {
+          "text": "BUT THIS CHIEFTAIN IS COMPETENT, TOO.",
+          "confidence": 0.965,
+          "text_ar": "لكن هذا الزعيم كفء أيضاً."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "YIP MAN? HIS BOXING SKILLS ARE CALLED WING CHUN? I'VE NEVER HEARD OF IT.",
+          "confidence": 0.954,
+          "text_ar": "ييب مان؟ مهاراته في الملاكمة تُدعى وينغ تشون؟ لم أسمع بها من قبل."
+        },
+        {
+          "text": "I CAN'T DEFEAT THEM BOTH ON MY OWINI",
+          "confidence": 0.703,
+          "text_ar": "لا يمكنني هزيمتهما معاً بمفردي!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "ONIN.",
+          "confidence": 0.743,
+          "text_ar": "هاه."
+        },
+        {
+          "text": "WI WEBNOVEL",
+          "confidence": 0.851,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "MY PEOPLE WERE ALL KILLED.",
+          "confidence": 0.948,
+          "text_ar": "لقد قُتل قومي جميعاً."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "RUN!",
+          "confidence": 0.958,
+          "text_ar": "اهرب!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "FLY-OVER-THE-GRASS ?!",
+          "confidence": 0.895,
+          "text_ar": "التحليق فوق العشب؟!"
+        },
+        {
+          "text": "WEBNOE",
+          "confidence": 0.857,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "HOM",
+          "confidence": 0.788,
+          "text_ar": "أرغ..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": []
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "IFEEL TARGETED BYALOTOF SWORDS...",
+          "confidence": 0.965,
+          "text_ar": "أشعر أنني مستهدف بالكثير من السيوف..."
+        },
+        {
+          "text": "WWEBNOVEL",
+          "confidence": 0.915,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "BLC",
+          "confidence": 0.243,
+          "text_ar": "هاه..."
+        },
+        {
+          "text": "WIND SWORD...",
+          "confidence": 0.923,
+          "text_ar": "سيف الرياح..."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "HOM... S",
+          "confidence": 0.228,
+          "text_ar": "آه... س..."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "PIERCE.",
+          "confidence": 0.997,
+          "text_ar": "اختراق."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 16,
+      "sentences": []
+    },
+    {
+      "page": 14,
+      "image_id": 18,
+      "sentences": []
+    },
+    {
+      "page": 15,
+      "image_id": 19,
+      "sentences": []
+    },
+    {
+      "page": 16,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "ENHANCER SHAW, THE WIND SWORDSMAN...",
+          "confidence": 0.952,
+          "text_ar": "المعزز شاو، سياف الرياح..."
+        },
+        {
+          "text": "YOU'RE WORTH YOUR REPUTATION..",
+          "confidence": 0.944,
+          "text_ar": "أنت تستحق سمعتك حقاً.."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "INDEED,THE SHORTER ONE'S NAME IS, THE FIERCER HE'LL BE.",
+          "confidence": 0.923,
+          "text_ar": "حقاً، كلما كان اسم المرء أقصر، كلما كان أشد شراسة."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 23,
+      "sentences": []
+    },
+    {
+      "page": 19,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "THATWASJUST LIKEA SNIPER RIFLEREINFORCED BY WIND!",
+          "confidence": 0.956,
+          "text_ar": "كان ذلك أشبه برصاصة قناص مدعومة بالرياح!"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "WHOA!YOU OK, BLDDY?",
+          "confidence": 0.916,
+          "text_ar": "وه! هل أنت بخير أيها الصديق؟"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "EENOVGL",
+          "confidence": 0.654,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "COUGH..",
+          "confidence": 0.903,
+          "text_ar": "سعال.."
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "YEAH,I'M GOOD. JUST NEED SOME REST.",
+          "confidence": 0.982,
+          "text_ar": "نعم، أنا بخير. أحتاج فقط لبعض الراحة."
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.967,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "SOME PILLS WILL HELP. THIS IS JUST THE FIRST BATCH OF PURSUERS.I'D BETTER GET GOING",
+          "confidence": 0.924,
+          "text_ar": "ستساعد بعض الحبوب العلاجية. هذه مجرد الدفعة الأولى من المطاردين. من الأفضل أن أرحل"
+        },
+        {
+          "text": "COME ON! WHY DOES EVERYBODY HERE LIKESTO",
+          "confidence": 0.923,
+          "text_ar": "توقف! لماذا يحب الجميع هنا"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "W FIGHT TO THE LAST BREATH?",
+          "confidence": 0.461,
+          "text_ar": "القتال حتى آخر أنفاسهم؟"
+        },
+        {
+          "text": "SAVE THE PILLS.TRY THIS.",
+          "confidence": 0.967,
+          "text_ar": "وفر الحبوب. جرب هذا."
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "THE LV.2 MAGIC FOUNTAIN WATER MADE IN THE KING MOUNTAIN?!",
+          "confidence": 0.959,
+          "text_ar": "ماء النافورة السحرية من المستوى الثاني المصنوع في جبل الملك؟!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.971,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "YOU KNOW THIS?",
+          "confidence": 0.947,
+          "text_ar": "أتعرف هذا؟"
+        },
+        {
+          "text": "A FRIEND OF MINE",
+          "confidence": 0.988,
+          "text_ar": "صديق لي"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "GAVEMESOME LV.1WATERS THE OTHER DAY.",
+          "confidence": 0.977,
+          "text_ar": "أعطاني بعض مياه المستوى الأول ذات يوم."
+        },
+        {
+          "text": "THIS WATER IS MLICH MORE EFFECTIVE THAN PILLS,BUT WE CAN'T BUY IT IN THE MARKET.",
+          "confidence": 0.946,
+          "text_ar": "هذا الماء أكثر فعالية بكثير من الحبوب، لكن لا يمكننا شراؤه من السوق."
+        },
+        {
+          "text": "WELL THEN,THANK YOU, BUDDY.",
+          "confidence": 0.883,
+          "text_ar": "حسن إذن، شكراً لك يا صديقي."
+        },
+        {
+          "text": "WEBNOVEL 贝",
+          "confidence": 0.123,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "YOUR FRIEND? I GAVE THE WATERS TO JUST A FEW PEOPLE.DOES THAT MEANWE HAVE A MUTUAL FRIEND? W",
+          "confidence": 0.322,
+          "text_ar": "صديقك؟ لقد أعطيت الماء لعدد قليل من الناس فقط. أيعني ذلك أن لدينا صديقاً مشتركاً؟"
+        },
+        {
+          "text": "HEY! WHAT IF THE WATER IS POISONOUS?",
+          "confidence": 0.932,
+          "text_ar": "مهلاً! ماذا لو كان الماء مسموماً؟"
+        },
+        {
+          "text": "IS EVERY SWORDSMANIN THIS WORLD THAT TRUSTING?",
+          "confidence": 0.945,
+          "text_ar": "أكل سياف في هذا العالم بهذه السذاجة والثقة؟"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "HAD YOU INTENDED TO HURT ME,YOU WOULD'VE DONE IT BY NOW?",
+          "confidence": 0.936,
+          "text_ar": "لو كنت تنوي إيذائي، لكنت فعلت ذلك بحلول الآن؟"
+        },
+        {
+          "text": "HMM.THAT MAKES SENSE...",
+          "confidence": 0.92,
+          "text_ar": "مم. هذا منطقي..."
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "YOU HELD A GRUDGE AGAINST THE BLOOD SEA,AND DESTROYED THEIR STRONGHOLDIN THE EAST COUNTY?",
+          "confidence": 0.946,
+          "text_ar": "أكنت تحقد على بحر الدماء، ودمرت معقلهم في المقاطعة الشرقية؟"
+        },
+        {
+          "text": "I DID. THEY RUINED ONE OFMYELDER BROTHERSLIFEWITH THE HELL FLOWERS. I'M GONNAWIPE THEM ALL OUT!",
+          "confidence": 0.944,
+          "text_ar": "فعلت. لقد دمروا حياة أحد إخوتي الأكبر سناً بزهور الجحيم. سأمحوهم عن آخِرهم!"
+        },
+        {
+          "text": "OH,I'M SORRY.I DIDN'TKNOW THAT...",
+          "confidence": 0.914,
+          "text_ar": "أه، أنا آسف. لم أكن أعلم ذلك..."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "IT'S OK. MY BROTHER'S STILL BREATHING,BUT HE HAS LOST HIS MIND.",
+          "confidence": 0.938,
+          "text_ar": "لا بأس. أخي ما زال يتنفس، لكنه فقد صوابه."
+        },
+        {
+          "text": "WE WERE GONNALOCK HIM UP TO GET HIM CLEAN...",
+          "confidence": 0.877,
+          "text_ar": "كنا سنحبسه لكي يتعافى..."
+        },
+        {
+          "text": "THATDRUGIS HIGHLYADDICTIVE, ISN'TIT?",
+          "confidence": 0.982,
+          "text_ar": "ذلك المخدر شديد الإدمان، أليس كذلك؟"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 41,
+      "sentences": [
+        {
+          "text": "BUT THEN HE RAN AWAY. I'M HERE TO FIND HIM.",
+          "confidence": 0.95,
+          "text_ar": "لكنه هرب بعد ذلك. أنا هنا لأجده."
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "WHENISTOPPEDBY THE EAST COUNTY,I STUMBLED ACROSS THE STRONGHOLD OF THE BLOOD SEA,SO I SET IT ON FIRE.",
+          "confidence": 0.9,
+          "text_ar": "عندما توقفت عند المقاطعة الشرقية، صادفت معقل بحر الدماء، فأضرمت النيران فيه."
+        },
+        {
+          "text": "OH,AND KILLED A COUPLE MINIONS BY THE WAY.",
+          "confidence": 0.955,
+          "text_ar": "أه، وقتلت بضع أتباع في طريقنا."
+        },
+        {
+          "text": "EXCELLENT JOB, BUDDY!DID YOU KNOW YOU WERE UP AGAINST A BUNCH OF SPIRITS?",
+          "confidence": 0.925,
+          "text_ar": "عمل ممتاز يا صديقي! أكنت تعلم أنك تواجه مجموعة من الأرواح؟"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "Awesome!",
+          "confidence": 0.988,
+          "text_ar": "رائع!"
+        },
+        {
+          "text": "LWEBNO",
+          "confidence": 0.869,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "SERIOUSLY? YOU JUST DECLARED WAR ON THEM WITHOUT SCOUTINGAROUND WN FIRST?!",
+          "confidence": 0.481,
+          "text_ar": "أحقاً؟ لقد أعلنت الحرب عليهم هكذا دون استطلاع المنطقة أولاً؟!"
+        },
+        {
+          "text": "OH,I'MFLATTERED. YOU AREBRILLIANT, TOO, MR.YIP! I MEAN,WING CHUN, AND THE BLUE FLAMES. THAT CHIEFTAIN WAS COMPLETELY DEFENCELESSIN THE END!",
+          "confidence": 0.922,
+          "text_ar": "أه، إطراؤك يغمرني. أنت بارع أيضاً، أيها السيد ييب! أعني، وينغ تشون، والنيران الزرقاء. لقد أصبح ذلك الزعيم عاجزاً عن الدفاع تماماً في النهاية!"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.93,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "ACTUALLY, MR. YIP MAN WAS A DECEASED KUNGFUEXPERTINMY HOMETOWN.",
+          "confidence": 0.977,
+          "text_ar": "في الواقع، كان السيد ييب مان خبيراً متوفى في فنون القتال في مسقط رأسي."
+        },
+        {
+          "text": "HE WAS PROFICIENT IN WING CHUN,AND I WAS JUST PUTTING ON A SHOW.MY NAME IS SU YU.",
+          "confidence": 0.907,
+          "text_ar": "كان ماهراً في وينغ تشون، وما كنتم تروونه لم يكن سوى استعراض. اسمي سو يو."
+        },
+        {
+          "text": "OUNTG",
+          "confidence": 0.641,
+          "text_ar": "أونتغ"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "OH, MR. SU. NICE TO MEET YOU! BUT, DON'T PRETEND TO BE A MARTIAL ART EXPERT AGAIN.",
+          "confidence": 0.909,
+          "text_ar": "أه، أيها السيد سو. سررت بمعرفتك! ولكن، لا تتظاهر بأنك خبير فنون قتالية مرة أخرى."
+        },
+        {
+          "text": "OF COURSE, THANKS.I WAS ONLY RECITING MR.YIP'S PET PHRASE.",
+          "confidence": 0.931,
+          "text_ar": "بالطبع، شكراً لك. كنت أقتبس عبارة السيد ييب الشهيرة فحسب."
+        },
+        {
+          "text": "PEOPLE IN THIS WORLDARE ALL SERIOUS ABOUT MARTIAL ARTS AND THEIR KUNGFU PLEDGES...",
+          "confidence": 0.939,
+          "text_ar": "الناس في هذا العالم يأخذون فنون القتال وعهود الكونغ فو بجدية شديدة..."
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "image_id": 49,
+      "sentences": [
+        {
+          "text": "WHATARE YOU GONNA DO NEXT?",
+          "confidence": 0.932,
+          "text_ar": "ماذا ستفعل بعد ذلك؟"
+        },
+        {
+          "text": "YIP MAN? WAS HE A PRINCIPAL? I'VE NEVER HEARD OF HIM.",
+          "confidence": 0.928,
+          "text_ar": "ييب مان؟ أكان مديراً؟ لم أسمع به من قبل."
+        },
+        {
+          "text": "IT'LLBE GREATIF WE GO ON THE SAME WAY.",
+          "confidence": 0.901,
+          "text_ar": "سيكون رائعاً لو سلكنا نفس الطريق."
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "I'M GOING TO THE WEST BORDER OF THE EAST COUNTY.",
+          "confidence": 0.963,
+          "text_ar": "أنا ذاهب إلى الحدود الغربية للمقاطعة الشرقية."
+        },
+        {
+          "text": "RUMOR SAYS THAT MY BROTHER WAS SEEN AROUND THERE.I'M GONNA CHECK IT OUT.",
+          "confidence": 0.935,
+          "text_ar": "تقول الشائعات إنه شوهد بالقرب من هناك. سأذهب للتحقق من الأمر."
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "WHAT ABOUT YOU?",
+          "confidence": 0.815,
+          "text_ar": "وماذا عنك؟"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "I'M HEADING TO THE LUOYUN MOUNTAINS, TO HELP ONE OFMY BROTHERSASWELL. TOO BAD WE HAVE TO PART OUR WAYS HERE",
+          "confidence": 0.909,
+          "text_ar": "أنا متوجه إلى جبال لويون، لمساعدة أحد إخوتي أيضاً. من المؤسف أن علينا مفارقة بعضنا هنا."
+        },
+        {
+          "text": "THIS DUDE IS A LITTLEBIT FRIVOLOUS AND CHEATING,BUT HE'S SORT OF A GOOD MAN.",
+          "confidence": 0.921,
+          "text_ar": "هذا الفتى طائش ومحتال بعض الشيء، لكنه شخص طيب نوعاً ما."
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 55,
+      "sentences": [
+        {
+          "text": "OK. THEN WE'D BETTER GET GOING.THANK YOU FOR SAVING MY LIFE, MR.SU.",
+          "confidence": 0.952,
+          "text_ar": "حسناً. إذن من الأفضل أن نتحرك. شكراً لإنقاذ حياتي، أيها السيد سو."
+        },
+        {
+          "text": "WHAT'S THIS? HIGH-FIVE FOR \"YES\"?",
+          "confidence": 0.963,
+          "text_ar": "ما هذا؟ ضربة كف للموافقة؟"
+        },
+        {
+          "text": "WUNTAIN",
+          "confidence": 0.878,
+          "text_ar": "مونتين"
+        },
+        {
+          "text": "LET'S HAVEAKUNGFU COMPETITION WHEN WE SEE",
+          "confidence": 0.934,
+          "text_ar": "لنخض منافسة في فنون القتال عندما"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "EACH OTHER NEXT TIME.",
+          "confidence": 0.939,
+          "text_ar": "نلتقي في المرة القادمة."
+        },
+        {
+          "text": "ARE YOU SERIOUS?",
+          "confidence": 0.936,
+          "text_ar": "أتمزح معي؟"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "DEAL!",
+          "confidence": 0.98,
+          "text_ar": "اتفقنا!"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 58,
+      "sentences": [
+        {
+          "text": "GREAT! THAT'S MY BUDDY!",
+          "confidence": 0.935,
+          "text_ar": "عظيم! هذا هو صديقي حقاً!"
+        },
+        {
+          "text": "MUST YOU BE SO AGGRESSIVE? YOU WANT ME TO FIGHT AGAINST YOUR SWORDS WITH MY BOXING SKILLS?",
+          "confidence": 0.893,
+          "text_ar": "أينبغي أن تكون عدوانياً هكذا؟ أتريد مني أن أحارب سيوفك بمهاراتي في الملاكمة؟"
+        },
+        {
+          "text": "NOT A CHANCE! NOTIFIGRAB SOME HANDY WEAPONS FIRST.",
+          "confidence": 0.935,
+          "text_ar": "لا توجد فرصة! ليس قبل أن أحصل على بعض الأسلحة المفيدة أولاً."
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "SEE YOU AROUND.",
+          "confidence": 0.961,
+          "text_ar": "أراك لاحقاً."
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 60,
+      "sentences": [
+        {
+          "text": "OH, ONE MORE THING. WHAT'S YOUR ELDER BROTHER'S NAME?I MEAN,I CAN TAKE CARE OF HIM FOR YOU IF I MEET HIM.",
+          "confidence": 0.936,
+          "text_ar": "أه، شيء آخر. ما اسم أخيك الأكبر؟ أعني، يمكنني الاعتناء به نيابة عنك إن التقيت به."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.971,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "image_id": 61,
+      "sentences": [
+        {
+          "text": "DO I TELL HIM OR NOT?",
+          "confidence": 0.879,
+          "text_ar": "أأخبره أم لا؟"
+        },
+        {
+          "text": "JUST TRUST HIMONE MORE TIME.",
+          "confidence": 0.98,
+          "text_ar": "ثق به مرة أخرى."
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "His name is Yang' Bufan.",
+          "confidence": 0.873,
+          "text_ar": "اسمه يانغ بوفان."
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "image_id": 63,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.96,
+          "text_ar": "ويبنوفل"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 64,
+      "sentences": []
+    },
+    {
+      "page": 55,
+      "image_id": 65,
+      "sentences": []
+    },
+    {
+      "page": 56,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "家 我是霸玉",
+          "confidence": 0.105,
+          "text_ar": "أنا بايو"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "image_id": 67,
+      "sentences": [
+        {
+          "text": "HERO VS EULTIVATOR",
+          "confidence": 0.442,
+          "text_ar": "البطل ضد المزارع"
+        },
+        {
+          "text": "WWW.MANGAECLIPSE.COM",
+          "confidence": 0.96,
+          "text_ar": "دبليو دبليو دبليو डॉट مانغا إكلبس دوت كوم"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 68,
+      "sentences": [
+        {
+          "text": "霸天战皇 ooiW",
+          "confidence": 0.385,
+          "text_ar": "إمبراطور الحرب بايتيان"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "image_id": 69,
+      "sentences": [
+        {
+          "text": "mA L g R 0 D",
+          "confidence": 0.513,
+          "text_ar": "إم أ ل ج آر 0 دي"
+        },
+        {
+          "text": "Story By Joshua Elder",
+          "confidence": 0.944,
+          "text_ar": "القصة بقلم جوشوا إلدر"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "The Avatar",
+          "confidence": 0.917,
+          "text_ar": "الأفاتار"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "image_id": 71,
+      "sentences": [
+        {
+          "text": "女阅罗的 住务指南",
+          "confidence": 0.765,
+          "text_ar": "دليل مهمة الروخو"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "image_id": 72,
+      "sentences": []
+    },
+    {
+      "page": 63,
+      "image_id": 73,
+      "sentences": []
+    },
+    {
+      "page": 64,
+      "image_id": 74,
+      "sentences": []
+    },
+    {
+      "page": 65,
+      "image_id": 75,
+      "sentences": [
+        {
+          "text": "TheToly",
+          "confidence": 0.965,
+          "text_ar": "التولي"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "image_id": 76,
+      "sentences": []
+    },
+    {
+      "page": 67,
+      "image_id": 77,
+      "sentences": []
+    },
+    {
+      "page": 68,
+      "image_id": 78,
+      "sentences": [
+        {
+          "text": "到 loraine",
+          "confidence": 0.125,
+          "text_ar": "إلى لورين"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "image_id": 79,
+      "sentences": []
+    },
+    {
+      "page": 70,
+      "image_id": 80,
+      "sentences": [
+        {
+          "text": "は苦 久 -",
+          "confidence": 0.158,
+          "text_ar": "هاه..."
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "image_id": 81,
+      "sentences": []
+    },
+    {
+      "page": 72,
+      "image_id": 82,
+      "sentences": []
+    },
+    {
+      "page": 73,
+      "image_id": 83,
+      "sentences": [
+        {
+          "text": "偽物敵压さした",
+          "confidence": 0.823,
+          "text_ar": "تم قمع المحتالين"
+        },
+        {
+          "text": "本物 2日や 聖女 私 のようです",
+          "confidence": 0.131,
+          "text_ar": "الحقيقي اليوم هو القديسة بالنسبة لي يبدو"
+        },
+        {
+          "text": "内才卜有配 馬子",
+          "confidence": 0.642,
+          "text_ar": "نيانتساي بو يو مابو"
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "image_id": 84,
+      "sentences": []
+    },
+    {
+      "page": 75,
+      "image_id": 85,
+      "sentences": [
+        {
+          "text": "1622H OPEN",
+          "confidence": 0.762,
+          "text_ar": "١٦٢٢ إتش أوبن"
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "image_id": 86,
+      "sentences": [
+        {
+          "text": "Beyond",
+          "confidence": 0.977,
+          "text_ar": "ما وراء"
+        }
+      ]
+    },
+    {
+      "page": 77,
+      "image_id": 87,
+      "sentences": [
+        {
+          "text": "RE:START 【回帰プレイヤーの 【最强伝说】",
+          "confidence": 0.761,
+          "text_ar": "إعادة البدء: [الأسطورة القصوى] للاعب العائد"
+        }
+      ]
+    }
+  ]
+}
