@@ -1,0 +1,198 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "135",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter135: The First Fight Shall Start with Me, Bai Xiaolong Adapted from the novel of the same title",
+          "confidence": 0.931,
+          "text_ar": "الفصل 135: أول قتال سيبدأ معي، باي شياولونغ. مقتبس من الرواية التي تحمل نفس الاسم."
+        },
+        {
+          "text": "Tianyuan City",
+          "confidence": 0.932,
+          "text_ar": "مدينة تيانيوان"
+        },
+        {
+          "text": "Tianyuan City",
+          "confidence": 0.968,
+          "text_ar": "مدينة تيانيوان"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "ACCORDING TO THE INFORMATIONTHATWE LEARNEDFROMTHE HOTEL MANAGER,THESCHOOLTEST IS BEING HELD IN THIS TIANYUANCITY,BUT WE'RE ONE DAY LATE,IT HAS ALREADYBEGUN.",
+          "confidence": 0.911,
+          "text_ar": "وفقًا للمعلومات التي جمعناها من مدير الفندق، يُقام اختبار المدرسة في مدينة تيانيوان هذه، لكننا تأخرنا يومًا واحدًا، فقد بدأ بالفعل."
+        },
+        {
+          "text": "Test Site, Tianyun Country",
+          "confidence": 0.973,
+          "text_ar": "موقع الاختبار، دولة تيانيون"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "Test Site",
+          "confidence": 0.917,
+          "text_ar": "موقع الاختبار"
+        },
+        {
+          "text": "THE TEST WONT BEOVERIN10 DAYS.WECAN REGISTER ATANY TIME.",
+          "confidence": 0.958,
+          "text_ar": "لن ينتهي الاختبار خلال 10 أيام. يمكننا التسجيل في أي وقت."
+        },
+        {
+          "text": "THE TEST WON'T BE OVER IN 1O DAYS.WE CAN REGISTER AT ANY TIME.",
+          "confidence": 0.925,
+          "text_ar": "لن ينتهي الاختبار خلال 10 أيام. يمكننا التسجيل في أي وقت."
+        },
+        {
+          "text": "TAKE ALOOK!THE GOLD SPEAR SCHOOL IS RECRUITING DISCIPLES.WE'LL BE A LV.1SCHOOL TOMORROW. JOIN US NOW!",
+          "confidence": 0.946,
+          "text_ar": "انظروا! مدرسة الرمح الذهبي تجند التلاميذ. سنكون مدرسة من المستوى الأول غدًا. انضموا إلينا الآن!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "OUR IRON FIST SCHOOL IS GONNA TAKEAPLACE OFTHE FIRST THREE WINNERS! JOIN US BEFORE YOUREGRET IT!",
+          "confidence": 0.941,
+          "text_ar": "مدرسة القبضة الحديدية الخاصة بنا ستأخذ مكانة بين الفائزين الثلاثة الأوائل! انضموا إلينا قبل أن تندموا!"
+        },
+        {
+          "text": "SUGARCOATED HAWS...",
+          "confidence": 0.969,
+          "text_ar": "حبوب الزعرور المغطاة بالسكر..."
+        },
+        {
+          "text": "HEY,BUDDY.WANT SOME BOXINGSECRET RECORDS?",
+          "confidence": 0.969,
+          "text_ar": "أيها الصديق، أتريد بعض السجلات السرية للملاكمة؟"
+        },
+        {
+          "text": "PRE-BATTLE SCHOO ASSESSMENTS!RUMORSON THE GRAPEVINE!THEYONLY COST YOU1OMIQS!WHATA",
+          "confidence": 0.967,
+          "text_ar": "تقييمات المدارس قبل المعركة! شائعات من هنا وهناك! تكلف 10 من عملات الميقي فقط! يا لها من"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "BARGAIN!",
+          "confidence": 0.993,
+          "text_ar": "صفقة رابحة!"
+        },
+        {
+          "text": "HEE!",
+          "confidence": 0.982,
+          "text_ar": "هيه!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": []
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "THE BUTTERFLY SHADOWSCHOOL WINS!YOUGOT ONE POINT!",
+          "confidence": 0.975,
+          "text_ar": "مدرسة ظل الفراشة تفوز! لقد حصلت على نقطة واحدة!"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.957,
+          "text_ar": "الروايات المصورة"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "OUCH...THAT HURTS!",
+          "confidence": 0.921,
+          "text_ar": "آه... هذا مؤلم!"
+        },
+        {
+          "text": "THE MARTIAL WORLD IS CRUEL...ALL I HAVE TO DO ISPRACTICE THE FLY-OVER-THE-GRASS SKILLS. MR. SU TOLD ME THAT IT'SOK TORUNIF - YOU CAN'T WIN!",
+          "confidence": 0.735,
+          "text_ar": "عالم فنون القتال قاسي... كل ما علي فعله هو ممارسة مهارات الطيران فوق العشب. أخبرني السيد سو أنه لا بأس بالهرب إذا لم تستطِع الفوز!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "WELL, IS HE TELLING THE TRUTH?",
+          "confidence": 0.935,
+          "text_ar": "حقًا، هل يقول الحقيقة؟"
+        },
+        {
+          "text": "YEAH.GET USED TO IT.MR. SU'S NOT ALWAYS DOING THINGS BYTHEBOOK. HE'SA NICE GUY.",
+          "confidence": 0.931,
+          "text_ar": "نعم. اعتادوا على الأمر. السيد سو لا يلتزم دائما بالقواعد بحذافيرها. إنه شخص لطيف."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "THE ORGANIZERS ARE QUITE STINGY. WHATDOESIT HURT TO PUT SOME CHAIRS AND TABLES HERE?",
+          "confidence": 0.963,
+          "text_ar": "المنظمون بخلاء حقًا. ما الضير في وضع بعض الكراسي والطاولات هنا؟"
+        },
+        {
+          "text": "MR.SU...",
+          "confidence": 0.937,
+          "text_ar": "السيد سو..."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "WE'VEFIGURED OUT THE RULES.CHECK THIS OUT...",
+          "confidence": 0.942,
+          "text_ar": "لقد اكتشفنا القواعد. انظروا إلى هذا..."
+        },
+        {
+          "text": "REGISTER THE INFORMATIONOFTHE SCHOOL AND PARTICIPANTS WITH THE STAFFOFTHE SCHOOL ASSOCIATION,AND GET THE ENTRY CARDS.",
+          "confidence": 0.946,
+          "text_ar": "سجلوا معلومات المدرسة والمشاركين لدى موظفي رابطة المدارس، واحصلوا على بطاقات الدخول."
+        }
+      ]
+    }
+  ]
+}
