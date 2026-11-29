@@ -1,0 +1,177 @@
+{
+  "original_bytes": 671580,
+  "compressed_bytes": 302718,
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "108",
+  "source_url": "https://comizy.io/doomed-to-be-a-king/chapter-108",
+  "chapter_slug": "comizy.io__doomed-to-be-a-king__ch-108",
+  "manga_title": "Doomed To Be A King",
+  "page_layout": "webtoon",
+  "text": "Page 001\n001-1. Chapter108: TheBlood Sea & EnhancerShaw Adaptedfrom the novel of the same title\n001-2. MYNECKIS FREEZING COLD...\n001-3. IS THAT GUY REALLYGONNA FIGHTAGAINSTTHE WILDBOARKING WITH HIS BARE HANDS?\n\nPage 002\n002-1. WHYAMI THINKINGABOUT THIS QUESTION RIGHT NOW?\n002-2. THE BOXING SKILL BOOK:THE ATTACK WILL GET1.5 TIMES STRONGER WHEN THE HOST BECOMESA SPIRIT.\n002-3. THERE'S NO COOLDOWN PERIOD.ANY DEFENCEATTHE SAMELEVELCAN BE CRACKED IMMEDIATELY.\n002-4. +The Blue Flames The Boxing Skill Book\n\nPage 003\n\nPage 004\n004-1. THE HOST'S ATTACK IS INPROPORTION TO THE ACCUMULATIONTIME WHICH CAN BE3 TIMES STRONGER THAN EVER. ANY DEFENCE WITHIN 3 LEVELS HIGHER CAN BE CRACKED DIRECTLY.\n004-2. Fighting Styles The Fake 典\n\nPage 005\n\nPage 006\n006-1. Rl 80 277 WEBNOVEL\n\nPage 007\n007-1. GEEZE!WHY DIDN'T YOUTELL ME EARLIER THAT YOU'RE SO AGGRESSIVE?\n007-2. 2 I'MSURE WHAT WEDID JUST NOW `` COULD WAIT.\n\nPage 008\n008-1. YEAH.THIS IS ON YOU...\n008-2. YOU LIEDTO\n\nPage 009\n009-1. m US...\n009-2. WEBNOVEL\n\nPage 010\n010-1. THE POWER AT SPIRIT'S LEVELIS AWESOME!\n\nPage 011\n011-1. 1THINKI CANKILL ANOX!\n011-2. wm WAIT..IT SOUNDS LIKEI'MBOASTING, BUTIDIDKILLTHE WILDBOARKING JUST NOW...",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter108: TheBlood Sea & EnhancerShaw Adaptedfrom the novel of the same title",
+          "confidence": 0.947
+        },
+        {
+          "text": "MYNECKIS FREEZING COLD...",
+          "confidence": 0.902
+        },
+        {
+          "text": "IS THAT GUY REALLYGONNA FIGHTAGAINSTTHE WILDBOARKING WITH HIS BARE HANDS?",
+          "confidence": 0.908
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "WHYAMI THINKINGABOUT THIS QUESTION RIGHT NOW?",
+          "confidence": 0.96
+        },
+        {
+          "text": "THE BOXING SKILL BOOK:THE ATTACK WILL GET1.5 TIMES STRONGER WHEN THE HOST BECOMESA SPIRIT.",
+          "confidence": 0.939
+        },
+        {
+          "text": "THERE'S NO COOLDOWN PERIOD.ANY DEFENCEATTHE SAMELEVELCAN BE CRACKED IMMEDIATELY.",
+          "confidence": 0.95
+        },
+        {
+          "text": "+The Blue Flames The Boxing Skill Book",
+          "confidence": 0.935
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "THE HOST'S ATTACK IS INPROPORTION TO THE ACCUMULATIONTIME WHICH CAN BE3 TIMES STRONGER THAN EVER. ANY DEFENCE WITHIN 3 LEVELS HIGHER CAN BE CRACKED DIRECTLY.",
+          "confidence": 0.92
+        },
+        {
+          "text": "Fighting Styles The Fake 典",
+          "confidence": 0.131
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "Rl 80 277 WEBNOVEL",
+          "confidence": 0.328
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "GEEZE!WHY DIDN'T YOUTELL ME EARLIER THAT YOU'RE SO AGGRESSIVE?",
+          "confidence": 0.926
+        },
+        {
+          "text": "2 I'MSURE WHAT WEDID JUST NOW `` COULD WAIT.",
+          "confidence": 0.22
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "YEAH.THIS IS ON YOU...",
+          "confidence": 0.872
+        },
+        {
+          "text": "YOU LIEDTO",
+          "confidence": 0.931
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "m US...",
+          "confidence": 0.205
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.961
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "THE POWER AT SPIRIT'S LEVELIS AWESOME!",
+          "confidence": 0.962
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "1THINKI CANKILL ANOX!",
+          "confidence": 0.835
+        },
+        {
+          "text": "wm WAIT..IT SOUNDS LIKEI'MBOASTING, BUTIDIDKILLTHE WILDBOARKING JUST NOW...",
+          "confidence": 0.406
+        }
+      ],
+      "order_method": "webtoon"
+    }
+  ],
+  "image_paths": [
+    "comizy.io__doomed-to-be-a-king/ch-108/002.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/003.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/004.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/005.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/006.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/007.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/008.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/009.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/010.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/011.webp",
+    "comizy.io__doomed-to-be-a-king/ch-108/012.webp"
+  ]
+}
