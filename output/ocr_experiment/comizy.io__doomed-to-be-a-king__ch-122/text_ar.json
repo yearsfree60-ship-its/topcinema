@@ -1,0 +1,194 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "122",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter122: EnhancerShaw-Injured -Adapted fromthe novel of the sametitle-",
+          "confidence": 0.946,
+          "text_ar": "الفصل 122: شو المُعزِّز - مصاب - مقتبس من الرواية التي تحمل نفس الاسم -"
+        },
+        {
+          "text": "BRO SHAW, LET'S FIGHT AGAINST THEM!LIAND BRO TANG XIAO, PROTECT PRINCESS!",
+          "confidence": 0.962,
+          "text_ar": "أيها الأخ شو، لنقاتلهم! وليان والأخ تانغ شياو، احميا الأميرة!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "NO PROBLEM!",
+          "confidence": 0.968,
+          "text_ar": "لا مشكلة!"
+        },
+        {
+          "text": "YOUR MAJESTY THANKS A LOT!",
+          "confidence": 0.941,
+          "text_ar": "جلالتك، شكراً جزيلاً!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "NOT AT ALL! BUT IF YOU TELL ME IN ADVANCE THAT THE PRINCESS IS THE ONE YOU'RE LOOKING FOR,I WOULD COME WITH YOU TOGETHER...",
+          "confidence": 0.939,
+          "text_ar": "على الرحب والسعة! لكن لو أخبرتني مسبقاً أن الأميرة هي من تبحث عنها، لكنت أتيت معك معاً..."
+        },
+        {
+          "text": "WH1Z7",
+          "confidence": 0.816,
+          "text_ar": "سوز..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "ARMOR PENETRATION·METAL CUTTING!!",
+          "confidence": 0.985,
+          "text_ar": "اختراق الدروع·قطع المعدن!!"
+        },
+        {
+          "text": "I WAS LOOKING FOR MY SWORN BRO.BUT ON MY WAY I HEARD THAT THE PRINCESS RETURNED THE ROYAL FAMILY,SO I CAME.",
+          "confidence": 0.918,
+          "text_ar": "كنت أبحث عن أخي بالقسم. لكن في طريقه سمعت أن الأميرة عادت إلى العائلة المالكة، فأتيْت."
+        },
+        {
+          "text": "YOU ALSO DIDN'T TELL ME THAT YOU BIG BRO IS PRINCESS'S ATTENDANT..",
+          "confidence": 0.916,
+          "text_ar": "أنت أيضاً لم تخبرني أن أخاك الأكبر هو مرافق الأميرة..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "WIND·SWORD BLITZ!",
+          "confidence": 0.983,
+          "text_ar": "الرياح·هجوم السيف الخاطف!"
+        },
+        {
+          "text": "HA-HA,THAT MAKES THE TWO OF US.",
+          "confidence": 0.967,
+          "text_ar": "هاها، هذا يجعلنا متعادلين."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "WHAT THE HELLIS THIS!?",
+          "confidence": 0.946,
+          "text_ar": "ما الجحيم هذا!؟"
+        },
+        {
+          "text": "YOU HELP ME STOP THEIR ATTACK WITH YOUR WING CHUN, AND I BEAT THEM WITH MY WEAPON!COMEON!",
+          "confidence": 0.91,
+          "text_ar": "ساعدني في إيقاف هجومهم بأسلوب وين تشون الخاص بك، وسأهزمهم بسلاحي! هيا!"
+        },
+        {
+          "text": "DING DING",
+          "confidence": 0.975,
+          "text_ar": "صليل صليل"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "D*MN!KILL STEAL! BUT WE CAN HAVE A TRY!",
+          "confidence": 0.905,
+          "text_ar": "لعنة! سرقة القتل! لكن يمكننا المحاولة!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.98,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "Wind-Sword Blitz",
+          "confidence": 0.977,
+          "text_ar": "هجوم السيف الخاطف بالرياح"
+        },
+        {
+          "text": "Wing Chun (The Blue Flame Versinn",
+          "confidence": 0.938,
+          "text_ar": "وين تشون (نسخة اللهب الأزرق)"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "STolon",
+          "confidence": 0.318,
+          "text_ar": "مسرق"
+        },
+        {
+          "text": "IT'S MUCH EASIER TO WIELD THIS SKILL!",
+          "confidence": 0.93,
+          "text_ar": "من الأسهل بكثير استخدام هذه المهارة!"
+        },
+        {
+          "text": "HA-HAHA! ONLY IDIOTS WOULD HAVE HARDFIGHT WITH YOU!",
+          "confidence": 0.938,
+          "text_ar": "هاهاها! الأغبياء وحدهم من يخوضون قتالاً شرساً معك!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "SH*T!SOMEONE BYPASSES OUR DEFENSE!",
+          "confidence": 0.97,
+          "text_ar": "تباً! شخص ما تجاوز دفاعنا!"
+        },
+        {
+          "text": "NOWI ONLY NEED TO--WHAT?",
+          "confidence": 0.942,
+          "text_ar": "الآن أنا بحاجة فقط إلى-- ماذا؟"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "PAH",
+          "confidence": 0.99,
+          "text_ar": "بف"
+        }
+      ]
+    }
+  ]
+}
