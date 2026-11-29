@@ -1,0 +1,195 @@
+{
+  "original_bytes": 570666,
+  "compressed_bytes": 293126,
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "95",
+  "source_url": "https://comizy.io/doomed-to-be-a-king/chapter-95",
+  "chapter_slug": "comizy.io__doomed-to-be-a-king__ch-95",
+  "manga_title": "Doomed To Be A King",
+  "page_layout": "webtoon",
+  "text": "Page 001\n001-1. Chapter95: Tumoore,the Orc ASSISTANTS:MENGXIAOSHAN/A2-X/LINGZAI ADAPTEDFROMTHENOVELOFTHESAMETITLE\n001-2. GOD BLESS you...\n001-3. HOW ARE YOUFEELING?\n001-4. SORRY, PRINCE. THEY ARE TOO ASSAULTING.\n\nPage 002\n002-1. B*STARD!HEGOT ABETTERPRESENT, ANDTOOKMY COPYBOOK...\n002-2. MR.SU,DO YOU STILL WANNA PLAY?\n002-3. NING YOUCAI WAS\n\nPage 003\n003-1. HURTEVENBEFOREHE STARTED.OFCOURSE, SU YUIS TAKING THE COUNTYPRINCESS FROMME!\n003-2. WEBNOVEL\n\nPage 004\n004-1. WHAT AREYOU TALKING ABOUT? YOU HAVEBEEN TARGETING MEALLTHE TIME.ROUND ONE IS ABOUT THE WEALTH. ROUND TWO ISABOUT THE KNOWLEDGE.ROUND THREE, I ASSUME,ISABOUT THE FORCE,RIGHT?\n004-2. JUST COME AT ME,BRO!\n\nPage 005\n005-1. THE COPYBOOK IS OUR PROPERTY NOW?\n005-2. GOOD! TUMOORE!\n\nPage 006\n006-1. YEAH!\n006-2. Tumoore, the orc, son of the chief of the Black Iron tribe\n\nPage 007\n007-1. HE'S AN ORC?!\n\nPage 008\n008-1. WEBNOVEL\n\nPage 009\n009-1. THEYLIVE AT THE BORDER OF THE WEST COUNTY.\n009-2. WHOA?!\n\nPage 010\n010-1. WHAT'S HE DOING HERE?!\n\nPage 011\n011-1. OH BOY.THE BORDER OF THE WEST COUNTY IS EXACTLY WHERE MY FATHERAND THEKING CANG ARE GARRISONING.\n011-2. CANGLANG GOT AN ORC SERVANT?! HOW?\n011-3. THE KING CANG HASALREADY TAKEN THEM DOWN?",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter95: Tumoore,the Orc ASSISTANTS:MENGXIAOSHAN/A2-X/LINGZAI ADAPTEDFROMTHENOVELOFTHESAMETITLE",
+          "confidence": 0.961
+        },
+        {
+          "text": "GOD BLESS you...",
+          "confidence": 0.874
+        },
+        {
+          "text": "HOW ARE YOUFEELING?",
+          "confidence": 0.943
+        },
+        {
+          "text": "SORRY, PRINCE. THEY ARE TOO ASSAULTING.",
+          "confidence": 0.944
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "B*STARD!HEGOT ABETTERPRESENT, ANDTOOKMY COPYBOOK...",
+          "confidence": 0.925
+        },
+        {
+          "text": "MR.SU,DO YOU STILL WANNA PLAY?",
+          "confidence": 0.958
+        },
+        {
+          "text": "NING YOUCAI WAS",
+          "confidence": 0.958
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "HURTEVENBEFOREHE STARTED.OFCOURSE, SU YUIS TAKING THE COUNTYPRINCESS FROMME!",
+          "confidence": 0.947
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.972
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "WHAT AREYOU TALKING ABOUT? YOU HAVEBEEN TARGETING MEALLTHE TIME.ROUND ONE IS ABOUT THE WEALTH. ROUND TWO ISABOUT THE KNOWLEDGE.ROUND THREE, I ASSUME,ISABOUT THE FORCE,RIGHT?",
+          "confidence": 0.925
+        },
+        {
+          "text": "JUST COME AT ME,BRO!",
+          "confidence": 0.938
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "THE COPYBOOK IS OUR PROPERTY NOW?",
+          "confidence": 0.957
+        },
+        {
+          "text": "GOOD! TUMOORE!",
+          "confidence": 0.937
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "YEAH!",
+          "confidence": 0.991
+        },
+        {
+          "text": "Tumoore, the orc, son of the chief of the Black Iron tribe",
+          "confidence": 0.926
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "HE'S AN ORC?!",
+          "confidence": 0.949
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.964
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "THEYLIVE AT THE BORDER OF THE WEST COUNTY.",
+          "confidence": 0.956
+        },
+        {
+          "text": "WHOA?!",
+          "confidence": 0.987
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "WHAT'S HE DOING HERE?!",
+          "confidence": 0.964
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "OH BOY.THE BORDER OF THE WEST COUNTY IS EXACTLY WHERE MY FATHERAND THEKING CANG ARE GARRISONING.",
+          "confidence": 0.941
+        },
+        {
+          "text": "CANGLANG GOT AN ORC SERVANT?! HOW?",
+          "confidence": 0.939
+        },
+        {
+          "text": "THE KING CANG HASALREADY TAKEN THEM DOWN?",
+          "confidence": 0.966
+        }
+      ],
+      "order_method": "webtoon"
+    }
+  ],
+  "image_paths": [
+    "comizy.io__doomed-to-be-a-king/ch-95/002.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/003.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/004.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/005.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/006.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/007.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/008.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/009.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/010.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/011.webp",
+    "comizy.io__doomed-to-be-a-king/ch-95/012.webp"
+  ]
+}
