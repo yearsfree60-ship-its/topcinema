@@ -1,0 +1,172 @@
+{
+  "original_bytes": 757498,
+  "compressed_bytes": 468716,
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "115",
+  "source_url": "https://comizy.io/doomed-to-be-a-king/chapter-115",
+  "chapter_slug": "comizy.io__doomed-to-be-a-king__ch-115",
+  "manga_title": "Doomed To Be A King",
+  "page_layout": "webtoon",
+  "text": "Page 001\n001-1. Chapter115: Energy Fountain+BlueFlame -Adapted from the novel of the same title-\n001-2. WHY DID YOU VOMIT BLOOD? YOU'RE A WINNER! THIS IS \"PORCELAIN BUMPING\"!I HAVE NO MONEY TO COMPENSATE YOU!\n001-3. BE QUIET, MAN!\n001-4. DON'T TAKE YOUR LINDESERVED GAIN FOR GRANTED!\n\nPage 002\n002-1. HOW DARE A DIRTY DOG PLAY TRICKS ON ME!\n002-2. LOOK! HIS FIGHTINGSPIRIT BEGINSBURNING AGAIN!?\n\nPage 003\n\nPage 004\n004-1. YOU MUST DIE!\n004-2. FIRE CHOP!!\n004-3. HEY! HEY!I'VE ALREADY GIVEN UP! STOP!\n\nPage 005\n005-1. GIVE UP? YOU THINK YOU'RE SAFE OFF THE ARENA? TODAY YOU MUST DIE!\n\nPage 006\n\nPage 007\n007-1. WHERE ARE THE RULES? I WOULDN'T HAVE MINDED YOUR CRUEL BEHAVIOR OF DISABLING YOUR OPPONENT AT THE ARENA,BUT YOU DIDN'T EVEN RESPECT YOUR OPPONENTOFF THE ARENA! WERE THE RULES YOU SAID BEFORE BULLSHIT?\n007-2. BINGO!EVENTHE ARCHANGEL CAN'T SAVE YOUR LIFE!\n\nPage 008\n008-1. HOHOHO!\n008-2. DOESHE REALLY WANNA KILL NE?!\n\nPage 009\n\nPage 010\n010-1. THE ULTIMATE SKILL-JUDGEMENT-FLAME SWORD!!\n010-2. GOSH!WHY NOT TELL ME YOU CAN'T ACCEPT FAILUREIN ADVANCE!WHOCAN HELP ME?!\n\nPage 011\n011-1. D*MN! STAND UP, BEA MAN!\n011-2. HEY, DON'T GO TOO FAR.",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter115: Energy Fountain+BlueFlame -Adapted from the novel of the same title-",
+          "confidence": 0.964
+        },
+        {
+          "text": "WHY DID YOU VOMIT BLOOD? YOU'RE A WINNER! THIS IS \"PORCELAIN BUMPING\"!I HAVE NO MONEY TO COMPENSATE YOU!",
+          "confidence": 0.925
+        },
+        {
+          "text": "BE QUIET, MAN!",
+          "confidence": 0.951
+        },
+        {
+          "text": "DON'T TAKE YOUR LINDESERVED GAIN FOR GRANTED!",
+          "confidence": 0.923
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "HOW DARE A DIRTY DOG PLAY TRICKS ON ME!",
+          "confidence": 0.937
+        },
+        {
+          "text": "LOOK! HIS FIGHTINGSPIRIT BEGINSBURNING AGAIN!?",
+          "confidence": 0.941
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "YOU MUST DIE!",
+          "confidence": 0.932
+        },
+        {
+          "text": "FIRE CHOP!!",
+          "confidence": 0.934
+        },
+        {
+          "text": "HEY! HEY!I'VE ALREADY GIVEN UP! STOP!",
+          "confidence": 0.947
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "GIVE UP? YOU THINK YOU'RE SAFE OFF THE ARENA? TODAY YOU MUST DIE!",
+          "confidence": 0.937
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "WHERE ARE THE RULES? I WOULDN'T HAVE MINDED YOUR CRUEL BEHAVIOR OF DISABLING YOUR OPPONENT AT THE ARENA,BUT YOU DIDN'T EVEN RESPECT YOUR OPPONENTOFF THE ARENA! WERE THE RULES YOU SAID BEFORE BULLSHIT?",
+          "confidence": 0.938
+        },
+        {
+          "text": "BINGO!EVENTHE ARCHANGEL CAN'T SAVE YOUR LIFE!",
+          "confidence": 0.96
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "HOHOHO!",
+          "confidence": 0.998
+        },
+        {
+          "text": "DOESHE REALLY WANNA KILL NE?!",
+          "confidence": 0.922
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "THE ULTIMATE SKILL-JUDGEMENT-FLAME SWORD!!",
+          "confidence": 0.952
+        },
+        {
+          "text": "GOSH!WHY NOT TELL ME YOU CAN'T ACCEPT FAILUREIN ADVANCE!WHOCAN HELP ME?!",
+          "confidence": 0.95
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "D*MN! STAND UP, BEA MAN!",
+          "confidence": 0.924
+        },
+        {
+          "text": "HEY, DON'T GO TOO FAR.",
+          "confidence": 0.961
+        }
+      ],
+      "order_method": "webtoon"
+    }
+  ],
+  "image_paths": [
+    "comizy.io__doomed-to-be-a-king/ch-115/002.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/003.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/004.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/005.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/006.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/007.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/008.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/009.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/010.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/011.webp",
+    "comizy.io__doomed-to-be-a-king/ch-115/012.webp"
+  ]
+}
