@@ -1,0 +1,141 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "116",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter116: My Target Ran AwayAgain Adapted from the novel of the same title",
+          "confidence": 0.951,
+          "text_ar": "الفصل 116: هدافي هرب مرة أخرى مقتبس من الرواية التي تحمل نفس الاسم"
+        },
+        {
+          "text": "WOW!",
+          "confidence": 0.886,
+          "text_ar": "واو!"
+        },
+        {
+          "text": "GEEZE!",
+          "confidence": 0.991,
+          "text_ar": "يا الهي!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "HOWCOME?!HE'S JUST A LOWER SPIRIT. HOWCOULD HE BLOCK OURDOUBLE ATTACK SKILLS?!",
+          "confidence": 0.938,
+          "text_ar": "كيف يعقل هذا؟! إنه مجرد روح من المرتبة الدنيا. كيف يمكنه صد مهارات هجومنا المزدوجة?!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": []
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "OUR ATTACK AT LEAST AMOUNTSTO THAT OF AMID SPIRIT! THERE MLST BE SOMETHING WRONG WITH HIS FIRE!",
+          "confidence": 0.93,
+          "text_ar": "هجومنا يوازي على الأقل هجوم روح متوسطة! لابد أن هناك خطأ ما في نيرانه!"
+        },
+        {
+          "text": "HUH HUH HUH,GO!",
+          "confidence": 0.93,
+          "text_ar": "هاهاها، اذهب!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": []
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "Hoo!",
+          "confidence": 0.83,
+          "text_ar": "هو!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.93,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "MESSING AROUND WITH FIRE IN FRONT OF ME...",
+          "confidence": 0.888,
+          "text_ar": "العبث بالنار أمامي..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "WELL,YOUR FIRE IS FAR BELOW EXCELLENCE!",
+          "confidence": 0.954,
+          "text_ar": "حسناً، نيرانك أقل بكثير من المستوى الممتاز!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "MOUNTAIN",
+          "confidence": 0.989,
+          "text_ar": "جبل"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.939,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "LET'S MOVE!",
+          "confidence": 0.98,
+          "text_ar": "لننتقل!"
+        },
+        {
+          "text": "WHY?WE'RE JUST ONE STEP TO THE VICTORY! HE'S FIGHTING ALONE...",
+          "confidence": 0.92,
+          "text_ar": "لماذا؟ نحن على بعد خطوة واحدة فقط من النصر! إنه يقاتل بمفرده..."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": []
+    }
+  ]
+}
