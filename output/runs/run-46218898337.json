@@ -252,6 +252,20 @@
           ],
           "originalBytes": 13194118,
           "compressedBytes": 934978
+        },
+        {
+          "label": "الفصل 17",
+          "num": "17",
+          "chNum": 17.0,
+          "sourceUrl": "https://starzmanga.net/manga/doomed-to-be-a-king/17/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.net__doomed-to-be-a-king/ch-17/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.net__doomed-to-be-a-king/ch-17/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.net__doomed-to-be-a-king/ch-17/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.net__doomed-to-be-a-king/ch-17/004.webp"
+          ],
+          "originalBytes": 15310245,
+          "compressedBytes": 1170030
         }
       ]
     }
