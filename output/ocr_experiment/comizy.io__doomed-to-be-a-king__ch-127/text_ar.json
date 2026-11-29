@@ -1,0 +1,259 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "127",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter127: The Significance of EnhancerShaw's Sword Adapted from the novel of the same title",
+          "confidence": 0.939,
+          "text_ar": "الفصل 127: أهمية المعزّز - سيف شو. مقتبس من الرواية التي تحمل نفس الاسم."
+        },
+        {
+          "text": "Bai Xiaoya Bai Xiaolong's elder sister Manager of the Trading Company of the King Mountain",
+          "confidence": 0.93,
+          "text_ar": "باي شياويا، أخت باي شياولونغ الكبرى ومديرة شركة التجارة في جبل الملك."
+        },
+        {
+          "text": "THE MACHETE GANG?",
+          "confidence": 0.985,
+          "text_ar": "عصابة الساطور؟"
+        },
+        {
+          "text": "YES. THEY'RE A LOCAL MAFIA. AND IT'S ANUNWRITTENRULE THATBUSINESSMENCOME TO ANEWPLACEBEARING GIFTS FOR THE LOCALS. THAT'S FOR THE GREATER GOOD.",
+          "confidence": 0.936,
+          "text_ar": "نعم. إنهم مافيا محلية. ومن القاعدة غير المكتوبة أن يأتي رجال الأعمال إلى مكان جديد حاملين الهدايا للسكان المحليين. هذا من أجل المصلحة العامة."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "BUT I'MNOTOK WITH THE PROTECTION FEES.THE REPUTATIONOFOURKING MOUNTAINPRECEDESUSIN THE EAST COUNTY.HOW'S IT POSSIBLE THAT WE'RE SHORT OF SECURITIES?",
+          "confidence": 0.95,
+          "text_ar": "لكنني لست موافقاً على رسوم الحماية. سمعة جبل الملك تسبقنا في المقاطعة الشرقية. كيف يُعقل أن ينقصنا الأمن؟"
+        },
+        {
+          "text": "NICE TRY. HUHHUH~",
+          "confidence": 0.956,
+          "text_ar": "محاولة لطيفة. ههههه~"
+        },
+        {
+          "text": "WE'RE GONNAPROTECT THEBUSINESSESON OUR OWN. WHAT ELSE PLANS DO YOUHAVE?",
+          "confidence": 0.929,
+          "text_ar": "سنحمي الأعمال التجارية بأنفسنا. ما هي الخطط الأخرى لديك؟"
+        },
+        {
+          "text": "THERE ARE THREECOUNTIESIN OUR TIANYUNCOUNTRY:EAST, CENTRAL,AND WEST.FOR NOW WEHAVEBUSINESSESINSEVERAL TOWNS OF THE EAST AND CENTRALCOUNTY.",
+          "confidence": 0.939,
+          "text_ar": "هناك ثلاث مقاطعات في إمبراطوريتنا تيانيون: الشرقية، والوسطى، والغربية. لدينا الآن أعمال تجارية في عدة بلدات بالمقاطعة الشرقية والوسطى."
+        },
+        {
+          "text": "North County 北洲",
+          "confidence": 0.942,
+          "text_ar": "المقاطعة الشمالية (بيتشو)"
+        },
+        {
+          "text": "Central County 中洲郡",
+          "confidence": 0.964,
+          "text_ar": "مقاطعة تشونغتشو"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "Tianyun 天云帝国 Country 东洲郡 南洲郡 East County South County",
+          "confidence": 0.949,
+          "text_ar": "إمبراطورية تيانيون - مقاطعة دونغتشو (الشرقية)، مقاطعة نانتشو (الجنوبية)"
+        },
+        {
+          "text": "West County 西洲",
+          "confidence": 0.965,
+          "text_ar": "المقاطعة الغربية (شيتشو)"
+        },
+        {
+          "text": "INTHEFUTURE,IFWECAN EXPAND THE MARKETSBOTH AT HOME AND ABROAD,WE'LL NEED MOREPEOPLETO SECURE,TRANSPORT, AND STORE THE CARGO.",
+          "confidence": 0.942,
+          "text_ar": "في المستقبل، إذا تمكنا من توسيع الأسواق محلياً وخارجياً، سنحتاج إلى المزيد من الناس لتأمين البضائع ونقلها وتخزينها."
+        },
+        {
+          "text": "-- =- GOD D*MNIT! THEY ARE CHATTING AGAIN?",
+          "confidence": 0.397,
+          "text_ar": "تباً! هل يتحدثون مجدداً؟"
+        },
+        {
+          "text": "HEY,I'M TALKING TO YOU!FOR WHAT'S WORTH,I'MA CHIEFTAIN!",
+          "confidence": 0.899,
+          "text_ar": "مهلاً، أنا أكلمك! بغض النظر عن أي شيء، أنا زعيم قبيلة!"
+        },
+        {
+          "text": "SO I'M GONNAFORMAN EXPRESS TEAMAND SET UP",
+          "confidence": 0.938,
+          "text_ar": "لذا سأقوم بتشكيل فريق سريع وأنشئ..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "SEVERALWAREHOUSESIN GRADUAL.MAKE SURE THAT EACHONEOF THEMIS EQUIPPEDWITHSECURITY GUARDS.",
+          "confidence": 0.945,
+          "text_ar": "عدة مستودعات تدريجياً. تأكد من تجهيز كل منها بحراس أمن."
+        },
+        {
+          "text": "HOW HUMILIATED! FACE MY FURY!",
+          "confidence": 0.924,
+          "text_ar": "يا للإهانة! واجهوا غضبي!"
+        },
+        {
+          "text": "WAIT.HOW MUCH OF THE PROTECTION FFFS IN THF FIDST",
+          "confidence": 0.878,
+          "text_ar": "انتظر. كم تبلغ رسوم الحماية في..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "ESWLTS PLACE?",
+          "confidence": 0.325,
+          "text_ar": "هذا المكان؟"
+        },
+        {
+          "text": "FOR THE SAKEOF THE MAGIC STONES,I'MNOT GOING TOOFAR YET.",
+          "confidence": 0.947,
+          "text_ar": "من أجل الأحجار السحرية، لن أتمادى كثيراً بعد."
+        },
+        {
+          "text": "TEN GRAND MIQS PER MONTH.BUT DUE TO YOUR DISRESPECT,I'M CHARGING YOUTWENTY!",
+          "confidence": 0.933,
+          "text_ar": "عشرة آلاف ميق شهرياً. ولكن بسبب قلة احترامكم، أطلب عشرين ألفاً!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "YOU'D BETTER PAY IT OFF BEFOREI LOSEMY TEMPER!OTHERWISE, YOU SHALL NEVERRUN YOUR BUSINESS HERE IN QINGYUN TOWN!",
+          "confidence": 0.938,
+          "text_ar": "من الأفضل أن تدفعوها قبل أن أفقد أعصابي! وإلا فلن تتمكنوا أبداً من إدارة أعمالكم هنا في بلدة تشينغيون!"
+        },
+        {
+          "text": "TWENTYGRAND MIQS? THAT'S NOT ENOUGH...",
+          "confidence": 0.902,
+          "text_ar": "عشرون ألف ميق؟ هذا لا يكفي..."
+        },
+        {
+          "text": "NOT ENOUGH? WHAT'SHE THINKING?",
+          "confidence": 0.973,
+          "text_ar": "لا يكفي؟ بماذا يفكر؟"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "IN MY OPINION, IT SHOULD BE AT LEAST100 GRAND.",
+          "confidence": 0.917,
+          "text_ar": "برأيي، يجب أن تكون مئة ألف على الأقل."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.957,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "WHAT?YOU...YOU'RE GIVING ME 1OO GRAND MIQS?",
+          "confidence": 0.865,
+          "text_ar": "ماذا؟ أنت... أنت تعطيني مئة ألف ميق؟"
+        },
+        {
+          "text": "I WAS JUST KIDDING ABOUT1O GRAND,YET YOU RAISED THE PRICE FORME?",
+          "confidence": 0.958,
+          "text_ar": "كنت أمزح بشأن العشرة آلاف، ومع ذلك رفعت السعر لي؟"
+        },
+        {
+          "text": "WAKE UP, DUDE! IT'S YOU WHO ARE PAYING FOR MY LOSS.THE APPLES YOU BROKE ARE WORTH 1O GRAND MIQS.",
+          "confidence": 0.889,
+          "text_ar": "استيقظ أيها الأحمق! أنت من سيدفع ثمن خسارتي. التفاح الذي كسرته يسوى عشرة آلاف ميق."
+        },
+        {
+          "text": "WHAT ARE YOU WAITINGFOR?PAY OFF THE DEBT NOW!",
+          "confidence": 0.95,
+          "text_ar": "ماذا تنتظر؟ ادفع الدين الآن!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "BULLSH*T!HOWCAN SOME GOD-D*MNED APPLES BEWORTH10 GRAND, HUH?",
+          "confidence": 0.936,
+          "text_ar": "هراء! كيف يمكن لبعض التفاح اللعين أن يساوي عشرة آلاف، ها؟"
+        },
+        {
+          "text": "ACTUALLY, THEY ARE NOT ORDINARY APPLES. JUST LIKELV.3 MAGIC MEDICINE, THEYCAN DETOXIFY AND STRENGTHEN YOUR BODY, AND EVEN HELP WITH THE PROMOTION.",
+          "confidence": 0.932,
+          "text_ar": "في الواقع، إنها ليست تفاحاً عادياً. تماماً مثل الدواء السحري من المستوى الثالث، يمكنها إزالة السموم وتقوية جسمك، بل وحتى المساعدة في الترقي."
+        },
+        {
+          "text": "YOU HEARD ME, 10 GRAND MIQS.NO ONE'S GONNA LEAVE UNTIL THE DEBT IS PAID OFF.",
+          "confidence": 0.93,
+          "text_ar": "لقد سمعتني، عشرة آلاف ميق. لن يغادر أحد حتى يُدفع الدين."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "BY ALL MEANS,THEY ARE STILL APPLES.I'M HERE TO COLLECT THE PROTECTION FEES,AND YOU JUST DID A GREAT JOB PISSING ME OFF!",
+          "confidence": 0.932,
+          "text_ar": "مهما كان، فهي تظل تفاحاً. أنا هنا لأجمع رسوم الحماية، وقد قمت بعمل رائع في إغاضتي!"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "BOYS, I WANT EVERY MAN HERE DISABLED AND EVERY WOMAN TAKEN AWAY!",
+          "confidence": 0.943,
+          "text_ar": "أيها الرجال، أريد عجز كل رجل هنا وأخذ كل امرأة!"
+        },
+        {
+          "text": "THIS GIRL'S HOT! SHEDESERVES TO SERVE THE CHIEFTAIN FIRST, AND THEN...",
+          "confidence": 0.925,
+          "text_ar": "هذه الفتاة مثيرة! تستحق أن تخدم الزعيم أولاً، وبعد ذلك..."
+        }
+      ]
+    }
+  ]
+}
