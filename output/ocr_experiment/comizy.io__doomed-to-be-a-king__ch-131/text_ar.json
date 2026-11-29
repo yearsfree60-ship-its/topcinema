@@ -1,0 +1,183 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "131",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter131: The Last Thing I fear is GettingBeaten Adapted from the novel of the sametitle",
+          "confidence": 0.952,
+          "text_ar": "الفصل 131: آخر ما أخشاه هو التعرض للضرب، مقتبس من الرواية التي تحمل نفس الاسم"
+        },
+        {
+          "text": "RAOM",
+          "confidence": 0.624,
+          "text_ar": "زأر"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "BOOM A",
+          "confidence": 0.16,
+          "text_ar": "دوي هائل"
+        },
+        {
+          "text": "COME WITH ME, PRINCESS!",
+          "confidence": 0.95,
+          "text_ar": "تعالي معي، أيتها الأميرة!"
+        },
+        {
+          "text": "WHOA!",
+          "confidence": 0.989,
+          "text_ar": "وه!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "EVERYBODYSTAY WHERE YOU'RE! IT'S JUST A HARMLESS SMOKE BOMB!",
+          "confidence": 0.946,
+          "text_ar": "ليقِف الجميع في أماكنهم! إنها مجرد قنبلة دخانية غير ضارة!"
+        },
+        {
+          "text": "RUN!THIS PLACE IS ON FIRE!",
+          "confidence": 0.945,
+          "text_ar": "أهلكوا هارباً! هذا المكان يشتعل!"
+        },
+        {
+          "text": "SOMETHING'S GONNA EXPLODE! RUN!",
+          "confidence": 0.929,
+          "text_ar": "شيء ما على وشك الانفجار! اهربوا!"
+        },
+        {
+          "text": "FINALLY,IT'S MYSHOW!",
+          "confidence": 0.974,
+          "text_ar": "وأخيراً، جاء دوري لأتألق!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "WHOA!",
+          "confidence": 0.991,
+          "text_ar": "وه!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "LET ME HELP YOU WITH THE GOONS,MR.SU!",
+          "confidence": 0.954,
+          "text_ar": "دعني أساعدك في التعامل مع هؤلاء الأوغاد، السيد سو!"
+        },
+        {
+          "text": "SOMEONE IS SEEKING REVENGE IN THE COLOSSEUM!RUN!THE SEATS ARE FALLING APART!",
+          "confidence": 0.946,
+          "text_ar": "أحدهم يطلب الانتقام في الحلبة! اهربوا! المقاعد تتداعى!"
+        },
+        {
+          "text": "RUN! YOU MAYGET KILLED!",
+          "confidence": 0.94,
+          "text_ar": "اهربوا! قد تُقتلون!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "STAY AWAY FROM THE MESS BEFORE YOU'RE HURT!",
+          "confidence": 0.934,
+          "text_ar": "ابعدوا عن هذه الفوضى لئلا تصابوا بأذى!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "SH*T!",
+          "confidence": 0.989,
+          "text_ar": "تباً!"
+        },
+        {
+          "text": "I JUST CAMEUP HERE!",
+          "confidence": 0.934,
+          "text_ar": "لقد صعدت إلى هنا للتو!"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.951,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": []
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "WATCH OUT, PRINCESS!",
+          "confidence": 0.883,
+          "text_ar": "احذري، أيتها الأميرة!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "WE FOUND YOU, SECOND BROTHER! WHAT'S WRONG?",
+          "confidence": 0.922,
+          "text_ar": "لقد وجدناك أيها الأخ الثاني! ما الأمر؟"
+        },
+        {
+          "text": "AH,MY HEAD! GIVE ME SOME HELL FLOWERS,",
+          "confidence": 0.936,
+          "text_ar": "آه، رأسي! أعطني بعض زهور الجحيم،"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "NOW!",
+          "confidence": 0.985,
+          "text_ar": "الآن!"
+        },
+        {
+          "text": "IT'S DRUG ADDICTION.HE RELAPSED.",
+          "confidence": 0.935,
+          "text_ar": "إنه إدمان المخدرات. لقد انتكس."
+        }
+      ]
+    }
+  ]
+}
