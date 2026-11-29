@@ -1,0 +1,167 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "101",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "1STKISSMANGA.iO Chapter101: Hip-hop & Nostalgia Adapted from the novel of the same title",
+          "confidence": 0.947,
+          "text_ar": "الفصل 101: هيب هوب وحنين إلى الماضي. مقتبس من الرواية التي تحمل نفس الاسم."
+        },
+        {
+          "text": "YOU GUYS REALLY SHOULD HAVE ASKED FOR OUR PERMISSION BEFORELAYING HANDS ONYUNYAN!",
+          "confidence": 0.947,
+          "text_ar": "كان يجب عليك حقًا طلب إذننا قبل مد أيديكم على يونيان!"
+        },
+        {
+          "text": "HUMPH!",
+          "confidence": 0.968,
+          "text_ar": "تبًّا!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": []
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.954,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "COUGH....",
+          "confidence": 0.8,
+          "text_ar": "كُح..."
+        },
+        {
+          "text": "COUGH....",
+          "confidence": 0.792,
+          "text_ar": "كُح..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "WHOA,NOT BAD. YOU CAN STILL GET UP AFTER BEING STRLCK.",
+          "confidence": 0.93,
+          "text_ar": "واو، ليس سيئًا. لا تزال قادرًا على النهوض بعد تلقي ضربة."
+        },
+        {
+          "text": "THEIR MASKS LOOK FAMILIAR...",
+          "confidence": 0.944,
+          "text_ar": "أقنعتهم تبدو مألوفة..."
+        },
+        {
+          "text": "THEY ARE JUST TWO LOWER CAPTAINS,BUT THEIRDEFENCE POWERIS FAR BEYOND THIS LEVEL.",
+          "confidence": 0.921,
+          "text_ar": "إنهما مجرد قائدين أدنيين، لكن قوة دفاعهما تتجاوز هذا المستوى بكثير."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "KSUSWAAAG SMILING DEVIL!HIS HAIR IS COMPLETELY GRAY!WHAT HAPPENED TO HIM?",
+          "confidence": 0.611,
+          "text_ar": "الشيطان المبتسم! شعره رمادي بالكامل! ماذا حدث له؟"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "AND LIN YA!I KNEW THAT YOU WOULDN'T BACK OFF!",
+          "confidence": 0.949,
+          "text_ar": "ولين يا! كنت أعلم أنك لن تتراجع!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "1STKISSMANG",
+          "confidence": 0.963,
+          "text_ar": ""
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.968,
+          "text_ar": "رواية شبكية"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "KISSMANGA.IO",
+          "confidence": 0.948,
+          "text_ar": ""
+        },
+        {
+          "text": "ARE THEY COMING FOR ME?!",
+          "confidence": 0.955,
+          "text_ar": "هل أتيان من أجلي؟!"
+        },
+        {
+          "text": "LOOKLIKE THEM. SOMETHING'S OFF.",
+          "confidence": 0.966,
+          "text_ar": "يبدو الأمر كذلك. هناك خطب ما."
+        },
+        {
+          "text": "I THOUGHT THE TWO GENERALSANDMISSLENG HADDISABLED EVERYONE ABOVE TUTOR INTHELIN ANDLIU FAMILIES",
+          "confidence": 0.95,
+          "text_ar": "ظننت أن الجنرالين والآنسة لينغ قد عطلا الجميع فوق رتبة المعلم في عائلتي لين وليو."
+        },
+        {
+          "text": "HOWEVER,WE'RE LOOKINGATTWO CAPTAINS!HOWDID THEY DO THAT?",
+          "confidence": 0.948,
+          "text_ar": "مع ذلك، نحن ننظر إلى قائدين! كيف فكرا في فعل ذلك؟"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "TKISSMANGA.iO 1ST",
+          "confidence": 0.926,
+          "text_ar": ""
+        },
+        {
+          "text": "YOU TWO OLD B*STARDS.WHY CAN'T YOU JUST STAY IN THAT F*CKINGCOUNTY PRINCESS' PALACE?",
+          "confidence": 0.951,
+          "text_ar": "أيها العجوزان اللعينان. لما لا تظلان في قصر تلك الأميرة اللعينة؟"
+        }
+      ]
+    }
+  ]
+}
