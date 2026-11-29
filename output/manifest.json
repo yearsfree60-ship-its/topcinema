@@ -84734,6 +84734,24 @@
           "compressedBytes": 1464288
         }
       ]
+    },
+    "mangatuk.com__doomed-to-be-a-king": {
+      "name": "doomed to be a king",
+      "chapters": [
+        {
+          "label": "الفصل 77",
+          "num": "77",
+          "chNum": 77.0,
+          "sourceUrl": "https://mangatuk.com/series/doomed-to-be-a-king/alfsl-77",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangatuk.com__doomed-to-be-a-king/ch-77/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangatuk.com__doomed-to-be-a-king/ch-77/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangatuk.com__doomed-to-be-a-king/ch-77/003.webp"
+          ],
+          "originalBytes": 2466331,
+          "compressedBytes": 300286
+        }
+      ]
     }
   }
 }
