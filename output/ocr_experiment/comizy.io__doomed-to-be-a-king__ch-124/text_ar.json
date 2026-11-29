@@ -1,0 +1,115 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "124",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter124: The Most Powerful Trump Adapted from the novel of the same title",
+          "confidence": 0.929,
+          "text_ar": "الفصل 124: الورقة الرابحة الأقوى. مقتبس من الرواية التي تحمل نفس الاسم"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "The fake burning tornado!!",
+          "confidence": 0.951,
+          "text_ar": "إعصار النيران المزيف!!"
+        },
+        {
+          "text": "BANG 享 T",
+          "confidence": 0.138,
+          "text_ar": "بـووم!"
+        },
+        {
+          "text": "HOWDARE YOU BRAT PLAY TRICKS ON ME...",
+          "confidence": 0.899,
+          "text_ar": "كيف تجرؤ أيها اللقيط على استخدام الحيل معي..."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": []
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": []
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "I GOT SLOPPY,AND DIDN'TDODGE,BUT GIVENMYABILITY,IT SHOULDN'T BEA PROBLEM TOFINISH YOU OFF IN ONE MINUTE..",
+          "confidence": 0.889,
+          "text_ar": "لقد أصبحتُ متهاوناً ولم أتفادى الهجوم، ولكن بالنظر إلى قدرتي، لن يمثل الأمر مشكلة للقضاء عليك في غضون دقيقة.."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "EXPLODE!",
+          "confidence": 0.995,
+          "text_ar": "انفجر!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": []
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "LWEBNOVEL .114",
+          "confidence": 0.52,
+          "text_ar": "ويبي_نوفل .114"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": []
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "THAT'S MY TRUMP CARD.THE LAST BURIED BOMB:THE CLUSTER",
+          "confidence": 0.927,
+          "text_ar": "تلك هي ورقتي الرابحة. القنبلة المدفونة الأخيرة: العنقودية"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "MODIFIEDMEGATRON!",
+          "confidence": 0.992,
+          "text_ar": "ميغاترون المعدل!"
+        }
+      ]
+    }
+  ]
+}
