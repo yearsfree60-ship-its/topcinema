@@ -1,0 +1,169 @@
+{
+  "manga_id": "comizy.io__doomed-to-be-a-king",
+  "chapter_num": "107",
+  "manga_title": "Doomed To Be A King",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "Chapter107: Sneak Attack?You're dirty! -Adapted from the novel of the same title-",
+          "confidence": 0.947,
+          "text_ar": "الفصل 107: هجوم مباغت؟ أنت حقير! -مقتبس من الرواية التي تحمل نفس الاسم-"
+        },
+        {
+          "text": "--OINK OINK--",
+          "confidence": 0.969,
+          "text_ar": "أوينك أوينك"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "STEEL-TEET H BOAR?!",
+          "confidence": 0.959,
+          "text_ar": "خنزير بري ذو أسنان فولاذية?!"
+        },
+        {
+          "text": "PROTECT YOUNG MISSIE! KEEP AWAY FROM THEM--",
+          "confidence": 0.924,
+          "text_ar": "احموا الآنسة الشابة! ابعدوا عنهم--"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "IWEBNOVEL",
+          "confidence": 0.929,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "MAYBE THEY'RE PASSING BY.LET'S GET OUT OF THEIR WAY..",
+          "confidence": 0.851,
+          "text_ar": "ربما هم عابرون فحسب، دعونا نبتعد عن طريقهم..."
+        },
+        {
+          "text": "HELP!",
+          "confidence": 0.971,
+          "text_ar": "النجدة!"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "OH! NO!THEY EAT HUMAN!",
+          "confidence": 0.952,
+          "text_ar": "أه! لا! إنهم يأكلون البشر!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "AVENGE OUR BROS!",
+          "confidence": 0.97,
+          "text_ar": "انتقموا لإخوتنا!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "KILL THEM!",
+          "confidence": 0.991,
+          "text_ar": "اقتلوهم!"
+        },
+        {
+          "text": "BASTARDS! KILL THEM ALL!",
+          "confidence": 0.971,
+          "text_ar": "أوغاد! اقتلوهم جميعاً!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "COME ON!KILL THEM!",
+          "confidence": 0.987,
+          "text_ar": "هيا! اقتلوهم!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.958,
+          "text_ar": "ويب نوفل"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "ARMOR PENETRATION METALCUTTING! ARMOR PENETRATION· METAL CUTTING!",
+          "confidence": 0.955,
+          "text_ar": "اختراق الدروع قطع المعادن! اختراق الدروع· قطع المعادن!"
+        },
+        {
+          "text": "THEIR DEFENSE CAN BEON PAR WITH MIDDLE CAPTAIN?",
+          "confidence": 0.944,
+          "text_ar": "هل دفاعهم بمستوى النقيب الأوسط؟"
+        },
+        {
+          "text": "THEY GO INSANE! WATCH OUT!",
+          "confidence": 0.958,
+          "text_ar": "لقد جُنّوا! احذروا!"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "D*MN!THEIR SKIN IS SO HARD! WE'VE ALREADY LOST SEVERAL BROS!",
+          "confidence": 0.955,
+          "text_ar": "تبّاً! جلودهم صلبة للغاية! لقد فقدنا بالفعل العديد من الإخوة!"
+        },
+        {
+          "text": "IT DOESN'T MAKE SENSE! WHY WOULD THEY EAT HUMAN?",
+          "confidence": 0.948,
+          "text_ar": "هذا غير معقول! لماذا يأكلون البشر؟"
+        },
+        {
+          "text": "RUN,YOUNG MISSIE! OTHERWISE OUR",
+          "confidence": 0.889,
+          "text_ar": "اهربي يا آنسة الشابة! وإلا فإن..."
+        }
+      ]
+    }
+  ]
+}
