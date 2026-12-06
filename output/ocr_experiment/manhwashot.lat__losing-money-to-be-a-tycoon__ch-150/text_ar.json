@@ -1,0 +1,848 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "150",
+  "manga_title": "Losing Money to Be a Tycoon 150",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "Misit and read at NovelMic.Com for the fastest release",
+          "confidence": 0.932,
+          "text_ar": "مرحبًا بكم في موقع NovelMic.Com لقراءة أسرع الفصول"
+        },
+        {
+          "text": "TOM AND JERRY A FAN OF IRIE ISLAND",
+          "confidence": 0.899,
+          "text_ar": "توم وجيري من عشاق جزيرة إيري"
+        },
+        {
+          "text": "UPLOADER",
+          "confidence": 0.94,
+          "text_ar": "الرافع"
+        },
+        {
+          "text": "THE CURRENT SITLATION OF IRIE ISLAND",
+          "confidence": 0.947,
+          "text_ar": "الوضع الحالي لجزيرة إيري"
+        },
+        {
+          "text": "PEI QIAN'S OFFICE",
+          "confidence": 0.99,
+          "text_ar": "مكتب السيد بي"
+        },
+        {
+          "text": "HAHAHA",
+          "confidence": 0.995,
+          "text_ar": "هاهاها"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "MEOW MEOW MEOW MEOW",
+          "confidence": 0.975,
+          "text_ar": "مياو مياو مياو مياو"
+        },
+        {
+          "text": "SQLEAK 0 SQUEAK SQLEAK",
+          "confidence": 0.099,
+          "text_ar": "صوت صرير خفيف"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "MR.PEI, MAYI TALK TO YOU FOR A SECOND?",
+          "confidence": 0.926,
+          "text_ar": "السيد بي، أيمكنني التحدث إليك بضع ثوانٍ؟"
+        },
+        {
+          "text": "KNOCK KNOCK KNOCK",
+          "confidence": 0.99,
+          "text_ar": "طرق طرق طرق"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "ENTER.",
+          "confidence": 0.994,
+          "text_ar": "تفضل بالدخول."
+        },
+        {
+          "text": "COUGH COLGH",
+          "confidence": 0.867,
+          "text_ar": "سعال سعال"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "MR.PEI, THIS IS HAO YLN FROM THE HR DEPARTMENT. SHE WANTS TO DEBRIEF YOU REGARDING RECRLITMENT.",
+          "confidence": 0.929,
+          "text_ar": "السيد بي، هذه هي هاو لين من قسم الموارد البشرية، وتود إطلاعك على مستجدات التوظيف."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "MR.PEI,I'M HAO YLIN.",
+          "confidence": 0.883,
+          "text_ar": "السيد بي، أنا هاو لين."
+        },
+        {
+          "text": "WHAT'SWRONG WITH RECRUITMENT?",
+          "confidence": 0.986,
+          "text_ar": "ما الخطب في التوظيف؟"
+        },
+        {
+          "text": "MR.PEI, OUR INBOX HAS BEEN FLOODED WITH EMAILS. CURRENTLY, THE HR STAFF IS BLSY SCREENING AND FILING",
+          "confidence": 0.917,
+          "text_ar": "السيد بي، لقد غمرتنا رسائل البريد الإلكتروني، ويقوم فريق الموارد البشرية حاليًا بفرزها وأرشفتهابجهد."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "THERESLMESSOWERE IN URGENT NEED OF A SCREENING STANDARD.",
+          "confidence": 0.925,
+          "text_ar": "الأمر فوضوي للغاية، لذا نحن بحاجة ماسة إلى معايير للفرز."
+        },
+        {
+          "text": "THE INBOXOF THE",
+          "confidence": 0.978,
+          "text_ar": "صندوق البريد الخاص بـ..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "RECRUITMENTEMAILIS OVERFLOWING?HOW COME?IT'SNOTTHE HIRING SEASONNOW.",
+          "confidence": 0.891,
+          "text_ar": "بريد التوظيف يفيض؟ كيف يُعقل هذا؟ ليس هذا موسم التوظيف الآن."
+        },
+        {
+          "text": "MR.PEI,IT MAYHAVE SOMETHING TO DO WITH THAT INTERVIEW.",
+          "confidence": 0.929,
+          "text_ar": "السيد بي، قد يكون الأمر متعلقًا بتلك المقابلة."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "I'LL COME AGAIN!",
+          "confidence": 0.946,
+          "text_ar": "سأعود مرة أخرى!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "IDIDN'T EXPECT THAT INTERVIEW TO HAVE THIS SIDE EFFECT!",
+          "confidence": 0.961,
+          "text_ar": "لم أتوقع أن تكون لتلك المقابلة مثل هذه الآثار الجانبية!"
+        },
+        {
+          "text": "DONT EVER COME BACK!",
+          "confidence": 0.961,
+          "text_ar": "إياك أن تعود مجددًا!"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "IT'S FINE TO HIRE A FEW MORE EMPLOYEES,BUT IF SOME OF THEM ARE COMPETENT, THEY MAY RUIN MY MONEY-LOSING PROJECTS...",
+          "confidence": 0.935,
+          "text_ar": "لا بأس بتوظيف بضعة موظفين إضافيين، ولكن إن كان بعضهم أصحاب كفاءة، فقد يخربون مشاريعي الخاسرة..."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "STILL, TOO EXCELLENTORTOO INCOMPETENT PEOPLE CAN'T BE HIRED.I SHOLLD HIRE MEDIOCRE IDLERS LIKE MAYANG!",
+          "confidence": 0.931,
+          "text_ar": "مع ذلك، لا يمكن توظيف الأشخاص البارعين جدًا أو العاطلين تمامًا، يجب أن أوظف كسالى متوسطين مثل ما يانغ!"
+        },
+        {
+          "text": "HOW IS YOUR RESLME",
+          "confidence": 0.94,
+          "text_ar": "كيف تسير عملية فرز..."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "SCREENING GOING NOW? DOYOUHAVE ANY IDEAS?",
+          "confidence": 0.956,
+          "text_ar": "السير الذاتية الآن؟ هل لديك أي أفكار؟"
+        },
+        {
+          "text": "FIRSTLY, WE'LL CONDUCTANINITIAL SCREENINGBASEDON THE EDUCATION BACKGROUND,SCHOOL OF GRADLIATION, WORK EXPERIENCE AND PROJECT EXPERIENCE.",
+          "confidence": 0.925,
+          "text_ar": "أولًا، سنقوم بفرز مبدئي بناءً على الخلفية التعليمية، والجامعة المتخرج فيها، وخبرة العمل، والخبرة في المشاريع."
+        },
+        {
+          "text": "MORE THAN 8O% OF THE CANDIDATES WILL BE SCREENED OUT IN THIS STEP.",
+          "confidence": 0.943,
+          "text_ar": "سيتم استبعاد أكثر من 80% من المرشحين في هذه الخطوة."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "THEN WE'LL SEND INTERVIEWINVITATIONS TO THE CANDIDATES. THERE WILL BE TWOINTERVIEWS. THE FIRST ONE IS GIVEN BY THE DEPARTMENT HEAD AND THE OTHER IS BY THE HR STAFF.IN THE END...",
+          "confidence": 0.945,
+          "text_ar": "ثم سنرسل دعوات المقابلة للمرشحين. ستكون هناك مقابلتان؛ الأولى يجريها رئيس القسم والأخرى موظف الموارد البشرية. في النهاية..."
+        },
+        {
+          "text": "THE FIRST ROUND: DEDARTMENT HEAD",
+          "confidence": 0.953,
+          "text_ar": "الجولة الأولى: رئيس القسم"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "THE SECOND ROUND: HR STAFF THE THIRD ROLND: ...",
+          "confidence": 0.923,
+          "text_ar": "الجولة الثانية: موظف الموارد البشرية. الجولة الثالثة: ..."
+        },
+        {
+          "text": "THE PROCESS SOLINDS GOOD, BUT...",
+          "confidence": 0.944,
+          "text_ar": "يبدو العملية جيدة، ولكن..."
+        },
+        {
+          "text": "I DON'T THINK IT SUITS OUR RECRUITMENT STANDARDS.",
+          "confidence": 0.938,
+          "text_ar": "لا أعتقد أنها تناسب معايير التوظيف لدينا."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "MR.PEI,WHAT DO YOU THINK THE PROCESS SHOLLD BE?",
+          "confidence": 0.944,
+          "text_ar": "السيد بي، برأيك كيف يجب أن تكون العملية؟"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "EH? MS.XIN.",
+          "confidence": 0.987,
+          "text_ar": "هاه؟ الآنسة شين."
+        },
+        {
+          "text": "ARE WE DOING IT WRONGLY ALL THE TIME?",
+          "confidence": 0.962,
+          "text_ar": "أكنّا نفعل ذلك خطأ طوال الوقت؟"
+        },
+        {
+          "text": "THE STANDARD OF SLICCESS SHOULD BE HIRING AS MANY AS TALENT FOLLOWING NO CCT DATTCDII",
+          "confidence": 0.673,
+          "text_ar": "يجب أن يكون معيار النجاح هو توظيف أكبر عدد ممكن من المواهب دون أي قيود!"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "SumManga.com SETPATIERN!",
+          "confidence": 0.847,
+          "text_ar": "نمط ثابت!"
+        },
+        {
+          "text": "HOWCANWE SCREEN OLT THE CANDIDATES FOR THINGS LIKE THEIR EDLCATIONBACKGROUND, SCHOOLOF GRADLIATION ANDWORK EXPERIENCE?",
+          "confidence": 0.936,
+          "text_ar": "كيف يمكننا استبعاد المرشحين بناءً على أشياء مثل خلفيتهم التعليمية، وجامعتهم، وخبرة عملهم؟"
+        },
+        {
+          "text": "ABSOLLITELY NOT!",
+          "confidence": 0.991,
+          "text_ar": "إطلاقًا لا!"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "OTHERWISE, THE CHANCES OF HIRING IDLERS WILL BEALOT LOWER!",
+          "confidence": 0.98,
+          "text_ar": "وإلا، فإن فرص توظيف الكسالى ستكون أقل بكثير!"
+        },
+        {
+          "text": "NO RESLIME SCREENING. WE'LL TAKE ALL RESLIMES!",
+          "confidence": 0.931,
+          "text_ar": "لا فرز للسير الذاتية. سنقبل جميع السير الذاتية!"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "WHAT?",
+          "confidence": 0.997,
+          "text_ar": "ماذا؟"
+        },
+        {
+          "text": "BUT MR. PEI, IT'LL BE A LOT OF WORKLOAD THIS WAY. WE CAN'T INTERVIEW THEM ALL.",
+          "confidence": 0.937,
+          "text_ar": "ولكن يا سيد بي، سيكون هناك عبء عمل هائل بهذه الطريقة. لا يمكننا إجراء مقابلات مع الجميع."
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "YOU DON'T NEED TO INTERVIEW THEM ALL.LET THEM TAKE A WRITTEN TEST AND ARRANGE AN INTERVIEW FOR THE CANDIDATES IN THE TOP RANK.",
+          "confidence": 0.91,
+          "text_ar": "لا تحتاجون لإجراء مقابلات مع الجميع. دعوهم يجرون اختبارًا كتابيًا ورتبوا مقابلة للمرشحين الحاصلين على أعلى الدرجات."
+        },
+        {
+          "text": "TO ORGANIZE SLCHA BIG WRITTEN TEST...",
+          "confidence": 0.894,
+          "text_ar": "لتنظيم اختبار كتابي بهذا الحجم..."
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "WE NEED TO PREPARE SITES, QLESTIONS, EXAMINERS, INVIGILATORS, ETC.",
+          "confidence": 0.955,
+          "text_ar": "نحتاج إلى تجهيز الأماكن، الأسئلة، الممتحنين، المراقبين، وما إلى ذلك."
+        },
+        {
+          "text": "GIVEN THE CANDIDATES' CURRENT PASSION, IT MAY COST A LOT TO DO THIS...",
+          "confidence": 0.904,
+          "text_ar": "بالنظر إلى حماس المرشحين الحالي، قد تكلف هذه العملية الكثير..."
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "THESE ARE ALL NECESSARY COSTS.THEY CAN'T BE SAVED. COSTALOT",
+          "confidence": 0.952,
+          "text_ar": "هذه كلها تكاليف ضرورية ولا يمكن توفيرها. تكلفة باهظة"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "I MUST MAKE YOU SPEND MONEY!",
+          "confidence": 0.911,
+          "text_ar": "يجب أن أجعلكم تنفقون المال!"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "AFTER THE WRITTENTEST, THE CANDIDATES IN THE TOP RANK WILL DOAN INTERVIEW.",
+          "confidence": 0.945,
+          "text_ar": "بعد الاختبار الكتابي، سيخضع المرشحون الحاصلون على أعلى الدرجات لمقابلة."
+        },
+        {
+          "text": "WRITTEN TEST",
+          "confidence": 0.998,
+          "text_ar": "اختبار كتابي"
+        },
+        {
+          "text": "INTERVIEW",
+          "confidence": 0.999,
+          "text_ar": "مقابلة"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "DURING THE INTERVIEW,YOU SHOULD MIX LIP THE ORDER OF POSITIONS. THE DEPARTMENT HEADS WILL GIVE CROSS-INTERVIEWS.",
+          "confidence": 0.889,
+          "text_ar": "أثناء المقابلة، يجب أن تخلطوا ترتيب المناصب. سيقوم رؤساء الأقسام بإجراء مقابلات متبادلة."
+        },
+        {
+          "text": "WHAT? CROSS-INTERVIEWS?",
+          "confidence": 0.997,
+          "text_ar": "ماذا؟ مقابلات متبادلة؟"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "THE HEAD OF THE GAME DEPARTMENT WILLINTERVIEW THE CANDIDATES FOR LPWIND LOGISTICS.",
+          "confidence": 0.946,
+          "text_ar": "سيقوم رئيس قسم الألعاب بإجراء المقابلة مع مرشحي لوجستيات أبوايند."
+        },
+        {
+          "text": "LI YADA",
+          "confidence": 0.972,
+          "text_ar": "لي يادا"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "CANDIDATES",
+          "confidence": 0.999,
+          "text_ar": "المرشحون"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "THE PERSONIN CHARGE OF CLOUD KITCHEN WILL INTERVIEW THE CANDIDATES FOR THE GAME DEPARTMENT.",
+          "confidence": 0.946,
+          "text_ar": "سيقوم المسؤول عن المطبخ السحابي بإجراء المقابلة مع مرشحي قسم الألعاب."
+        },
+        {
+          "text": "CANDIDATES",
+          "confidence": 0.999,
+          "text_ar": "المرشحون"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "LIN CANRONG",
+          "confidence": 0.986,
+          "text_ar": "لين كانرونغ"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "THE PERSON IN CHARGE OF GOOF-OFF FOOD DELIVERY WILL INTERVIEW THE CANDIDATES FOR GOOF-OFF INTERNET CAFE...THE SPECIFIC ARRANGEMENT WILL BE DECIDED BY DRAWING LOTS.",
+          "confidence": 0.954,
+          "text_ar": "سيقوم المسؤول عن توصيل طلبات غوف-أوف بإجراء المقابلة مع مرشحي مقهى غوف-أوف للإنترنت... وسيتم تحديد الترتيب المحدد عن طريق القرعة."
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "BLIT WHAT'S THE POINT OF DOING THIS?",
+          "confidence": 0.92,
+          "text_ar": "ولكن ما المغزى من فعل هذا؟"
+        },
+        {
+          "text": "AH...THIS...",
+          "confidence": 0.829,
+          "text_ar": "آه... هذا..."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "MEANS...A LOT!FOR EXAMPLE, IT CAN EFFECTIVELY AVOID NEPOTISMAND SMALL GROUPS IN DIFFERENT DEPARTMENTS!",
+          "confidence": 0.935,
+          "text_ar": "يعني... الكثير! على سبيل المثال، يمكنه تجنب المحسوبية والمجموعات الضيقة في الأقسام المختلفة بفعالية!"
+        },
+        {
+          "text": "IALMOST GAVE MYSELF AWAYO",
+          "confidence": 0.92,
+          "text_ar": "كادت تفلت مني"
+        },
+        {
+          "text": "SWEAT",
+          "confidence": 0.996,
+          "text_ar": "عرق"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "OH...SO THAT EXPLAINS IT...",
+          "confidence": 0.921,
+          "text_ar": "أوه... إذن هذا يفسر الأمر..."
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "BUT THERE WILL BE A THIRD ROLND AFTER THAT, WHICH IS A SUCCESS SPIRITFIT TEST!",
+          "confidence": 0.931,
+          "text_ar": "ولكن ستكون هناك جولة ثالثة بعد ذلك، وهي اختبار ملاءمة روح النجاح!"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "I'LL SET A TOPIC FOR THIS ROLND. ONLY IF ONE PASSES THE TEST CAN HE GET THE JOB OFFICIALLY.",
+          "confidence": 0.944,
+          "text_ar": "سأضع موضوعًا لهذه الجولة. فقط من يجتاز الاختبار يمكنه الحصول على الوظيفة رسميًا."
+        },
+        {
+          "text": "IF HE FAILS, HE'LL HAVE A ONE-MONTHPROBATION. HE'LL STILL GET PAID, BLT HE CAN'T BE PUT INA KEY POSITION.HIS MAIN JOB IS TO STLIDY AND EXPERIENCE THE SUCCESS SPIRIT.",
+          "confidence": 0.913,
+          "text_ar": "إن فشل، فسيخضع لفترة تجريبية مدتها شهر واحد. سيظل يتقاضى راتبًا، لكن لا يمكن وضعه في منصصب رئيسي. عمله الأساسي هو دراسة وتجربة روح النجاح."
+        },
+        {
+          "text": "ONE CAN GET A PROBATION EXTENSION THREE TIMES. IF HE FAILS THE THREE OF THEM,",
+          "confidence": 0.956,
+          "text_ar": "يمكن تمديد فترة التجربة ثلاث مرات. إن فشل في الثلاث جميعها،"
+        },
+        {
+          "text": "WRITE SWIFTLY",
+          "confidence": 0.979,
+          "text_ar": "كتابة سريعة"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "I'MSORRY THAT HE'LLBE DISMISSED WITH COMPENSATION.",
+          "confidence": 0.97,
+          "text_ar": "أعتذر فسوف يُفصل مع تعويض."
+        },
+        {
+          "text": "MR.PEI IS REALLY IMPRESSIVE. THE PROCESS IS sO STRICTLY DESIGNED!",
+          "confidence": 0.627,
+          "text_ar": "السيد بي رائع حقًا. العملية مصممة بدقة شديدة!"
+        },
+        {
+          "text": "SO, THE MAIN TASK OF THE HR DEPARTMENT IS TO COORDINATE WITH VARIOUS DEPARTMENTS AND WORK OUT THE WHOLEINTERVIEW PROCESS ASAP.",
+          "confidence": 0.942,
+          "text_ar": "إذن، المهمة الرئيسية لقسم الموارد البشرية هي التنسيق مع مختلف الأقسام وصياغة عملية المقابلة بأكملها في أسرع وقت ممكن."
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "LET ME KNOW IF YOU NEED MONEY!",
+          "confidence": 0.951,
+          "text_ar": "أخبروني إن احتجتم إلى المال!"
+        },
+        {
+          "text": "DON'T BE AFRAID OF SPENDING MONEY!",
+          "confidence": 0.919,
+          "text_ar": "لا تخافوا من إنفاق المال!"
+        },
+        {
+          "text": "MR. PEI, I'VE MARKED IT ALL DOWN!",
+          "confidence": 0.92,
+          "text_ar": "السيد بي، لقد دونت كل شيء!"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 40,
+      "sentences": [
+        {
+          "text": "SPEAKING OF MONEY...MR.PEI, IN WHICH STEP WILL THE SALARY BE FIXED?",
+          "confidence": 0.954,
+          "text_ar": "بالحديث عن المال... السيد بي، في أي خطوة سيتم تحديد الراتب؟"
+        },
+        {
+          "text": "DO WE NEED TO NEGOTIATE FOR A LOWER SALARY?",
+          "confidence": 0.967,
+          "text_ar": "هل نحتاج إلى التفاوض من أجل الحصول على راتب أقل؟"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 41,
+      "sentences": []
+    },
+    {
+      "page": 41,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "ANGER LEVEL: MAX",
+          "confidence": 0.931,
+          "text_ar": "مستوى الغضب: أقصى حد"
+        },
+        {
+          "text": "FORCING THE PRICE DOWN IS SO NOT ALIGNED WITH THE CORPORATE CLLTLRE OF SUCCESS!",
+          "confidence": 0.903,
+          "text_ar": "خفض الأسعار يتعارض تمامًا مع ثقافة الشركة للنجاح!"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "WE'LL NEVER STOOP TO THAT!",
+          "confidence": 0.954,
+          "text_ar": "لن ننحدر أبدًا إلى هذا المستوى!"
+        },
+        {
+          "text": "SHOCKED",
+          "confidence": 0.995,
+          "text_ar": "مصدوم"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "SINCE THE CANDIDATE HAS PASSED ALL THE TESTS, IT MEANS HE'S THE TALENT WE NEED.",
+          "confidence": 0.96,
+          "text_ar": "بما أن المرشح قد اجتاز جميع الاختبارات، فهذا يعني أنه الموهبة التي نحتاجها."
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "WE'RE THIRSTY FOR TALENTS. HOWCANWE FORCE THE SALARY DOWN?",
+          "confidence": 0.946,
+          "text_ar": "نحن متعطشون للمواهب. كيف يمكننا خفض الراتب؟"
+        },
+        {
+          "text": "TO SAVE ONLY A FEW HUNDRED YLAN PER MONTH, WE'LL UPSET THE REAL TALENT...",
+          "confidence": 0.909,
+          "text_ar": "لتوفير بضع مئات من اليوانات فقط شهريًا، سنزعج الموهبة الحقيقية..."
+        },
+        {
+          "text": "TALK SERIOLSI V",
+          "confidence": 0.941,
+          "text_ar": "تحدث بجدية"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "IN THE END, OLR COMPANY WILL BE AFFECTED AND SUFFER LOSSES.",
+          "confidence": 0.935,
+          "text_ar": "في النهاية، سيتأثر شركتنا وتتكبد خسائر."
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "I GOT IT, MR.PEI.",
+          "confidence": 0.941,
+          "text_ar": "فهمت يا سيد بي."
+        },
+        {
+          "text": "I FEEL SO ASHAMED0",
+          "confidence": 0.948,
+          "text_ar": "أشعر بخجل شديد!"
+        },
+        {
+          "text": "MR.PEI HAS A LONG-TERM VIEW INDEED!",
+          "confidence": 0.918,
+          "text_ar": "السيد بي لديه نظرة بعيدة المدى حقًا!"
+        },
+        {
+          "text": "WE'LL PAY ATA RELATIVELY HIGH INDLSTRY STANDARD AND MAKE SURE OUR SALARY IS COMPETITIVE!",
+          "confidence": 0.939,
+          "text_ar": "سندفع وفقًا لمعيار صناعي مرتفع نسبيًا ونتأكد من أن راتبنا تنافسي!"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 48,
+      "sentences": [
+        {
+          "text": "WHEN THE EMPLOYEES PASS THE SUCCESS SPIRIT FIT TEST, THEY'LL GET APAY RAISE AT ONCE!",
+          "confidence": 0.943,
+          "text_ar": "عندما يجتاز الموظفون اختبار ملاءمة روح النجاح، سيحصلون على زيادة في الراتب على الفور!"
+        },
+        {
+          "text": "IT'S ACTLALLY FOR SPENDING MONEY, NOT MAKING THEM WORK!",
+          "confidence": 0.935,
+          "text_ar": "الأمر في الواقع لإنفاق المال، وليس لجعلهم يعملون!"
+        },
+        {
+          "text": "SQLANDER SQLANDER",
+          "confidence": 0.955,
+          "text_ar": "إبادة إبادة"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 49,
+      "sentences": [
+        {
+          "text": "ONLY IF THE PAY IS ENOLGH CAN THEY DEVOTE THEMSELVES TO WORKING FOR SuCCESS!",
+          "confidence": 0.897,
+          "text_ar": "فقط إذا كان الأجر كافيًّا، يمكنهم تكريس أنفسهم للعمل من أجل النجاح!"
+        },
+        {
+          "text": "OK, MR.PEI.WE'VE GOT THIS. CONSIDER ITDONE!",
+          "confidence": 0.966,
+          "text_ar": "حسنًا يا سيد بي. لقد فهمنا. اعتبر الأمر منتهيًا!"
+        },
+        {
+          "text": "SALLITE",
+          "confidence": 0.94,
+          "text_ar": "قمر صناعي"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "THIS WAY, TALENT RECRUITMENT WILLBE HINDERED.",
+          "confidence": 0.968,
+          "text_ar": "بهذه الطريقة، سيتم إعاقة توظيف المواهب."
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 51,
+      "sentences": []
+    },
+    {
+      "page": 51,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "THERE WILL BE ANOTHER SETTLEMENT. NOW, THE REGULAR BUDGET FLUSH ALONE IS SOMETIMES FAR FROMENOUGH...",
+          "confidence": 0.915,
+          "text_ar": "ستكون هناك تسوية أخرى. الآن، تدفق الميزانية العادية وحدها لا يكفي في كثير من الأحيان..."
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "image_id": 53,
+      "sentences": []
+    },
+    {
+      "page": 53,
+      "image_id": 54,
+      "sentences": [
+        {
+          "text": "I STILL NEED TO THINK OF A BETTER WAY.",
+          "confidence": 0.966,
+          "text_ar": "ما زلت بحاجة إلى التفكير في طريقة أفضل."
+        },
+        {
+          "text": "Scans by NovelMic.Com Please visit our website to support us Thank you very much?",
+          "confidence": 0.941,
+          "text_ar": "ترجمة NovelMic.Com يرجى زيارة موقعنا لدعمنا شكرًا جزيلاً"
+        }
+      ]
+    }
+  ]
+}
