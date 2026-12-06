@@ -1,0 +1,484 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "73",
+  "manga_title": "Losing Money to Be a Tycoon 73",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "CRLINCH",
+          "confidence": 0.979,
+          "text_ar": "عبوس"
+        },
+        {
+          "text": "CHEW CHEW CHEW",
+          "confidence": 0.975,
+          "text_ar": "مضغ مضغ مضغ"
+        },
+        {
+          "text": "TWITCH",
+          "confidence": 0.999,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "TWITCH",
+          "confidence": 1.0,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "EH? WHAT'S GOING ON? TWITCHING ONTHE LEFT EYE FORECASTS FORTUNE BUT TWITCHING ON THE RIGHT EYE FORECASTS DISASTER. THIS ISNT A GOOD SIGN.",
+          "confidence": 0.927,
+          "text_ar": "هاه؟ ما الذي يجري؟ ارتعاش العين اليسرى ينبئ بالحظ السعيد، بينما ارتعاش العين اليمنى ينبئ بالشر. هذه ليست علامة جيدة."
+        },
+        {
+          "text": "RUB",
+          "confidence": 0.833,
+          "text_ar": "فرك"
+        },
+        {
+          "text": "MAYBE I'VE BINGE-WATCHED TOO MLICH LATELY. AND MY EYES ARE STRAINED.",
+          "confidence": 0.926,
+          "text_ar": "ربما شاهدت الكثير من العروض مؤخراً وعيناي مجهدتان."
+        },
+        {
+          "text": "LISTLESS",
+          "confidence": 0.995,
+          "text_ar": "خمول"
+        },
+        {
+          "text": "TWITCH",
+          "confidence": 0.998,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "TWITCH",
+          "confidence": 0.999,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "TWITCH",
+          "confidence": 0.999,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "NOW MYRIGHT EYE ISN'T TWITCHING, BUT MY LEFT EYE IS.",
+          "confidence": 0.923,
+          "text_ar": "الآن عيني اليمنى لا ترتجف، بل اليسرى."
+        },
+        {
+          "text": "LWEBNOVEL WEBNOVEL",
+          "confidence": 0.917,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "IT'S OK. THIS IS A GOOD SIGN. IT'S BETTER THAN MYRIGHT EYE TWITCHING.",
+          "confidence": 0.944,
+          "text_ar": "لا بأس. هذه علامة جيدة. أفضل من ارتعاش عيني اليمنى."
+        },
+        {
+          "text": "HMM? WAIT.HOW CANIT BEAGOOD SIGN? THEY MAKE NO DIFFERENCE TO ME! THEY ARE BOTH BAD SIGNS TO ME!",
+          "confidence": 0.932,
+          "text_ar": "همم؟ انتظر. كيف تكون علامة جيدة؟ لا فرق بالنسبة لي! كلاهما علامتان سيئتان!"
+        },
+        {
+          "text": "STLINNED",
+          "confidence": 0.924,
+          "text_ar": "توتر"
+        },
+        {
+          "text": "SOMETHING'S WRONG.SOMETHING MLST BE WRONG.",
+          "confidence": 0.974,
+          "text_ar": "هناك خطب ما. لا بد أن شيئاً سيئاً يحدث."
+        },
+        {
+          "text": "I'VE BEEN FEELING LINEASY SINCE A FEW DAYS AGO.I CANEVEN DREAM OF GOOF-OFF INTERNET CAFE MAKING A BIGPROFIT WHEN I TAKE A NAP ATNOON.",
+          "confidence": 0.919,
+          "text_ar": "أشعر بالقلق منذ بضعة أيام. لقد حلمت حتى بأن مقهى التهرب من العمل يحقق أرباحاً طائلة عندما غفوت وقت الظهيرة."
+        },
+        {
+          "text": "PACE BACK AND FORTH",
+          "confidence": 0.962,
+          "text_ar": "يخطو ذهاباً وإياباً"
+        },
+        {
+          "text": "BUT THE TWO BRANCHES HAVE JUST OPENED.SO, THE ONLY THING THAT CAN HAVE GONE WRONG IS...",
+          "confidence": 0.929,
+          "text_ar": "لكن الفرعين افتُتِحا للتو. إذن، الشيء الوحيد الذي يمكن أن يكون قد حدث..."
+        },
+        {
+          "text": "NO WAY, I MLST HURRY AND CONFIRMIT.",
+          "confidence": 0.931,
+          "text_ar": "مستحيل، يجب أن أسرع وأتأكد من ذلك."
+        },
+        {
+          "text": "TAKE",
+          "confidence": 0.994,
+          "text_ar": "يأخذ"
+        },
+        {
+          "text": "BEEP BEEP",
+          "confidence": 0.943,
+          "text_ar": "بييب بييب"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "MISS XIN, TAKE ME TO THE FLAGSHIP STORE OF GOOF-OFF INTERNET CAFE.",
+          "confidence": 0.923,
+          "text_ar": "آنسة شين، خذيني إلى الفرع الرئيسي لمقهى التهرب من العمل."
+        },
+        {
+          "text": "LIVELY",
+          "confidence": 0.995,
+          "text_ar": "حيوية"
+        },
+        {
+          "text": "LIVELY",
+          "confidence": 0.987,
+          "text_ar": "حيوية"
+        },
+        {
+          "text": "SEE? THIS WAY, THE PROBLEM OF INADEQLIATE SEATS IS RESOLVED.",
+          "confidence": 0.95,
+          "text_ar": "أترين؟ بهذه الطريقة، تم حل مشكلة نقص المقاعد."
+        },
+        {
+          "text": "YEAH, IT'S REALLY A GOOD IDEA!",
+          "confidence": 0.925,
+          "text_ar": "نعم، إنها فكرة رائعة حقاً!"
+        },
+        {
+          "text": "GIVEA THLIMBS UP",
+          "confidence": 0.888,
+          "text_ar": "يرفع إبهامه"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.902,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "T.HLIMP",
+          "confidence": 0.841,
+          "text_ar": "إبهام مرفوع"
+        },
+        {
+          "text": "THREE ALRORA JUNGLE JUICES, ONE FOR ME AND TWO FOR CHEN LEI.",
+          "confidence": 0.922,
+          "text_ar": "ثلاثة عصائر أورورا للغابة، واحد لي واثنان لتشن لي."
+        },
+        {
+          "text": "AS TO THE SIGNATURE... WELL,JUST WRITE, \"LOVE YOU, A FANGIRL OF CHEN LEI!\"",
+          "confidence": 0.917,
+          "text_ar": "أما بالنسبة للتوقيع... حسناً، اكتبي فقط: \"أحبك، معجبة بتشن لي!\""
+        },
+        {
+          "text": "OK, PLEASE BE SEATED AND WAIT FOR A WHILE. WE'LL DELIVER THE DRINKS RIGHT AWAY.",
+          "confidence": 0.952,
+          "text_ar": "حسناً، تفضل بالجلوس وانتظر قليلاً. سنوصل المشروبات على الفور."
+        },
+        {
+          "text": "REMEMBER TO GIVE HIM THE DRINKS AS SOON AS HE GETS ON THE STAGE.",
+          "confidence": 0.931,
+          "text_ar": "تذكر أن تعطيه المشروبات بمجرد صعوده إلى المسرح."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "EXCHANGE GLANCES AND SMILE",
+          "confidence": 0.948,
+          "text_ar": "يتادلان النظرات ويبتسمان"
+        },
+        {
+          "text": "AS THIS GOES ON, MAYBE WE'LL BE ABLE TO TELL MR.PEI THAT WE'VE OFFICIALLY STARTED TO MAKE A PROFIT!",
+          "confidence": 0.957,
+          "text_ar": "بهذه الطريقة، ربما سنتمكن من إخبار السيد بي أننا بدأنا نحقق أرباحاً رسمياً!"
+        },
+        {
+          "text": "HMPH,I MLST PROVE THAT I'M NOT INFERIOR TO HLIANG SIBO!",
+          "confidence": 0.949,
+          "text_ar": "تباً، يجب أن أثبت أنني لست أقل شأناً من هوانغ سيبو!"
+        },
+        {
+          "text": "ACHOO!",
+          "confidence": 0.988,
+          "text_ar": "أتشوو!"
+        },
+        {
+          "text": "WHYDO I FEEL SOMEONE IS SPEAKING ILL OF ME?",
+          "confidence": 0.958,
+          "text_ar": "لماذا أشعر أن شخصاً ما يتحدث بسوء عني؟"
+        },
+        {
+          "text": "LATER, WE'LL TAKE CHEN LEI TO THE TWO BRANCHES AND HAVE A TOUR SHOW SO THAT WE CAN IMPROVE THEIR POPULARITY TOO!",
+          "confidence": 0.942,
+          "text_ar": "لاحقاً، سنأخذ تشن لي إلى الفرعين لنقوم بجولة عرض حتى نتمكن من زيادة شعبيتهما أيضاً!"
+        },
+        {
+          "text": "ENERGETIC",
+          "confidence": 0.998,
+          "text_ar": "نشيط"
+        },
+        {
+          "text": "YES.",
+          "confidence": 0.984,
+          "text_ar": "نعم."
+        },
+        {
+          "text": "I'M SO IMPRESSED!",
+          "confidence": 0.98,
+          "text_ar": "أنا منبهر للغاية!"
+        },
+        {
+          "text": "COMPLACENT",
+          "confidence": 0.997,
+          "text_ar": "مغتور بالغرور"
+        },
+        {
+          "text": "BY THEN, THE THREE INTERNET CAFES WILL MAKE PROFITS TOGETHER.QIANMLSTBE REALLY SURPRISED!",
+          "confidence": 0.944,
+          "text_ar": "بحلول ذلك الوقت، ستجتمع مقاهي الإنترنت الثلاثة لتحقيق الأرباح. ستتفاجأ تشيان حقاً!"
+        },
+        {
+          "text": "I MUST PROVE TO EVERYBODY THAT I, MA YANG,AM THE PILLAR OF SUCCESS!",
+          "confidence": 0.923,
+          "text_ar": "يجب أن أثبت للجميع أنني، ما يانغ، عمود النجاح الفقري!"
+        },
+        {
+          "text": "MOST VALLABLEEMPLOYEE AWARDCEREMONY",
+          "confidence": 0.971,
+          "text_ar": "حفل تسليم جائزة الموظف المثالي"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "BRIGHT LIGHTS",
+          "confidence": 0.99,
+          "text_ar": "أضواء ساطعة"
+        },
+        {
+          "text": "BUSTLING",
+          "confidence": 0.977,
+          "text_ar": "صاخب"
+        },
+        {
+          "text": "WHO AM I?",
+          "confidence": 0.933,
+          "text_ar": "من أنا؟"
+        },
+        {
+          "text": "WHERE AM I?",
+          "confidence": 0.968,
+          "text_ar": "أين أنا؟"
+        },
+        {
+          "text": "WHERE IS GOOF- OFF INTERNET CAFE?",
+          "confidence": 0.926,
+          "text_ar": "أين مقهى التهرب من العمل؟"
+        },
+        {
+          "text": "SHOULDN'T IT BEA DESERTED INTERNET CAFE?",
+          "confidence": 0.921,
+          "text_ar": "أليس المفروض أن يكون مقهى إنترنت مهجوراً؟"
+        },
+        {
+          "text": "WHAT'S WRONG WITH THIS PLACE? WHO DID THIS?",
+          "confidence": 0.95,
+          "text_ar": "ما خطب هذا المكان؟ من فعل هذا؟"
+        },
+        {
+          "text": "WOW WOw",
+          "confidence": 0.554,
+          "text_ar": "واو واو"
+        },
+        {
+          "text": "NO WAY. I MLST FIND OUT WHAT ON EARTH IS HAPPENING.",
+          "confidence": 0.938,
+          "text_ar": "مستحيل. يجب أن أكتشف ما الذي يحدث بحق الجحيم."
+        },
+        {
+          "text": "Har#Ro",
+          "confidence": 0.681,
+          "text_ar": "هادر"
+        },
+        {
+          "text": "TWO ALIRORA JLNGLE JUICES FOR CHEN LEI FROM HIS FANGIRL!",
+          "confidence": 0.941,
+          "text_ar": "عصيران أورورا للغابة لتشن لي من معجبته!"
+        },
+        {
+          "text": "I WISH CHEN LEI A PROSPEROUS CAREER!",
+          "confidence": 0.964,
+          "text_ar": "أتمنى لتشن لي مسيرة مزدهرة!"
+        },
+        {
+          "text": "HOWCAN I FALL ASLEEP AT MIDNIGHT WITHOUT YOU? YOUR VOICE IS LINGERING IN MYMIND.",
+          "confidence": 0.941,
+          "text_ar": "كيف يمكنني أن أنام في منتصف الليل بدونك؟ صوتك يتردد في عقلي."
+        },
+        {
+          "text": "I'D LIKE A COCKTAIL.",
+          "confidence": 0.957,
+          "text_ar": "أريد كوككتيل."
+        },
+        {
+          "text": "NOISY",
+          "confidence": 0.986,
+          "text_ar": "صاخب"
+        },
+        {
+          "text": "ME TOO!",
+          "confidence": 0.979,
+          "text_ar": "وأنا أيضاً!"
+        },
+        {
+          "text": "HOW NICE! GOOF-OFF INTERNET CAFE WAS STILL DESERTED LAST WEEK.YET,IT'S BECOME LIVELY AFTER A WEEK.",
+          "confidence": 0.955,
+          "text_ar": "يا لها من روعة! كان مقهى التهرب من العمل مهجوراً الأسبوع الماضي فقط. ومع ذلك، أصبح نابضاً بالحياة بعد أسبوع."
+        },
+        {
+          "text": "SURPRISED",
+          "confidence": 0.98,
+          "text_ar": "متفاجئ"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "AS THIS CONTINLIES, THE SURROUNDING SHOPS MAY BE BOOSTED.THEN,IT'LL CREATE AVIRTLOUS CYCLE!",
+          "confidence": 0.939,
+          "text_ar": "إذا استمر هذا، فقد تنتعش المتاجر المجاورة. وحينها سيخلق ذلك دورة حميدة!"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.923,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "MR.PEI PAID NO HEED TO THE LOSS OF GOOF-OFFINTERNET CAFE BEFORE.IS IT BECALISE HE HAS EXPECTED THIS?",
+          "confidence": 0.941,
+          "text_ar": "لم يكترث السيد بي لخسارة مقهى التهرب من العمل من قبل. أيكون ذلك لأنه توقع هذا؟"
+        },
+        {
+          "text": "EH? MR. PEI WAS ALL SMILES WHEN HE CAME LAST WEEK.HOW COME HE LOOKSANGRYNOW?",
+          "confidence": 0.946,
+          "text_ar": "هاه؟ كان السيد بي مفعماً بالابتسامات عندما جاء الأسبوع الماضي. كيف يبدو غاضباً الآن؟"
+        },
+        {
+          "text": "HOW COME THE GOOF-OFF INTERNET CAFE HAS TURNED INTO A LIVE-STREAM STUDIO?",
+          "confidence": 0.936,
+          "text_ar": "كيف تحول مقهى التهرب من العمل إلى استوديو بث مباشر؟"
+        },
+        {
+          "text": "WHAT'S THE DIFFERENCE BETWEEN GIVING DRINKS AND GIVING PRESENTS?",
+          "confidence": 0.968,
+          "text_ar": "ما الفرق بين تقديم المشروبات وتقديم الهدايا؟"
+        },
+        {
+          "text": "JUST AS WELL I FOUND THIS EARLY,OTHERWISE,I'D EARLY.OTHERWISE, I'D BE REALLY DISTRESSED BY THE SETTLEMENT DATE. ual",
+          "confidence": 0.267,
+          "text_ar": "من الجيد أنني اكتشفت هذا مبكراً، وإلا لكنت قد شعرت بضيق شديد بحلول موعد التصفية."
+        },
+        {
+          "text": "AGGRESSIVE",
+          "confidence": 0.992,
+          "text_ar": "هجومي"
+        },
+        {
+          "text": "I THINK THIS FLAGSHIP STORE STILL HAS ROOM FOR IMPROVEMENT.",
+          "confidence": 0.947,
+          "text_ar": "أعتقد أن هذا الفرع الرئيسي لا يزال بحاجة إلى بعض التحسينات."
+        },
+        {
+          "text": "THE CURTAINWALL CAN'T BE OPENED NOW.LET'S RENOVATE IT LATER. BETTER LET THE PEOPLE OUTSIDE FEEL THE ATMOSPHERE INSIDE.",
+          "confidence": 0.95,
+          "text_ar": "لا يمكن فتح الجدار الزجاجي الآن. دعنا نجدده لاحقاً. من الأفضل أن نترك الأشخاص بالخارج يشعرون بالأجواء في الداخل."
+        },
+        {
+          "text": "MR.PEI! WHAT BROUGHT YOU HERE?",
+          "confidence": 0.933,
+          "text_ar": "السيد بي! ما الذي أتى بك إلى هنا؟"
+        },
+        {
+          "text": "EH, QIAN?",
+          "confidence": 0.932,
+          "text_ar": "هاه، تشيان؟"
+        },
+        {
+          "text": "TURN AROLND",
+          "confidence": 0.975,
+          "text_ar": "يستدير"
+        },
+        {
+          "text": "I WANNA GIVE YOU A SURPRISE. LINEXPECTEDLY,YOU FOLND IT YOURSELF.",
+          "confidence": 0.946,
+          "text_ar": "أردت أن أمنحك مفاجأة. لكنك اكتشفت الأمر بنفسك بشكل غير متوقع."
+        },
+        {
+          "text": "OH MY",
+          "confidence": 0.974,
+          "text_ar": "يا إلهي"
+        },
+        {
+          "text": "WHY DO YOU TURN ANINTERNET CAFE INTO A ROADSIDE DINER?",
+          "confidence": 0.925,
+          "text_ar": "لماذا تحول مقهى إنترنت إلى مطعم على جانب الطريق؟"
+        },
+        {
+          "text": "POINT FINGERS",
+          "confidence": 0.989,
+          "text_ar": "يشير بأصابعه"
+        },
+        {
+          "text": "AND THE PRESENT-GIVING PART. DOES THE RESIDENT SINGER HAVE TO INTERACTWITH THE ALIDIENCE TOO?",
+          "confidence": 0.961,
+          "text_ar": "أما جزء تقديم الهدايا. هل يجب على المغني المقيم أن يتفاعل مع الجمهور أيضاً؟"
+        },
+        {
+          "text": "WHAT? WHAT'S WRONG?GOOF-OFF INTERNET CAFE WILL AνEAnATT",
+          "confidence": 0.451,
+          "text_ar": "ماذا؟ ما الخطب؟ مقهى التهرب من العمل سيحقق..."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "MAREA PROPIT SOON!",
+          "confidence": 0.948,
+          "text_ar": "أرباحاً قريباً!"
+        },
+        {
+          "text": "福 1 MAKE APROFIT 2 1",
+          "confidence": 0.044,
+          "text_ar": "ربح يحقق أرباحاً"
+        },
+        {
+          "text": "YOU...YOU'RE RUBBING SALT INTO MY WOLNDS!",
+          "confidence": 0.921,
+          "text_ar": "أنت... أنت ترش الملح على جروحي!"
+        }
+      ]
+    }
+  ]
+}
