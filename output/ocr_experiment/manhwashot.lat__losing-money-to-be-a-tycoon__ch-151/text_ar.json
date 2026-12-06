@@ -1,0 +1,985 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "151",
+  "manga_title": "Losing Money to Be a Tycoon 151",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "Wisit and read at NovelMic.Com for the fastest release",
+          "confidence": 0.926,
+          "text_ar": "قراءة ممتعة على NovelMic.Com للحصول على أسرع إصدار"
+        },
+        {
+          "text": "GOOF-OFF INTERNET CAFE",
+          "confidence": 0.988,
+          "text_ar": "مقهى غوف-أوف للإنترنت"
+        },
+        {
+          "text": "SILHOU",
+          "confidence": 0.975,
+          "text_ar": "سيلهو"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": []
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "ZHANG YLIAN, FROM NOWON, YOU'RE THE CEO OF GOOF-OFF INTERNET CAFE. THE INTERNET CAFEAND ROF WILL BE IN YOUR CHARGE.",
+          "confidence": 0.908,
+          "text_ar": "تشانغ ييلان، من الآن فصاعدًا، أنتِ المديرة التنفيذية لمقهى غوف-أوف للإنترنت. سيكون المقهى ومسؤوليتك التامة تحت إدارتك."
+        },
+        {
+          "text": "PUFF CEO-- FORMER CEO",
+          "confidence": 0.911,
+          "text_ar": "*شهقة* المدير التنفيذي -- المدير التنفيذي السابق"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "SumManga.co1",
+          "confidence": 0.901,
+          "text_ar": "SumManga.co1"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "I'VE BECOME A CEO? SO RASH? WHAT ABOLT MR.MA?",
+          "confidence": 0.931,
+          "text_ar": "لقد أصبحتُ مديرة تنفيذية؟ أبهذه السرعة؟ ماذا عن السيد ما؟"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "QIAN,I DIDN'T DO WELL BEFORE, BLT YOU DON'T HAVE TO FIRE ME.",
+          "confidence": 0.953,
+          "text_ar": "تشيان، لم أؤدِّ بشكل جيد في السابق، لكن ليس عليك طردي."
+        },
+        {
+          "text": "I'VE WORKED JEALLY HARD,",
+          "confidence": 0.879,
+          "text_ar": "لقد عملت بجد حقًا،"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "2 ANYWAY.",
+          "confidence": 0.324,
+          "text_ar": "على أي حال."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "WHAT ARE YOU THINKING?I HAVE A NEW TASK FOR YOU! IT'S VERY IMPORTANT!",
+          "confidence": 0.922,
+          "text_ar": "ما الذي تفكرين فيه؟ لدي مهمة جديدة لك! إنها مهمة في غاية الأهمية!"
+        },
+        {
+          "text": "WE'LL OPEN A NEW INVESTMENT COMPANY SOON.",
+          "confidence": 0.939,
+          "text_ar": "سنفتتح شركة استثمار جديدة قريبًا."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "I THINK YOU'RE THE BEST CANDIDATE FOR THE INVESTMENT COMPANY'S CEO.",
+          "confidence": 0.943,
+          "text_ar": "أعتقد أنكِ أفضل مرشحة لمنصب المديرة التنفيذية لشركة الاستثمار."
+        },
+        {
+          "text": "PAT PAT PAT",
+          "confidence": 0.916,
+          "text_ar": "تربيت تربيت تربيت"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": []
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "QIAN!I...I'VE LONG WANTED TO BE AN ANGEL INVESTOR.",
+          "confidence": 0.918,
+          "text_ar": "تشيان! أنا... لقد كنت أتمنى منذ فترة طويلة أن أكون مستثمرًا ملاكًا."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "QIAN,REST ASSURED.THIS JOB IS REALLY SUITABLE FOR ME. I'LL DEFINITELY NOT FAIL YOU!",
+          "confidence": 0.929,
+          "text_ar": "تشيان، اطمئن. هذه الوظيفة مناسبة لي حقًا. لن أخذلك بالتأكيد!"
+        },
+        {
+          "text": "MR. MA DOESN'T LOOK LIKE INVESTOR MATERIAL AT ALL,BLT MR.PEI WON'TPRACTICE CRONYISM.",
+          "confidence": 0.914,
+          "text_ar": "السيد ما لا يبدو كخامة مستثمر على الإطلاق، لكن السيد بي لن يمارس المحاباة."
+        },
+        {
+          "text": "MR.PEI ANDI AREN'T FRIENDS, BUT I STILL GOT PROMOTED.",
+          "confidence": 0.918,
+          "text_ar": "السيد بي وأنا لسنا صديقين مقربين، ومع ذلك تمت ترقيتي."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "ALL RIGHT. THERE'S NOTHING ELSE. ZHANG YLAN, YOU MAY GO BACK TOWORK.",
+          "confidence": 0.941,
+          "text_ar": "حسناً. لا توجد أمور أخرى. تشانغ ييلان، يمكنك العودة إلى العمل."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "OKAY, MR.PEI.I'LL WORK HARDER AND BRING GOOF-OFF INTERNET CAFE TO A HIGHER LEVEL!",
+          "confidence": 0.911,
+          "text_ar": "حاضر، أيها السيد بي. سأعمل بجد أكبر وأرتقي بمقهى غوف-أوف للإنترنت إلى مستوى أعلى!"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "OUR INVESTMENT",
+          "confidence": 0.978,
+          "text_ar": "شركتنا الاستثمارية"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "COMPANY IS GONNA BE DIFFERENTFROM OTHERS.",
+          "confidence": 0.938,
+          "text_ar": "ستكون مختلفة عن البقية."
+        },
+        {
+          "text": "WHAT? I THOLGHT INVESTMENT COMPANIES WERE SUPPOSED TOINVEST IN POSSIBLY PROFITABLE AAUAITCAATT",
+          "confidence": 0.581,
+          "text_ar": "ماذا؟ كنت أعتقد أن شركات الاستثمار من المفترض أن تستثمر في الشركات التي يحتمل أن تكون مربحة"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "COMPANIESANDWAIT FORPROFITS.",
+          "confidence": 0.971,
+          "text_ar": "وتنتظر الأرباح."
+        },
+        {
+          "text": "VAUDIIInEDCTAInTC",
+          "confidence": 0.553,
+          "text_ar": "وأن تتوقع..."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "YOURUNDERSIANDING IS TOO SUPERFICIAL! DO WE LACK MONEY? DON'T THE GAME AND THE INTERNET CAFE EARN ENOUGH MONEY?",
+          "confidence": 0.801,
+          "text_ar": "فهمك سطحي للغاية! هل نقصنا المال؟ ألا تكسب اللعبة ومقهى الإنترنت ما يكفي من المال؟"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "SO,YOU MEAN...",
+          "confidence": 0.9,
+          "text_ar": "إذن، تقصد..."
+        },
+        {
+          "text": "BY INVESTMENT, IT MEANS PLTTING THE EXTRA MONEYINTO WHERE IT SHOLLD BELONG MOST.",
+          "confidence": 0.934,
+          "text_ar": "الاستثمار يعني وضع الأموال الزائدة في المكان الذي ينبغي أن تنتمي إليه حقًا."
+        },
+        {
+          "text": "WHERE IT SHOLLD BELONG MOST?",
+          "confidence": 0.914,
+          "text_ar": "المكان الذي ينبغي أن تنتمي إليه حقًا؟"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": []
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "MANYCOMPANIES THAT ARE WORKING FOR SOCIETY'S BENEFIT CLOSED DOWN FOR THE CAPITAL CHAINCRACK...",
+          "confidence": 0.937,
+          "text_ar": "العديد من الشركات التي تعمل لصالح منفعة المجتمع أغلقت أبوابها بسبب انقطاع سلاسل رأس المال..."
+        },
+        {
+          "text": "THE PARTNERS WHO GET TOGETHER FOR THEIR DREAM ARE FORCED TO GO APART. THIS IS SLCHA PITY!",
+          "confidence": 0.918,
+          "text_ar": "الشركاء الذين اجتمعوا من أجل حلمهم يُجبرون على الانفصال. يا لها من خسارة فادحة!"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "SO, WE'LL CALL THE COMPANY DREAM FLLFILLMENTVENTURE CAPITAL!",
+          "confidence": 0.95,
+          "text_ar": "لذا، سنطلق على الشركة اسم استثمار رأس المال المخاطر لتحقيق الأحلام!"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "OUR GOAL ISNT TO MAKE MONEY, BLT TO",
+          "confidence": 0.885,
+          "text_ar": "هدفنا ليس جني الأ المال، بل"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "HELP THOSE SMALL FIRMS FLLFILL THEIR DREAMS!",
+          "confidence": 0.982,
+          "text_ar": "مساعدة تلك الشركات الصغيرة في تحقيق أحلامها!"
+        },
+        {
+          "text": "SO...QIAN...",
+          "confidence": 0.865,
+          "text_ar": "إذن... تشيان..."
+        },
+        {
+          "text": "I CANINVEST INANY DREAM THAT NEEDS TO BE FLLFILLED, RIGHT?",
+          "confidence": 0.939,
+          "text_ar": "يمكنني الاستثمار في أي حلم يحتاج إلى تحقيق، أليس كذلك؟"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "EXACTLY! MAYANG,I LIKE YOUR EXCELLENT COMPREHENSION ABILITY!",
+          "confidence": 0.959,
+          "text_ar": "بالضبط! ما يانغ، أنا أعجب بقدرتك الاستيعابية الممتازة!"
+        },
+        {
+          "text": "YOU'REA TALENT INDEED!",
+          "confidence": 0.93,
+          "text_ar": "أنت موهبة حقيقية!"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "QIAN,WHEN WILL WE START DOING THIS?I JLST CAN'TWAIT!",
+          "confidence": 0.916,
+          "text_ar": "تشيان، متى سنبدأ في فعل هذا؟ لا أستطيع الانتظار!"
+        },
+        {
+          "text": "I'M REALLY PLMPED UP!",
+          "confidence": 0.894,
+          "text_ar": "أنا متحمس حقًا!"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "NO RUSH. I'LL FIND AN INVESTMENT ASSISTANT FOR YOU TO HANDLE TRIFLES EXCEPT FOR",
+          "confidence": 0.916,
+          "text_ar": "لا تستعجل. سأجد لك مساعدًا للاستثمار يتعامل مع الأمور التافهة باستثناء"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "INVESTMENT INTWO DAYS.",
+          "confidence": 0.967,
+          "text_ar": "الاستثمار في غضون يومين."
+        },
+        {
+          "text": "INCASE YOU FINDA COMPETENT ASSISTANT YOURSELF.",
+          "confidence": 0.917,
+          "text_ar": "في حال وجدت مساعدًا كفؤًا بنفسك."
+        },
+        {
+          "text": "HOW THOROLGH IAM!",
+          "confidence": 0.779,
+          "text_ar": "كم أنا دقيق!"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "ALRIGHT,I'LL SPEND THE FOLLOWING DAYS STLIDYING THEN!",
+          "confidence": 0.957,
+          "text_ar": "حسناً، سأقضي الأيام القادمة في الدراسة إذن!"
+        },
+        {
+          "text": "I'LL BLY SOME BOOKS ON INVESTMENT. I'VE GOT TO LEARN SOME RELEVANT KNOWLEDGE! SumManga",
+          "confidence": 0.923,
+          "text_ar": "سأشتري بعض الكتب عن الاستثمار. يجب أن أتعلم بعض المعارف ذات الصلة! SumManga"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "DIRECTION I'M HEADING IN OH OH OH OH OH... ISMY HEART'S PATH! COME ON! COME ON!",
+          "confidence": 0.872,
+          "text_ar": "الاتجاه الذي أسير فيه.. أه أه أه أه... هو مسار قلبي! هيا! هيا!"
+        },
+        {
+          "text": "TAP TAP TAP TAP_TAP TAP",
+          "confidence": 0.924,
+          "text_ar": "طقطق طقطق طقطق طقطق"
+        },
+        {
+          "text": "THIS SCENE LOOKS SO FAMILIAR...IT REMINDS ME OF THE TTACLC DACUT",
+          "confidence": 0.598,
+          "text_ar": "هذا المشهد يبدو مألوفًا جدًا... إنه يذكرني بـ..."
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "TINHDOOHI BOOKSONGAME DESIGN.",
+          "confidence": 0.598,
+          "text_ar": "كتب تصميم الألعاب."
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "I'LL LEAVE HIM ALONE.",
+          "confidence": 0.967,
+          "text_ar": "سأتركه وشأنه."
+        },
+        {
+          "text": "GIGGLE",
+          "confidence": 0.976,
+          "text_ar": "تنهيدة"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "THE MORE HE DOES, THE SOONER THIS THING WILL BE DONE!",
+          "confidence": 0.938,
+          "text_ar": "كلما فعل أكثر، كلما انتهى هذا الأمر بشكل أسرع!"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "JINGZHOU CITY",
+          "confidence": 0.974,
+          "text_ar": "مدينة جينغتشو"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "OCTOBER 31 SETTLEMENT DAY",
+          "confidence": 0.967,
+          "text_ar": "31 أكتوبر، يوم التسوية"
+        },
+        {
+          "text": "美喜铺 年",
+          "confidence": 0.168,
+          "text_ar": "متجر ميكسي"
+        },
+        {
+          "text": "PEI QIAN'S APARTMENT",
+          "confidence": 0.975,
+          "text_ar": "شقة بي تشيان"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "WEALTH CONVERSION SYSTEM",
+          "confidence": 0.996,
+          "text_ar": "نظام تحويل الثروة"
+        },
+        {
+          "text": "HOST:PEI QIAN THE SURPLUS CONVERSION RATIO IS 1OO:1. THE LOSS CONVERSION RATIO IS 1:1. SETTLING... SYSTEM FUND: S.94 MILLION + 840 THOUSAND C↓1.22 AATLITON",
+          "confidence": 0.685,
+          "text_ar": "المضيف: بي تشيان. نسبة تحويل الفائض هي 100:1. نسبة تحويل الخسارة هي 1:1. جاري التسوية... أموال النظام: 5.94 مليون + 840 ألف (↓1.22 مليون)"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "MILLION FIXED ASSETS: A VILLA OF CLOUD MANOR PERSONAL ASSET:48T SETTLING... WEALTH IS BEING CONVERTED... SYSTEM FUND: 5.94 M 840 THOUSAND C↓1.22 MILLIOND FIXED ASSETS: A VILLA OF CLOUD MANOR PERSONAL ASSET:1.83 MILLION C↑1.22 MILLION* 110%)",
+          "confidence": 0.898,
+          "text_ar": "الأصول الثابتة: فيلا في قصر الغيوم. الأصول الشخصية: 48 ألف. جاري التسوية... جاري تحويل الثروة... أموال النظام: 5.94 مليون + 840 ألف (↓1.22 مليون) الأصول الثابتة: فيلا في قصر الغيوم. الأصول الشخصية: 1.83 مليون (↑1.22 مليون، 110%)"
+        },
+        {
+          "text": "FINALLY...",
+          "confidence": 0.979,
+          "text_ar": "أخيرًا..."
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "MY PERSONAL ASSET IS OVER ONE MILLION!",
+          "confidence": 0.966,
+          "text_ar": "أصولي الشخصية تجاوزت المليون!"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "ALTHOUGH I'VE LEFT A LOT OF TROUBLE FOR THE NEXT SETTLEMENT CYCLE,I'LL THINK ABOUT THAT BY THEN!",
+          "confidence": 0.912,
+          "text_ar": "على الرغم من أنني تركت الكثير من المشاكل لدورة التسوية القادمة، سأفكر في ذلك في حينه!"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 40,
+      "sentences": [
+        {
+          "text": "I'M WORTH MORB THAN ONE-MILLION YLIAN NOWO",
+          "confidence": 0.932,
+          "text_ar": "أنا أساوي أكثر من مليون يوان الآن!"
+        },
+        {
+          "text": "SOB",
+          "confidence": 0.958,
+          "text_ar": "شهقة"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "image_id": 41,
+      "sentences": [
+        {
+          "text": "HERE IT COMES!A SPECIAL REWARD!",
+          "confidence": 0.977,
+          "text_ar": "ها قد أتت! مكافأة خاصة!"
+        },
+        {
+          "text": "WEALTH CONVERS",
+          "confidence": 0.988,
+          "text_ar": "تحويل الثروة"
+        },
+        {
+          "text": "SPECIAL TASK FOR THIS CYCLE: BUSINESS SHALL HAVE GAINS AND LOSSES. YOU SEEM TO BE TOO OBSESSED WITH TEMPORARY PROFITS. THIS ISN'T HOW A BUSINESS PRODIGY SHOULD THINK. IT'S SUGGESTED THAT YOU MAKE A LOSS BY THE NEXT SETTLEMENT. (COMPLETED) DEWADD",
+          "confidence": 0.78,
+          "text_ar": "المهمة الخاصة لهذه الدورة: للأعمال التجارية مكاسب وخسائر. يبدو أنك مهووس جدًا بالأرباح المؤقتة. هذه ليست طريقة تفكير عبقري تجاري. يُقترح أن تحصد خسارة بحلول التسوية القادمة. (مكتملة)"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "KEWARVPORIHESPECIALTASK. A MYSTERIOUS SURPRISE WITHIN THE RULES (CLAIMABLE)",
+          "confidence": 0.863,
+          "text_ar": "مكافأة المهمة الخاصة. مفاجأة غامضة ضمن القواعد (قابلة للاستلام)"
+        },
+        {
+          "text": "THIS IS HALF THE REASONI'VE WORKED SO HARD IN THIS CYCLE!",
+          "confidence": 0.937,
+          "text_ar": "هذا نصف السبب الذي جعلني أعمل بجد في هذه الدورة!"
+        },
+        {
+          "text": "SumManga.cor",
+          "confidence": 0.955,
+          "text_ar": "SumManga.com"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "WEALTH CONVERSION SYSTEM",
+          "confidence": 0.998,
+          "text_ar": "نظام تحويل الثروة"
+        },
+        {
+          "text": "LOROHERE LOGOT REWARD FROM THE SYSTEM: RULE ADJUSTMENT CCHARITY EVERY EXCELLENT ENTREPRENEUR SHOULD HAVE A RIGHT VIEW OF WEALTH: WEALTH COMES WITH MORE",
+          "confidence": 0.776,
+          "text_ar": "مكافأة النظام: تعديل القواعد (العمل الخيري) يجب أن يكون لدى كل رائد أعمال ممتاز نظرة صحيحة تجاه الثروة: الثروة تأتي مع مزيد من المسؤوليات."
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "RESPONSIBILITIES.",
+          "confidence": 0.924,
+          "text_ar": "المسؤوليات."
+        },
+        {
+          "text": "FOHERELOR",
+          "confidence": 0.705,
+          "text_ar": "فوهريلور"
+        },
+        {
+          "text": "THE RESTRICTION OF NO CHARITY ACTIVITIES IS LIFTED.STARTING THE NEXT CYCLE, YOU CAN DO CHARITY ON A LIMITED BASIS.",
+          "confidence": 0.914,
+          "text_ar": "تم رفع حظر الأنشطة الخيرية. بدءًا من الدورة القادمة، يمكنك القيام بالأعمال الخيرية بشكل محدود."
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "WEALTH CONVERSION SYSTEM",
+          "confidence": 0.999,
+          "text_ar": "نظام تحويل الثروة"
+        },
+        {
+          "text": "NEONGRELN",
+          "confidence": 0.429,
+          "text_ar": "نيونغرين"
+        },
+        {
+          "text": "IN EVERY CYCLE, THE MAXIMUM FLNDS FOR CHARITY CAN'T EXCEED 5O% OF THE INITIAL SYSTEM FLND OF THIS CYCLE. SumManga.com",
+          "confidence": 0.906,
+          "text_ar": "في كل دورة، لا يمكن أن تتجاوز الأموال القصوى للأعمال الخيرية 50% من أموال النظام الأولية لهذه الدورة. SumManga.com"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "THIS IS THE SPECIAL REWARD? I THOUGHT I'D GET AN ARTIFACT, SPIRITLAL PILL, OR SOMETHING.",
+          "confidence": 0.935,
+          "text_ar": "هذه هي المكافأة الخاصة؟ كنت أعتقد أنني سأحصل على أداة أسطورية، أو حبة روحية، أو ما شابه."
+        },
+        {
+          "text": "THIS IS IT?!",
+          "confidence": 0.962,
+          "text_ar": "هذا كل ما في الأمر؟!"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "WAIT, THIS IS A GOOD THING!",
+          "confidence": 0.954,
+          "text_ar": "مهلاً، هذا أمر جيد!"
+        },
+        {
+          "text": "ORIGINALLY,THE SYSTEM JUDGED THE FLINDS FOR CHARITY AS A MALIGN LOSS. IT WAS ABSOLUTELY FORBIDDEN.",
+          "confidence": 0.941,
+          "text_ar": "في السابق، كان النظام يعتبر أموال الأعمال الخيرية خسارة خبيثة. وكان ذلك محظورًا تمامًا."
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 48,
+      "sentences": []
+    },
+    {
+      "page": 49,
+      "image_id": 49,
+      "sentences": [
+        {
+          "text": "BUT NOW, HYPOTHETICALLY, THE INITIAL FLND FOR THE NEXT CYCLE IS 10 MILLION. THEN, I CAN SPEND FIVE MILLION ON CHARITY.",
+          "confidence": 0.917,
+          "text_ar": "ولكن الآن، على سبيل المثال، إذا كان التمويل الأولي للدورة القادمة هو 10 ملايين، فيمكنني إذن إنفاق خمسة ملايين على الأعمال الخيرية."
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "INITIAL SYSTEM FLIND",
+          "confidence": 0.961,
+          "text_ar": "تمويل النظام الأولي"
+        },
+        {
+          "text": "CHARITY FLIND",
+          "confidence": 0.941,
+          "text_ar": "أموال الأعمال الخيرية"
+        },
+        {
+          "text": "THE STRESS OF LOSING MONEY SumManga.com ISALOT REDLICED!",
+          "confidence": 0.947,
+          "text_ar": "ضغط خسارة المال على SumManga.com قد انخفض بشكل كبير!"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "image_id": 51,
+      "sentences": [
+        {
+          "text": "WEALTH CONVERSION SYSTEM",
+          "confidence": 0.996,
+          "text_ar": "نظام تحويل الثروة"
+        },
+        {
+          "text": "LOGPHEFE LI",
+          "confidence": 0.478,
+          "text_ar": "تسوية الحسابات التالية: بعد 150 يومًا، سيتم تجديد أموال النظام. المبلغ المستهدف: 10 ملايين. تم تجديد أموال النظام."
+        },
+        {
+          "text": "NEXT ACCOUNT SETTLEMEN:150 DAYS LATER THE SYSTEM FUND WILL BE REPLENISHED.THE TARGET AMOLNT:1O MILLION THE SYSTEM FUIND HAS BEEN REPLENISHED. SYSTEN",
+          "confidence": 0.829,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "TEM FUND:1O MILLION+840 THOUSAND FIXED ASSETS:A VILLA OF CLOUD MANOR (8.46 MILLION) PERSONAL ASSET:1.83 MILLION CONSIDERING THE SIZE OF SUCCESS GROUP,THE AMOLNT OF THE SYSTEM FUND AND YOUR PERSONAL ASSETS, THE SYSTEM WILL BE UPGRADED TO THE 2.0 VERSION.",
+          "confidence": 0.899,
+          "text_ar": "أموال النظام: 10 ملايين + 840 ألف، الأصول الثابتة: فيلا في قصر الغيوم (8.46 مليون)، الأصول الشخصية: 1.83 مليون. بالنظر إلى حجم مجموعة سكسس، ومبلغ أموال النظام وأصولك الشخصية، سيتم ترقية النظام إلى الإصدار 2.0."
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "EH? THE SYSTEM WILL BE LIPGRADED TO THE 2.0 VERSION? WHAT'S WITH THE UPGRADE?",
+          "confidence": 0.927,
+          "text_ar": "هاه؟ سيتم ترقية النظام إلى الإصدار 2.0؟ ما قصة هذه الترقية؟"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 54,
+      "sentences": []
+    },
+    {
+      "page": 55,
+      "image_id": 55,
+      "sentences": [
+        {
+          "text": "WEALTH CONVERSION SYSTEM",
+          "confidence": 0.972,
+          "text_ar": "نظام تحويل الثروة"
+        },
+        {
+          "text": "DUE TO THE MATTHEW EFFECT, THE ORIGINAL SURPLUS-LOSS CONVERSION RATIO WILL ADJUSTED. THE SURPLUS CONVERSION RATIO IS 100:1. THE LOSS CONVERSION RATIO IS 1:1. AFTER THE ADJUSTMENT, THE SURPLLS",
+          "confidence": 0.918,
+          "text_ar": "بسبب تأثير متى، سيتم تعديل نسبة تحويل الفائض والخسارة الأصلية. نسبة تحويل الفائض هي 100:1. نسبة تحويل الخسارة هي 1:1. بعد التعديل، فائض التحويل"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "CONVERSION RATIO IS 1,00O:1. THE LOSS CONVERSION RATIO IS 10:1.",
+          "confidence": 0.859,
+          "text_ar": "النسبة هي 1,000:1. ونسبة تحويل الخسارة هي 10:1."
+        },
+        {
+          "text": "WEALTH CONVERSION SYSTEM",
+          "confidence": 0.981,
+          "text_ar": "نظام تحويل الثروة"
+        },
+        {
+          "text": "TO MAKE IT UP TO YOU, YOU'LL GAIN THE FOLLOWING BENEFITS AFTER THE SYSTEM IS UPGRADED TO THE 2.0 VERSION: 1. YOU'LL GAIN A MYSTERIOUS REWARD WITHIN THE RULES IF THE WEALTH CONVERSION AMOLNT REACHES ABOVE 200 THOUSAND IN EVERY CYCLE. 2.ANY PRODUCT THAT IS YET TO BE LALINCHED ONE WEEK",
+          "confidence": 0.913,
+          "text_ar": "لتعويضك، ستحصل على المزايا التالية بعد ترقية النظام إلى الإصدار 2.0: 1. ستحصل على مكافأة غامضة ضمن القواعد إذا بلغ مبلغ تحويل الثروة أكثر من 200 ألف في كل دورة. 2. أي منتج لم يُطلق بعد بأسبوع"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "BEFORE THE SETTLEMENT STILL CAN BE INCLLIDED IN THE SETTLEMENT, BUT ONLY ONE PRODUCT IS ALLOWED IN A CYCLE AND IT MUST BE LALINCHED BEFORE THE NEXT SETTLEMENT.",
+          "confidence": 0.92,
+          "text_ar": "قبل التسوية لا يزال من الممكن تضمينه في التسوية، ولكن يُسمح بمنتج واحد فقط في الدورة ويجب إطلاقه قبل التسوية القادمة."
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 58,
+      "sentences": [
+        {
+          "text": "WHAT?",
+          "confidence": 0.996,
+          "text_ar": "ماذا؟"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "D*MNYOU, SYSTEM! YOU'RE SO STINGY!",
+          "confidence": 0.904,
+          "text_ar": "تبًّا لك أيها النظام! أنت بخيل حقًا!"
+        },
+        {
+          "text": "ARGH! TURN OVER THE TABLE",
+          "confidence": 0.961,
+          "text_ar": "آرغ! اقلب الطاولة"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "image_id": 60,
+      "sentences": []
+    },
+    {
+      "page": 61,
+      "image_id": 61,
+      "sentences": [
+        {
+          "text": "THE MATTHEW EFFECT, TO USE COMMON PHRASES, MEANS THE POORWILL GET POORER AS THE RICH GET RICHER.",
+          "confidence": 0.936,
+          "text_ar": "تأثير متى، للتعبير عنه بعبارات شائعة، يعني أن الفقير يزداد فقرًا بينما الغني يزداد غنًى."
+        },
+        {
+          "text": "THE MATTHEW EFFECT--ANY INDIVIDLAL,GROUP OR REGION WILL GENERATE ANACCLMLILATIVE ADVANTAGE AND THUS HAVE GREATER CHANCES TO OBTAIN BIGGER SUCCESS AND PROGRESS AFTER ACHIEVING SUCCESS AND PROGRESSINAN ASPECT CLIKE WEALTH, FAME OR STATUS).",
+          "confidence": 0.915,
+          "text_ar": "تأثير متى -- أي فرد أو مجموعة أو منطقة ستولد ميزة تراكمية وبالتالي تحظى بفرص أكبر لتحقيق نجاح وتقدم أكبر بعد تحقيق النجاح والتقدم في جانب معين (مثل الثروة، الشهرة، أو المكانة)."
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "THAT'S TO SAY, THE SYSTEM BELIEVES THAT GIVENVARIOUS FACTORS INCLLDING SUCCESS GROUP'S SIZE, IT'S BEEN A LOT LESS DIFFICULT TO MAKEPROFITSORLOSE MONEYCOMPARED WITH BEFORE.",
+          "confidence": 0.93,
+          "text_ar": "هذا يعني أن النظام يعتقد أنه بالنظر إلى عوامل مختلفة بما في ذلك حجم مجموعة سكسس، أصبح تحقيق الأرباح أو خسارة الأموال أقل صعوبة بكثير مقارنة السابق."
+        },
+        {
+          "text": "SO, THE WEALTH CONVERSIONRATIO NEEDS TO BE ADJUSTED.",
+          "confidence": 0.928,
+          "text_ar": "لذلك، يجب تعديل نسبة تحويل الثروة."
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "image_id": 63,
+      "sentences": []
+    },
+    {
+      "page": 64,
+      "image_id": 64,
+      "sentences": [
+        {
+          "text": "ALTHOUGH THE CONVERSIONRATE GETS LOWER, THE SYSTEM FLIND WILL CONTINLE TO RISE.",
+          "confidence": 0.935,
+          "text_ar": "على الرغم من انخفاض معدل التحويل، فإن أموال النظام ستستمر في الارتفاع."
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "image_id": 65,
+      "sentences": []
+    },
+    {
+      "page": 66,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "NOTA BIG PROBLEM. THEN,IT'LLBE THE SECOND STAGE...",
+          "confidence": 0.943,
+          "text_ar": "ليست مشكلة كبيرة. إذن، ستكون المرحلة الثانية..."
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "image_id": 67,
+      "sentences": [
+        {
+          "text": "I'VE GOT THE CHARITY QUOTA OF 5O% AND MA YANG'S DREAMFULFILLMENT VENTURE CAPITAL.",
+          "confidence": 0.904,
+          "text_ar": "لقد حصلت على حصة الأعمال الخيرية بنسبة 50% واستثمار رأس المال المخاطر لتحقيق أحلام ما يانغ."
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "image_id": 68,
+      "sentences": []
+    },
+    {
+      "page": 69,
+      "image_id": 69,
+      "sentences": [
+        {
+          "text": "PLLS THE LAME MOVIE THAT IS TO BE PREMIERED!",
+          "confidence": 0.946,
+          "text_ar": "ناهيك عن الفيلم الرديء المقرر عرضه لأول مرة!"
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "I HAVE NO DOLBT THAT I CAN BE THE RICHEST MAN!",
+          "confidence": 0.938,
+          "text_ar": "ليس لدي أدنى شك في أنني أستطيع أن أكون أغنى رجل!"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "image_id": 71,
+      "sentences": []
+    },
+    {
+      "page": 72,
+      "image_id": 72,
+      "sentences": [
+        {
+          "text": "Scans by NovelMic.Com Please visit our website to support us Thank you very much!",
+          "confidence": 0.942,
+          "text_ar": "ترجمات NovelMic.Com، تفضلوا بزيارة موقعنا لدعمنا. شكرا جزيلا!"
+        }
+      ]
+    }
+  ]
+}
