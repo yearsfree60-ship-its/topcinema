@@ -1,0 +1,478 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "91",
+  "manga_title": "Losing Money to Be a Tycoon 91",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "DO YOU THINK MR.PEI IS HAVING THIS MEETING FOR A NEW GAME?",
+          "confidence": 0.967,
+          "text_ar": "أتعتقدون أن السيد بي يعقد هذا الاجتماع من أجل لعبة جديدة؟"
+        },
+        {
+          "text": "WOW! A NEW GAME?",
+          "confidence": 0.939,
+          "text_ar": "يا له من أمر رائع! لعبة جديدة؟"
+        },
+        {
+          "text": "YEAH, WE HAVEN'T HAD A MEETING FOR A LONG TIME.",
+          "confidence": 0.94,
+          "text_ar": "نعم، لم نعقد أي اجتماع منذ فترة طويلة."
+        },
+        {
+          "text": "I'M SO EXCITED ABOUT THIS!",
+          "confidence": 0.964,
+          "text_ar": "أنا متحمس حقاً لهذا!"
+        },
+        {
+          "text": "IS EVERYONE HERE?",
+          "confidence": 0.978,
+          "text_ar": "هل الجميع هنا؟"
+        },
+        {
+          "text": "TO BEGIN WITH, I'LL ARRANGE THE WORK OF THE GAME DEPARTMENT.AFTER ALL, THE SYSTEM DOESN'T ALLOWME TO SLACK OFF OR LALINCH NO PRODUCTS FOR A LONG TIME.",
+          "confidence": 0.929,
+          "text_ar": "بدايةً، سأقوم بترتيب أعمال قسم الألعاب. ففي النهاية، النظام لا يسمح لي بالتكاسل أو عدم إصدار أي منتجات لفترة طويلة."
+        },
+        {
+          "text": "ABOUT THE NEW GAME, I'VE GOT A PLAN. ACCORDING TO MY PREVIOUS EXPERIENCE, I CAN'T MAKE THE SAME MISTAKE AGAIN.",
+          "confidence": 0.942,
+          "text_ar": "فيما يخص اللعبة الجديدة، لدي خطة. وبناءً على خبرتي السابقة، لا يمكنني ارتكاب نفس الخطأ مرة أخرى."
+        },
+        {
+          "text": "SUPPOSEDLY,I CANT MAKE A BAD GAME AND SELL IT HIGH. ALTHOUGH THE PRICE CANFLLICTLIATE WITHINA CERTAINRANGE,OVERALL, THE PRICE SHOULD BE ROUGHLY ALIGNED WITH THE COST.",
+          "confidence": 0.926,
+          "text_ar": "فترض جدلاً، أنه لا يمكنني صنع لعبة سيئة وبيعها بسعر مرتفع. وعلى الرغم من أن السعر يمكن أن يتذبذب ضمن نطاق معين، إلا أنه يجب عموماً أن يتناسب مع التكلفة."
+        },
+        {
+          "text": "THISFORBIDS ME FROM LOSINGMONEY MALIGNLY.",
+          "confidence": 0.954,
+          "text_ar": "هذا يمنعني من خسارة الأموال بشكل خبيث."
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.922,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "BUT I'VE LEARNED FROM A \"BREAKAWAY\"THATAS LONG \"BREAKAWAY\"THATASLONG AS IT IS WELL-RECEIVED TNTENSTVEIYAND INTENSIVELY AND WIDELY ENOUGH,THE PRODUCT IS STILL APPROVED BY THE SYSTEM EVEN IF IT CAN'T MAKE PROFITS.",
+          "confidence": 0.197,
+          "text_ar": "لكنني تعلمت من لعبة \"بريكواي\" أنه طالما تحظى اللعبة باستقبال جيد وواسع بما فيه الكفاية، فإن النظام يوافق عليها حتى لو لم تحقق أرباحاً."
+        },
+        {
+          "text": "COLGH!",
+          "confidence": 0.929,
+          "text_ar": "سعال!"
+        },
+        {
+          "text": "ABOLIT THE NEW GAME, I HAVE FIVE POINTS TO MAKE.",
+          "confidence": 0.914,
+          "text_ar": "بخصوص اللعبة الجديدة، لدي خمس نقاط أريد توضيحها."
+        },
+        {
+          "text": "WORDOF MOUTH",
+          "confidence": 0.907,
+          "text_ar": "الحديث المتناقل"
+        },
+        {
+          "text": "THAT'S TO SAY,BURNING CASH FOR WORD OF MOLTH IS ALLOWED!",
+          "confidence": 0.925,
+          "text_ar": "بعبارة أخرى، إحراق الأموال من أجل الدعاية الشفهية أمر مسموح به!"
+        },
+        {
+          "text": "IN THIS CASE, I'LL MAKE A IN THISCASE.I'LL MAKEA WELL-REPUTED NICHE GAME!",
+          "confidence": 0.916,
+          "text_ar": "في هذه الحالة، سأصنع لعبة متخصصة ذات سمعة طيبة!"
+        },
+        {
+          "text": "WOW! A NEW GAME!",
+          "confidence": 0.946,
+          "text_ar": "يا لها من مفاجأة! لعبة جديدة!"
+        },
+        {
+          "text": "I'MSO EXCITED! WHATKIND OF NEW GAME WILL MR. PEI MAKE?",
+          "confidence": 0.945,
+          "text_ar": "أنا متحمس للغاية! ما نوع اللعبة الجديدة التي سيصنعها السيد بي؟"
+        },
+        {
+          "text": "OF COURSE, A GAME WITH LOTS OF FINANCIAL INVESTMENT, WHICH ALL PLAYERS KNOW BUT MOSTLY WON'T BUY OR PLAY!",
+          "confidence": 0.928,
+          "text_ar": "بالتأكيد، لعبة ذات استثمار مالٍ ضخم، يعرفها جميع اللاعبين ولكن معظمهم لن يشتروها أو يلعبوها!"
+        },
+        {
+          "text": "AR PREPAR",
+          "confidence": 0.949,
+          "text_ar": "إعدادات الألعاب"
+        },
+        {
+          "text": "NDTI COIT",
+          "confidence": 0.734,
+          "text_ar": "وهذا مكلف"
+        },
+        {
+          "text": "IT'S SO HARD TO PLAY!",
+          "confidence": 0.934,
+          "text_ar": "إنها صعبة للغاية في اللعب!"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "BOOHOO,I'M OUT! ILLRESELLTHE GAME AND THE GAMER WITHADISCOLNT.",
+          "confidence": 0.918,
+          "text_ar": "تباً، لقد خسرت! سأقوم بإعادة بيع اللعبة والجهاز بخصم."
+        },
+        {
+          "text": "SEAFOOD MARKET",
+          "confidence": 0.994,
+          "text_ar": "سوق المأكولات البحرية"
+        },
+        {
+          "text": "THE SOULSLIKE GAME OR SOME REALLY HARD HORIZONTAL CLEARANCE GAMESARE OF THIS TYPE!",
+          "confidence": 0.935,
+          "text_ar": "ألعاب النمط السوولي أو الألعاب الجانبية الصعبة حقاً تنتمي لهذا النوع!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.972,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "FIRST,",
+          "confidence": 0.991,
+          "text_ar": "أولاً،"
+        },
+        {
+          "text": "THIS IS A GAME SET IN HLAXIA.IT HAS TO CONTAIN MASSIVE RIDDLE ELEMENTS. AND THE RIDDLES AND CONTENTS MLST BE WRITTEN IN CLASSICAL CHINESE.",
+          "confidence": 0.933,
+          "text_ar": "هذه لعبة تدور أحداثها في عهد شيا العظمى. يجب أن تحتوي على عناصر ألغاز ضخمة. ويجب أن تكتب الألغاز والمحتويات باللغة الصينية الكلاسيكية."
+        },
+        {
+          "text": "CLASSICAL CHINESE? RIDDLES?",
+          "confidence": 0.997,
+          "text_ar": "اللغة الصينية الكلاسيكية؟ ألغاز؟"
+        },
+        {
+          "text": "正 张 A 心 自 床公",
+          "confidence": 0.133,
+          "text_ar": "رموز مبهمة"
+        },
+        {
+          "text": "SURPRISED, HLH?",
+          "confidence": 0.934,
+          "text_ar": "متفاجئ أليس كذلك؟"
+        },
+        {
+          "text": "GIGGLE GIGGLE GIGGLE GIGGLE GIGGLE THIS IS MAINLY TO PREVENT THE GAME FROM BECOMING POPLLAR AFTER IT'S FOLND BY FOREIGNPLAYERS. IT REQUIRES A GOOD FOLINDATIONFORCLASSICAL CHINESE TO SOLVE THE RIDDLES. FOREIGNERS CAN NEVER MAKE IT!",
+          "confidence": 0.922,
+          "text_ar": "هذا لكي نمنع اللعبة من أن تصبح شائعة بعد أن يكتشفها اللاعبون الأجانب. فهي تتطلب أساساً قوياً في الصينية الكلاسيكية لحل الألغاز. ولن يستطيع الأجانب فهمها أبداً!"
+        },
+        {
+          "text": "SECOND, THIS GAME IS EXTREMELY DIFFICULT.YOU MUSTRACK LP YOUR BRAINS TO MAKE THE PLAYERS FAIL, WHATEVER IT TAKES.",
+          "confidence": 0.893,
+          "text_ar": "ثانياً، هذه اللعبة صعبة للغاية. يجب أن تعصروا أذهانكم لجعل اللاعبين يفشلون، مهما كلف الأمر."
+        },
+        {
+          "text": "RUSTLERUSTLERUSTLE",
+          "confidence": 0.972,
+          "text_ar": "حفيف حفيف حفيف"
+        },
+        {
+          "text": "THIRD, THIS IS ANACTION GAME WITH GRAND SCENES.",
+          "confidence": 0.951,
+          "text_ar": "ثالثاً، هذه لعبة أكشن ذات مشاهد ضخمة."
+        },
+        {
+          "text": "THE GAME MLST CONTAIN MASSIVE MODELS, ACTIONS AND SCENES. MAXIMIZE THE BUDGETS FOR ALL ART RESOURCES!",
+          "confidence": 0.948,
+          "text_ar": "يجب أن تحتوي اللعبة على نماذج وحركات ومشاهد ضخمة. فلنضاعف الميزانية المخصصة لجميع الموارد الفنية!"
+        },
+        {
+          "text": "FOURTH, THE GAME WILL ADOPT THE REFLIND TIME LIMIT AS LONG AS THE OFFICIALPLATFORMALLOWS. THAT IS,AN LINCONDITIONAL REFLIND IS ALLOWED WITHINFIVE HOURS AFTER THE PURCHASE OF THE GAME!",
+          "confidence": 0.927,
+          "text_ar": "رابعاً، ستبنّي اللعبة سياسة استرداد الأموال لأطول فترة ممكنة تسمح بها المنصة الرسمية. أي أن الاسترداد غير المشروط مسموح به في غضون خمس ساعات بعد شراء اللعبة!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.973,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "FIVE, THE GAME IS NAMED BACK ON TRACK!",
+          "confidence": 0.943,
+          "text_ar": "خامساً، اسم اللعبة هو \"العودة إلى المسار الصحيح\"!"
+        },
+        {
+          "text": "财才大馆",
+          "confidence": 0.178,
+          "text_ar": "قاعة الثروة والمواهب"
+        },
+        {
+          "text": "LMM...",
+          "confidence": 0.875,
+          "text_ar": "اممم..."
+        },
+        {
+          "text": "? DID YOU GET IT?",
+          "confidence": 0.722,
+          "text_ar": "هل فهمتم شيئاً؟"
+        },
+        {
+          "text": "NOT EVEN A WORD...",
+          "confidence": 0.949,
+          "text_ar": "ولا حتى حرفاً واحداً..."
+        },
+        {
+          "text": "MR.PEI,ABOUT THE GAME'S DIFFICULTY, CAN YOU MAKE IT SPECIFIC?LIKE, WHATPERCENT OF THE PLAYERS NEEDS TO BE CUT OFF FOR THE LAST BOSS?",
+          "confidence": 0.93,
+          "text_ar": "السيد بي، بخصوص صعوبة اللعبة، هل يمكنك تحديدها بدقة؟ مثل، ما هي نسبة اللاعبين الذين يُفترض أن يعلقوا عند الزعيم الأخير؟"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "OH, THE PERCENTAGE SHOLILD BE..",
+          "confidence": 0.935,
+          "text_ar": "أه، النسبة يجب أن تكون..."
+        },
+        {
+          "text": "WARNING",
+          "confidence": 0.998,
+          "text_ar": "تحذير"
+        },
+        {
+          "text": "WARNING! MAKINGAGAMETHAT MOST PEOPLECAN'T CLEAR IS A VIOLATION. THE HIGHEST DIFFICULTY OF THE GAME SHOLLD BEALIGNED WITH YOURCAPABILITY.",
+          "confidence": 0.942,
+          "text_ar": "تحذير! صنع لعبة لا يستطيع معظم الناس اجتيازها يعد مخالفة. يجب أن تتوافق أعلى صعوبة في اللعبة مع قدراتك الخاصة."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.975,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "D*MN YOU, SYSTEM!",
+          "confidence": 0.928,
+          "text_ar": "تباً لك أيها النظام!"
+        },
+        {
+          "text": "ALIGNED WITH MY CAPABILITY?",
+          "confidence": 0.973,
+          "text_ar": "متوافقة مع قدراتي؟"
+        },
+        {
+          "text": "I SUCK AT GAMES!",
+          "confidence": 0.93,
+          "text_ar": "أنا سيء حقاً في الألعاب!"
+        },
+        {
+          "text": "HOLD ON. IT'S OK! I'VE DEALT WITH SO MANY THINGS. THIS CAN'T STLIMP ME!",
+          "confidence": 0.936,
+          "text_ar": "مهلاً، لا بأس! لقد تعاملت مع أمور كثيرة. لن يغلبني هذا الأمر!"
+        },
+        {
+          "text": "ALIGNED WITH MY CAPABILITY? EASY. I'LL HIDE SOMETHING IN THE GAME IN SECRET.",
+          "confidence": 0.95,
+          "text_ar": "متوافقة مع قدراتي؟ سهل. سأخفي شيئاً في اللعبة سراَ."
+        },
+        {
+          "text": "I'LL SET A POWERFUL WEAPON IN THE GAME.",
+          "confidence": 0.941,
+          "text_ar": "سأضع سلاحاً قوياً داخل اللعبة."
+        },
+        {
+          "text": "ONLYIFA VERYCOMPLICATED HIDDEN PLOT IS TRIGGERED AND PROCEEDSINANABNORMAL WAY CAN A PLAYER GET THE WEAPON.",
+          "confidence": 0.912,
+          "text_ar": "فقط إذا تم تفعيل حبكة خفية معقدة للغاية وسارت بطريقة غير طبيعية، سيتمكن اللاعب من الحصول على السلاح."
+        },
+        {
+          "text": "WE WON'T CUT OFF ANY PLAYERS IN THE GAME DESIGN.THEORETICALLY, MOST PLAYERS CAN CLEAR THE GAME, EXCEPT THAT SOME SKILLS ARE NEEDED.",
+          "confidence": 0.953,
+          "text_ar": "لن نقصي أي لاعب في تصميم اللعبة. نظرياً، يمكن لغالبية اللاعبين إنهاء اللعبة، شريطة أن يمتلكوا بعض المهارات."
+        },
+        {
+          "text": "AS LONG AS THEY DON'T GIVE LIP.",
+          "confidence": 0.941,
+          "text_ar": "طالما أنهم لا يستسلمون."
+        },
+        {
+          "text": "JUST MAKE IT AS HARD AS YOU CAN IMAGINE. I'LL SEE TO IT IN THE END. ILLSEETOTT IN THEEND.",
+          "confidence": 0.896,
+          "text_ar": "فقط اجعلوها أصعب مما يمكنكم تخيله. وسأتولى أمرها في النهاية."
+        },
+        {
+          "text": "THEN, I'LL ADD THE WEAPONAND SET THE GAME'S DIFFICULTY TO THE LIMIT ON THE PREMISE THAT I CAN CLEAR THE GAME WITH THE WEAPON. THEN, I WON'TBE WARNED BY THE SYSTEM.",
+          "confidence": 0.94,
+          "text_ar": "بعدها، سأضيف السلاح وأرفع صعوبة اللعبة إلى أقصى حد شريطة أن أتمكن أنا شخصياً من إنهائها بذلك السلاح. وبهذا لن يحذرني النظام."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.968,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "MR. PEI, THE GAME IS CALLED BACKON TRACKANDIS SETIN THE CONTEXT OF HLAXIA.",
+          "confidence": 0.949,
+          "text_ar": "السيد بي، اللعبة تحمل اسم \"العودة إلى المسار الصحيح\" وتدور أحداثها في عالم شيا العظمى."
+        },
+        {
+          "text": "WHAT'S THE SPECIFIC WORLDVIEW THEN?",
+          "confidence": 0.96,
+          "text_ar": "إذن ما هي الخلفية الدرامية المحددة للعالم؟"
+        },
+        {
+          "text": "IT'S UNIMPORTANT. IT'S UINIMPORTANT. YOU'LL DECIDE.DISMISS. YOU'LL DECIDE. DISMISS.",
+          "confidence": 0.923,
+          "text_ar": "هذا غير مهم. غير مهم أبداً. لكم حرية القرار. انتهى الاجتماع."
+        },
+        {
+          "text": "GROUPIE, YOU STAY. I HAVE SOMETHING TO TELL YOU.",
+          "confidence": 0.947,
+          "text_ar": "يا غروبي، ابقَ مكّانك. لدي ما أقوله لك."
+        },
+        {
+          "text": "OK, MR. PEI!",
+          "confidence": 0.942,
+          "text_ar": "حسناً، سيد بي!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "MR.PEI ASKED ME TO STAY.HE MUST WANT TO TALK TO ME ABOUT THE PLOT!",
+          "confidence": 0.93,
+          "text_ar": "طلب مني السيد بي أن أبقَى. لا بد أنه يريد التحدث معي حول القصة والحبكة!"
+        },
+        {
+          "text": "TERRIFIC!",
+          "confidence": 0.996,
+          "text_ar": "هذا رائع!"
+        },
+        {
+          "text": "SINCE I JOINED SUCCESS, I'VE BEEN TRYING HARD TO FIGURE OUT HIS THOUGHTS. THIS TIME,I CAN TALK TO HIM FACE TO FACE.I MUST BE ABLE TO BENEFIT A LOT!",
+          "confidence": 0.908,
+          "text_ar": "منذ انضمامي إلى سكسس، وأنا أحاول جاهداً فهم طريقة تفكيره. هذه المرة، يمكنني التحدث معه وجهاً لوجه. لا شك أنني سأستفيد كثيراً!"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.962,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "I'M JUST WONDERING HOW HE'LL DEVISE THE WORLDVIEW OF BACK ON TRACK. EVEN A TIP WOULD BE OK...",
+          "confidence": 0.91,
+          "text_ar": "أتساءل فقط كيف سيصمم عالم \"العودة إلى المسار الصحيح\". حتى لو حصلت على مجرد تلميح فسيكون ذلك رائعاً..."
+        },
+        {
+          "text": "STARTING TOMORROW, YOU WON'T BE A MEMBER OF OUR GAME SECTION.",
+          "confidence": 0.94,
+          "text_ar": "ابتداءً من الغد، لن تكون عضواً في قسم الألعاب لدينا."
+        },
+        {
+          "text": "WHAT?",
+          "confidence": 0.997,
+          "text_ar": "ماذا؟"
+        },
+        {
+          "text": "WHAT DOES IT MEAN? I'M TOO INCAPABLE AND FIRED?",
+          "confidence": 0.959,
+          "text_ar": "ماذا يعني هذا؟ هل أنا غير كفء وتم طردي؟"
+        },
+        {
+          "text": "HOW CAN IT BE? LYL.MINGLIANG AND OTHER COLLEAGUES ALL THINK HIGHLY OF ME.",
+          "confidence": 0.922,
+          "text_ar": "كيف يعقل هذا؟ ليو مينغليانغ وزملاء آخرون يقدرونني حقاً."
+        },
+        {
+          "text": "BECALISE THE PLOTS I WROTE SLICKED? IT DOESN'T MAKE SENSE. THE REVIEWS FROM THE PLAYERS ARE QUITE POSITIVE.",
+          "confidence": 0.951,
+          "text_ar": "ألان القصص التي كتبتها كانت سيئة؟ هذا غير منطقي. آراء اللاعبين إيجابية للغاية."
+        },
+        {
+          "text": "I'VE GOT A MORE IMPORTANT TASK FOR YOU. I'M GONNA SET UP AN ONLINE LITERATLIRE WEBSITE.",
+          "confidence": 0.921,
+          "text_ar": "لدي مهمة أهم بكثير من أجلك. أنا بصدد تأسيس موقع إلكتروني للأدب عبر الإنترنت."
+        },
+        {
+          "text": "I KNOW ONLINE LITERATLIRE IS ALWAYS YOUR HOBBY AND DREAM. SO, YOU'LL LEAD THIS PROJECT.",
+          "confidence": 0.928,
+          "text_ar": "أعلم أن الأدب عبر الإنترنت كان دائماً هوايتك وحلمك. لذلك، ستتولى أنت قيادة هذا المشروع."
+        },
+        {
+          "text": "LaWEBNOVEL",
+          "confidence": 0.883,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "I WAS FREAKED OUT.",
+          "confidence": 0.943,
+          "text_ar": "لقد أصابني الرعب."
+        },
+        {
+          "text": "TURNS OUT I'MNOT FIRED BUT TRANSFERRED ELSEWHERE!",
+          "confidence": 0.953,
+          "text_ar": "اتضح أنني لم أطرد بل تم نقلي إلى مكان آخر!"
+        },
+        {
+          "text": "I'LL LEAD? WHAT'S THE STATUS OF THE COMPANYNOW?",
+          "confidence": 0.951,
+          "text_ar": "سأكون أنا القائد؟ ما هو وضع الشركة الآن؟"
+        },
+        {
+          "text": "IT'S STILL BEING ESTABLISHED, BUT NO WORRIES. MISS XIN WILL GET THE FINANCE PEOPLEAND ADMIN STAFF READY. YOU ONLY NEED TO HANDLE THE DAILY OPERATION OF THE WEBSITE.",
+          "confidence": 0.932,
+          "text_ar": "ما زال قيد التأسيس، لكن لا تقلق. الآنسة شين ستتولى تجهيز موظفي الشؤون المالية والإدارية. ما عليك سوى إدارة التشغيل اليومي للموقع."
+        },
+        {
+          "text": "THE OFFICE IS UPSTAIRS.AS FOR THE STAFF...I'VE HIRED SOME PEOPLEFROMTHELITERATLIRE MAJOROF HANDONG LINIVERSITY.",
+          "confidence": 0.935,
+          "text_ar": "المكتب يقع في الطابق العلوي. أما بالنسبة للموظفين... فقد وظفت بعض الأشخاص من تخصص الأدب في جامعة هاندونغ."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "IT DOESN'T MATTER IF THE MAJOR MATCHES THE INDUSTRY.YOU JUST DO AS IT SEES FIT AND ASSIGN WHATEVER WORK TO THEM AS YOU CAN.",
+          "confidence": 0.949,
+          "text_ar": "لا يهم إن كان التخصص متوافقاً مع المجال تماماً. فقط افعل ما تراه مناسباً ووزع الأعمال عليهم قدر الإمكان."
+        },
+        {
+          "text": "BY FAR, SUCCESS IS GOING IN MLILTIPLE DIRECTIONS.SOAR STUDIO AND GOOF-OFF INTERNET CAFE SEEM TO BE IRRELEVANT, BUT IN FACT,THEY'RE PARTOF A BIG PLAN!",
+          "confidence": 0.921,
+          "text_ar": "حتى الآن، تسير سكسس في عدة اتجاهات. استوديو سور ومقهى غوف-أوف للإنترنت قد يبدوان غير مرتبطين، لكنهما في الواقع جزء من خطة كبرى!"
+        },
+        {
+          "text": "SOAR STUDIO IS IN THE MOVIE INDUSTRY, WHILE GOOF-OFFINTERNET CAFE IS IN THE PHYSICAL INDUSTRY. AS FOR THE ONLINE LITERATURE WEBSITE...",
+          "confidence": 0.946,
+          "text_ar": "استوديو سور يعمل في صناعة السينما، بينما مقهى غوف-أوف للإنترنت في الصناعة الواقعية. أما بالنسبة لموقع الأدب عبر الإنترنت..."
+        },
+        {
+          "text": "IT'S MOSTLY ANIMPORTANT IT'SMOSTLY ANIMPORTANT STEP TOPROPERTYRIGHTS!",
+          "confidence": 0.961,
+          "text_ar": "فهو خطوة مهمة للغاية لحقوق الملكية الفكرية!"
+        },
+        {
+          "text": "Please visit and bookmark our website NovelMic.com Thank you very much!",
+          "confidence": 0.942,
+          "text_ar": "يرجى زيارة وإضافة موقعنا NovelMic.com إلى المفضلة شكراً جزيلاً لك!"
+        }
+      ]
+    }
+  ]
+}
