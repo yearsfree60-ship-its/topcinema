@@ -1,0 +1,348 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "93",
+  "manga_title": "Losing Money to Be a Tycoon 93",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "LINEXPECTEDLY, MR. PEI DIDN'T PICK MY PROPOSAL AND EVEN ONLYCHANGED THE NAME OF YE ZHIZHOU'S PROPOSAL.",
+          "confidence": 0.929,
+          "text_ar": "يا للغرابة، لم يختار السيد بي مقترحي بل إنه اكتفى بتغيير اسم مقترح يه تشيجو."
+        },
+        {
+          "text": "IT DOESN'T MAKE SENSE. I WORKED ON THE TOP-LIP GAMES BECALSE I HAD TO MAKE A LIVING.",
+          "confidence": 0.916,
+          "text_ar": "هذا غير معقول. لقد عملت على ألعاب الهواتف المحمولة لأنني اضطررت لكسب عيشي."
+        },
+        {
+          "text": "I THOUGHT I COULD FINALLY DEVELOP AN OUTSTANDING CONSOLE GAME.",
+          "confidence": 0.904,
+          "text_ar": "ظننت أنني أستطيع أخيراً تطوير لعبة أجهزة منزلية متميزة."
+        },
+        {
+          "text": "MR.PEI MUST BE A GENIUS DESIGNER DEDICATED TOSAVING THE GAME INDUSTRY.",
+          "confidence": 0.913,
+          "text_ar": "لا بد أن السيد بي مصمم عبقري كرّس نفسه لإنقاذ صناعة الألعاب."
+        },
+        {
+          "text": "HE MUST BE A NOBLE MANRID OF KITSCH AND WITHOUT REGARD TO MONEY.",
+          "confidence": 0.925,
+          "text_ar": "لا بد أنه رجل نبيل متحرر من الابتذال ولا يولي المال أي اهتمام."
+        },
+        {
+          "text": "MR. PEI HAS CUT OFF MOST OF THE CHARGING POINTS OF SEETHING SONG BEFORE. WHY DID HE CHOOSE YE ZHIZHOU'S PROPOSAL?",
+          "confidence": 0.944,
+          "text_ar": "لقد قطع السيد بي معظم نقاط الشحن في أغنية هيجان من قبل. فلماذا اختار مقترح يه تشيجو إذن؟"
+        },
+        {
+          "text": "BY THE WAY, XIAOBIN, MR.PEI SAID YOUR PROPOSAL WAS GOOD TOO.",
+          "confidence": 0.945,
+          "text_ar": "على كل حال، يا شياوبين، قال السيد بي إن مقترحك كان جيداً أيضاً."
+        },
+        {
+          "text": "BUT HE THINKS IT'S TOO RESERVED AND WANTS YOU TO REVISE IT. IT MAY BE ADOPTED ONE DAY.",
+          "confidence": 0.949,
+          "text_ar": "لكنه يرى أنه متحفظ للغاية ويريدك أن تعدله. قد يتم اعتماده ذات يوم."
+        },
+        {
+          "text": "SO THAT EXPLAINS IT! MR.PEI STILL LIKES MY PROPOSAL. IT'S JUST THAT MY IDEA IS TOO RESERVED AND NOT GOOD ENOUGH AS A CONSOLE GAME.",
+          "confidence": 0.942,
+          "text_ar": "هذا يفسر الأمر إذن! السيد بي لا يزال معجباً بمقترحي. كل ما في الأمر أن فكرتي متحفظة للغاية وليست جيدة بما يكفي لتكون لعبة أجهزة منزلية."
+        },
+        {
+          "text": "WELL, IT'S TRUE INDEED. TO BE ON THE SAFE SIDE, I ADOPTED SOME MATURE DESIGNS. NOW AS IT APPEARS, THEY'RE MORE OR LESS OUT-OF-DATED.",
+          "confidence": 0.943,
+          "text_ar": "حسنًا، هذا صحيح حقاً. لضمان السلامة، اعتمدت بعض التصاميم الناضجة، ويبدو أنها أصبحت قديمة بعض الشيء الآن."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "SIGH",
+          "confidence": 0.99,
+          "text_ar": "تنهد"
+        },
+        {
+          "text": "HOW WISE OF MR.PEI! HE RECOGNIZED THE KEY PROBLEM SO EASILY!",
+          "confidence": 0.965,
+          "text_ar": "ما أرحم حكمة السيد بي! لقد حدد المشكلة الرئيسية بكل سهولة!"
+        },
+        {
+          "text": "YE ZHIZHOU'S PROPOSAL IS RATHER NOVEL AMONG THE TOP-UP GAMES!",
+          "confidence": 0.928,
+          "text_ar": "مقترح يه تشيجو يعتبر جديداً نوعاً ما بين ألعاب الهواتف المحمولة!"
+        },
+        {
+          "text": "AND MINE IS A BIT MEDIOCRE AMONG THE CONSOLE GAMES.",
+          "confidence": 0.973,
+          "text_ar": "أما مقترحي فيعتبر عادياً بعض الشيء بين ألعاب الأجهزة المنزلية."
+        },
+        {
+          "text": "LOOKS LIKE I STILL NEED TO KEEPIT UP.",
+          "confidence": 0.909,
+          "text_ar": "يبدو أنني بحاجة للاستمرار بذل الجهد."
+        },
+        {
+          "text": "XIAOBIN, WHAT SHOULD WE DO? SHALL WE PROCEED WITH THIS?",
+          "confidence": 0.946,
+          "text_ar": "يا شياوبين، ماذا سنفعل الآن؟ هل نمضي قدماً في هذا؟"
+        },
+        {
+          "text": "OF COURSE, MR.PEI HAS MADE A DECISION.WHAT'S TO HESITATE ABOUT? LET'S PROCEED WITH THIS!",
+          "confidence": 0.952,
+          "text_ar": "بالتأكيد، لقد اتخذ السيد بي قراره. ما داعي للتردد؟ لنمضِ قدماً في هذا!"
+        },
+        {
+          "text": "AND IT CAN ALSO GREATLY SHORTEN THE TIME OF DEVELOPMENT.",
+          "confidence": 0.975,
+          "text_ar": "وهذا سيوقّر أيضاً وقتاً طويلاً من التطوير."
+        },
+        {
+          "text": "ALL WE NEED TO DO IS ACTLALLY MAKE AN HD VERSION.",
+          "confidence": 0.947,
+          "text_ar": "كل ما يتعين علينا فعله حقاً هو صنع نسخة عالية الدقة."
+        },
+        {
+          "text": "NO NEED TO CHANGE A LOT ABOUT THE GAME'S FLINCTIONS AND WAY OF PLAYING.WE ONLY NEED TO OPTIMIZE THE FLNCTIONS.THIS WAY, ALL THE ENERGY WE SAVE CANBE PLT INTO THE ART RESOURCES.",
+          "confidence": 0.924,
+          "text_ar": "لا حاجة لتغيير الكثير بشأن وظائف اللعبة وطريقة لعبها. كل ما نحتاجه هو تحسين تلك الوظائف، وبهذه الطريقة، يمكننا استثمار كل الطاقة التي نوفرها في الموارد الفنية."
+        },
+        {
+          "text": "OK. I'LL SORT OUT THE PROPOSAL ANDPREPARE A LIST OF ART RESOURCES!",
+          "confidence": 0.938,
+          "text_ar": "حسناً. سأقوم بترتيب المقترح وإعداد قائمة بالموارد الفنية!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "XIAOBIN,I WANNA APPLY FOR THE BUDGET OF 2 MILLION YLIAN.",
+          "confidence": 0.911,
+          "text_ar": "شياوبين، أريد أن أتقدم بطلب للحصول على ميزانية قدرها مليونا يوان."
+        },
+        {
+          "text": "TURN AROLIND",
+          "confidence": 0.915,
+          "text_ar": "استدار"
+        },
+        {
+          "text": "I'M WONDERING IF MR. PEI WILL APPROVE IT.",
+          "confidence": 0.956,
+          "text_ar": "أتساءل عما إذا كان السيد بي سيوافق عليها."
+        },
+        {
+          "text": "JUST GIVE IT A SHOT.I GUESS HE'LL PAY FOR THE QLALITY OF THE GAME. IF HE DOESNT, WE'LL CUT DOWN THE BLDGET.",
+          "confidence": 0.935,
+          "text_ar": "جرب حظك فقط. أظن أنه سيدفع مقابل جودة اللعبة. وإن لم يفعل، فسوف نُقلّص الميزانية."
+        },
+        {
+          "text": "LaWEBNOVEL",
+          "confidence": 0.918,
+          "text_ar": "لاويبهافيل"
+        },
+        {
+          "text": "NOW, I STILL NEED TO DEAL WITH TWO PEOPLE...",
+          "confidence": 0.94,
+          "text_ar": "الآن، ما زال يتعين علي التعامل مع شخصين..."
+        },
+        {
+          "text": "TO-KILL LIST",
+          "confidence": 0.925,
+          "text_ar": "قائمة التصفية"
+        },
+        {
+          "text": "YAY",
+          "confidence": 0.993,
+          "text_ar": "يهو"
+        },
+        {
+          "text": "LIN WAN!",
+          "confidence": 0.97,
+          "text_ar": "لين وان!"
+        },
+        {
+          "text": "MR. QIAO!",
+          "confidence": 0.959,
+          "text_ar": "السيد تشياو!"
+        },
+        {
+          "text": "QIAO LIANG, A BEIJING DRIFTER, LIVES IN CAPITAL CITY.",
+          "confidence": 0.967,
+          "text_ar": "تشياو ليانغ، رحّالة من بيجين، يعيش في العاصمة."
+        },
+        {
+          "text": "ORIGINALLY,HE LIVED A HARD LIFE.AFTERWARD,HE JOINED IRIE ISLAND AND EARNED A DECENT INCOME THROUGH THE INCENTIVE PLAN AND SPONSORSHIP.",
+          "confidence": 0.947,
+          "text_ar": "في الأصل، عاش حياة قاسية. وبعد ذلك، انضم إلى جزيرة إيري وكسب دخلاً جيداً من خلال خطة الحوافز والرعاية."
+        },
+        {
+          "text": "SINCE HE INTRODUCED GAME PRODUCER IN THE EPISODE GAME PRODUCERINTHE EPISODE OF LEGENDARY MASTERPIECE,HE'S OF LEGENDARYMASTERPIECE, HE'S CHASED THE CLOUT SUCCESSFLLLY AND STARTED TORAVE ABOUT SPONSOREDPRODLCTS WITH A CONSCIENCE.",
+          "confidence": 0.949,
+          "text_ar": "منذ أن قدّم منتج ألعاب في إحدى حلقات «التحفة الأسطورية»، صار يلاحق الشهرة بنجاح وأخذ يطنطن بإعجاب حول المنتجات المُوَصَّى بها بضمير حي."
+        },
+        {
+          "text": "MR.QIAO HAS BECOME A POPULAR CONTENT CREATOR MAINLY BECALISE HE CHASED SUCCESS'S CLOUT.BUT ON SECOND THOUGHT, IREALLYCANTDOANYTHING ABOUTHIM!",
+          "confidence": 0.934,
+          "text_ar": "لقد أصبح السيد تشياو صانع محتوى شهيراً أساساً لأنه سعى وراء شهرة سكسس. ولكن بالترفّع والتفكير مجدداً، لا يمكنني فعل أي شيء حيال ذلك حقاً!"
+        },
+        {
+          "text": "HE'S OFFERING TOO MLICH!",
+          "confidence": 0.962,
+          "text_ar": "إنه يعرض الكثير حقاً!"
+        },
+        {
+          "text": "WOW!",
+          "confidence": 0.838,
+          "text_ar": "واو!"
+        },
+        {
+          "text": "I MAY BLY HIM OVER WITH MONEY,BUT WHAT SHOLLD I DO AFTER THAT? TO MAKEHIMPOSTVIDEOS BADMOUTHING THE GAMES OF SUCCESS? OR SHOULD IJUST ASKHIMNOT TO POSTRELEVANT POST RELEVANT VIDEOS ANYMORE?",
+          "confidence": 0.916,
+          "text_ar": "قد أتمكن من استمالته بالمال، ولكن ماذا علي أن أفعل بعد ذلك؟ هل أجبره على نشر مقاطع فيديو تذم ألعاب سكسس؟ أم أكتفي بطلب ألا ينشر مقاطع فيديو ذات صلة بعد الآن؟"
+        },
+        {
+          "text": "NEITHER OF THEM MAKES SENSE. I'M AFRAID MR.QIAO WILL SUSPECT MY REAL GOAL. IT'S CONTRADICTORY TO THE DEMAND OF NOT EXPOSING THE SYSTEM.",
+          "confidence": 0.936,
+          "text_ar": "لا شيء من هذا منطقي. أخشى أن يرتيب السيد تشياو في هدفي الحقيقي، وهذا يتعارض مع شرط عدم كشف أمر النظام."
+        },
+        {
+          "text": "BUT I MUST GET REVENGE! AFTER THE NEW GAME IS CREATED AND THE BUDGET IS MAXIMIZED, I MLIST MAKE MR. QIAO PLAY IT 1OO TIMES. ONLYIN THIS WAYCAN I LET OUT MY RESENTMENT!",
+          "confidence": 0.891,
+          "text_ar": "ولكن يجب أن أثأر! بعد إنشاء اللعبة الجديدة وتعظيم الميزانية، يجب أن أجعل السيد تشياو يلعبها مائة مرة. بهذه الطريقة وحدها يمكنني تنفيس غيظي!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "AS FOR LIN WAN, SHE MERELY SAVED THE RENTAL OF A FEW HLNDRED THOUSAND YLAN FOR ME.",
+          "confidence": 0.914,
+          "text_ar": "أما بالنسبة للين وان، فقد وفرت علي بضع مئات الآلاف من اليوانات من قيمة الإيجار لا أكثر."
+        },
+        {
+          "text": "GIVEN THE 2OO,OOO YLAN LIN CHANG GAVE ME,I MLST TREATHER LENIENTLY.",
+          "confidence": 0.896,
+          "text_ar": "بالنظر إلى مائتي ألف يوان التي أعطاني إياها لين تشانغ، يجب أن أعاملها بتساهل."
+        },
+        {
+          "text": "I'LL STICK TO THE PLAN AND TRANSFER HER TO OCEAN GAME.",
+          "confidence": 0.95,
+          "text_ar": "سألتزم بالخطط وأنقلها إلى لعبة أوشن."
+        },
+        {
+          "text": "THE BEST RESUILT IS THAT LINWANWEARS HERSELF OUT INOCEANGAME ANDYET THE GAME FAILS IN THE END. THEN,SHE'LL BE DISAPPOINTED IN THE GAME INDUSTRY AND GOHOME TOINHERIT HER FAMILY BUSINESS.",
+          "confidence": 0.948,
+          "text_ar": "أفضل نتيجة هي أن تُنهك لين وان نفسها في لعبة أوشن ومع ذلك تفشل اللعبة في النهاية. وحينها، ستصاب خيبة أمل في صناعة الألعاب وتعود إلى منزلها لتورث عمل العائلة."
+        },
+        {
+          "text": "THE SECOND BEST RESULT IS THAT LINWANHASNOACHIEVEMENTS IN OCEAN GAME DESPITE HER HARD WORK,BUT AT LEAST OCEANGAME CANKEEPLOSINGMONEY.AND SHE WONT WAIVE MY RENTAL AGAIN.",
+          "confidence": 0.925,
+          "text_ar": "النتيجة الثانية الأفضل هي ألا تحقق لين وان أي إنجازات في لعبة أوشن رغم عملها الجاد، ولكن على الأقل يمكن للعبة أوشن الاستمرار في خسارة الأموال، ولن تتنازل عن إيجاري مرة أخرى."
+        },
+        {
+          "text": "THE WORST RESULT IS THAT LIN WAN LEADS OCEANGAME TO BECOME POPULAR FOR NO REASON AND HER CONFIDENCE BOOSTS...",
+          "confidence": 0.917,
+          "text_ar": "والنتيجة الأسوأ هي أن تقود لين وان لعبة أوشن لتصبح شائعة بلا سبب وتتعزز ثقتها..."
+        },
+        {
+          "text": "MISS XIN, PLEASE ASK LIN WAN TO COME TO MY OFFICE.",
+          "confidence": 0.952,
+          "text_ar": "الآنسة شين، من فضلك اطلبي من لين وان الحضور إلى مكتبي."
+        },
+        {
+          "text": "THAT SITLATION... IS PROBABLY LINLIKELY.",
+          "confidence": 0.95,
+          "text_ar": "هذا الوضع... مرجح ألا يحدث."
+        },
+        {
+          "text": "OBJECTION.",
+          "confidence": 0.997,
+          "text_ar": "اعتراض."
+        },
+        {
+          "text": "SO DETERMINED? OTHER PEOPLE ARE MOSTLY MOVED TO TEARS WHEN THEY'RE TOLD TO GET A PROMOTION.",
+          "confidence": 0.967,
+          "text_ar": "مصرّ إلى هذا الحد؟ غالبية الناس يغلبهم البكاء من شدة التأثر عندما يُبلغون بترقية."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "BUT YOU EVEN REJECTED ME INSTEAD OF FEELING TOUCHED?",
+          "confidence": 0.942,
+          "text_ar": "ولكنك رفضتني بدلاً من أن تشعري بالتأثر؟"
+        },
+        {
+          "text": "MR.PEI, I REALLY APPRECIATE YOUR KIND OFFER.BUT I STILL FEEL INADEQLATE.",
+          "confidence": 0.96,
+          "text_ar": "السيد بي، أنا أقدر حقاً عرضك اللطيف. لكني ما زلت أشعر بالقصور."
+        },
+        {
+          "text": "I HOPE I CANCONTINLE STAYING IN SUCCESS.",
+          "confidence": 0.971,
+          "text_ar": "آمل أن أتمكن من الاستمرار في البقاء في سكسس."
+        },
+        {
+          "text": "AT LEAST WAIT LINTIL BACK ON TRACKIS LALINCHEDANDI GAIN SOME EXPERIENCE.",
+          "confidence": 0.953,
+          "text_ar": "على الأقل حتى يتم إطلاق لعبة العودة للمسار الصحيح وأكتسب بعض الخبرة."
+        },
+        {
+          "text": "I CAN'T BELIEVE THE WINNER-OUT SYSTEM HAS THE WINNER-OUT SYSTEMHAS ENCOLINTERED ANLINEXPECTED SETBACK! IS THIS THE SLPERPOWER OF THE RICH, YOUNG PEOPLE?",
+          "confidence": 0.922,
+          "text_ar": "لا أستطيع أن أصدق أن نظام الأقوى قد واجه انتكاسة غير متوقعة! أهذه هي القوة الخارقة للشباب الأثرياء؟"
+        },
+        {
+          "text": "MYEMPLOYEES ALL LIKE UINDERESTIMATING THEIR ABILITIES.",
+          "confidence": 0.956,
+          "text_ar": "موظفوني يحبون دائماً التقليل من شأن قدراتهم."
+        },
+        {
+          "text": "BUT IT CAN'T BEAT ME. I HAVE ANOTHER EXCUSE!",
+          "confidence": 0.963,
+          "text_ar": "لكن هذا لن يهزمني. لدي عذر آخر!"
+        },
+        {
+          "text": "IT'S ANIMPORTANT TASK TO WORK AT OCEANGAME. YOU'RE THE PERFECT ONE FOR IT.",
+          "confidence": 0.951,
+          "text_ar": "العمل في لعبة أوشن مهمة مهمة. وأنت الشخص المثالي لها."
+        },
+        {
+          "text": "WHAT? I'M THE PERFECT ONE FOR IT?",
+          "confidence": 0.957,
+          "text_ar": "ماذا؟ أنا الشخص المثالي لها؟"
+        },
+        {
+          "text": "() = 1MWX",
+          "confidence": 0.358,
+          "text_ar": "()"
+        },
+        {
+          "text": "Please visit and bookmark our website NovelMic.com",
+          "confidence": 0.988,
+          "text_ar": "تفضل بزيارة موقعنا ووضع إشارة مرجعية عليه NovelMic.com"
+        },
+        {
+          "text": "Thank you very much!",
+          "confidence": 0.993,
+          "text_ar": "شكرا جزيلا لك!"
+        }
+      ]
+    }
+  ]
+}
