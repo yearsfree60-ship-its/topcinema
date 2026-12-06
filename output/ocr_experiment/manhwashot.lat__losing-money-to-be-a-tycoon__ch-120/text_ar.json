@@ -1,0 +1,378 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "120",
+  "manga_title": "Losing Money to Be a Tycoon 120",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "CLOLD KITCHEN",
+          "confidence": 0.967,
+          "text_ar": "مطبخ بارد"
+        },
+        {
+          "text": "CHIRP CHIRP CHIRP CHIRP CHIRP",
+          "confidence": 0.969,
+          "text_ar": "زقزقة زقزقة"
+        },
+        {
+          "text": "WHOA!",
+          "confidence": 0.992,
+          "text_ar": "واو!"
+        },
+        {
+          "text": "WANG PENG, CO-FOLINDER OF WEREVIEWAPP",
+          "confidence": 0.95,
+          "text_ar": "وانغ بينغ، الشريك المؤسس لتطبيق وي ريفيو"
+        },
+        {
+          "text": "SEE? I TOLD YOU THERE WAS A FANTASTIC RESTALIRANT HERE, BUT YOU DIDNT BUY IT.NOW YOU BELIEVE IT? THE PROMOTERS HIRED BY YOU ARE INCAPABLE!",
+          "confidence": 0.919,
+          "text_ar": "أرأيت؟ أخبرتك أن هناك مطعماً رائعاً هنا، لكنك لم تصدقني. ألا تصدق الآن؟ المروجون الذين وظفتهم عديمو الفائدة!"
+        },
+        {
+          "text": "Mic.Com",
+          "confidence": 0.994,
+          "text_ar": "ميك دوت كوم"
+        },
+        {
+          "text": "I REALLY CAN'T... FIND SUCH A HIGH-QLALITY PRIVATE RESTALRANTON THE APP. OUR PROMOTERS CAN'T EVEN FIND IT.HOW DID YOU FIND IT?",
+          "confidence": 0.929,
+          "text_ar": "حقاً لا يمكنني... العثور على مطعم خاص بهذه الجودة العالية على التطبيق. مروجونا لم يتمكنوا من العثور عليه حتى. كيف عثرت عليه أنت؟"
+        },
+        {
+          "text": "IT'S NONE OF YOUR BUSINESS. YOU LOST THE BET. THE MEAL IS ON YOU!",
+          "confidence": 0.922,
+          "text_ar": "هذا لا يخصك. لقد خسرت الرهان، الوجبة على حسابك!"
+        },
+        {
+          "text": "HOW LONG IS YOUR RESTALIRANT OPEN?",
+          "confidence": 0.941,
+          "text_ar": "منذ متى ومطعمك مفتوح؟"
+        },
+        {
+          "text": "FOR MORE THAN HALFA MONTH.",
+          "confidence": 0.963,
+          "text_ar": "لأكثر من نصف شهر."
+        },
+        {
+          "text": "WE'RE RAISING SO MANY PROMOTERS IN JINGZHOU TOLOOKFOR MERCHANTS THAT ARE YET TO BE FOLIND.",
+          "confidence": 0.921,
+          "text_ar": "نحن نوظف الكثير من المروجين في جينغتشو للبحث عن التجار الذين لم يتم العثور عليهم بعد."
+        },
+        {
+          "text": "NovelMic.Com HOWEVER,THIS RESTALRANT HAS BEEN OPENFOR MORE THAN HALFA MONTH BUT THE PROMOTERS STILL DIDN'T FIND IT.INSTEAD, IT WAS FOLIND BY XLE ZHEBIN. THIS IS INSANE!",
+          "confidence": 0.896,
+          "text_ar": "مع ذلك، هذا المطعم مفتوح لأكثر من نصف شهر ومع ذلك لم يجد المروجون شيئاً. بدلاً من ذلك، عثر عليه شيو تشي بين. هذا جنون!"
+        },
+        {
+          "text": "WHAT'S YOUR RESTALIRANT'SNAME?",
+          "confidence": 0.949,
+          "text_ar": "ما هو اسم مطعمكم؟"
+        },
+        {
+          "text": "IT'S FINE.I CANASSOCIATE WITH THE OWNEROF THIS RESTALRANT TO ESTABLISH COOPERATIONWITHWEREVIEW.",
+          "confidence": 0.954,
+          "text_ar": "لا بأس. يمكنني التواصل مع مالك هذا المطعم لإقامة تعاون مع وي ريفيو."
+        },
+        {
+          "text": "SIR,OUR RESTALIRANT DOESNT HAVE A NAME.",
+          "confidence": 0.94,
+          "text_ar": "سيدي، مطعمنا ليس له اسم."
+        },
+        {
+          "text": "WE HOPE YOU CANREMEMBER THE GOOD DINING ENVIRONMENT, CONSIDERATE SERVICES, AND DELICIOUS FOOD HERE RATHER THAN A NAME.",
+          "confidence": 0.933,
+          "text_ar": "نأمل أن تتذكروا بيئة الطهي الجيدة والخدمات المدرسية والطعام اللذيذ هنا بدلاً من مجرد اسم."
+        },
+        {
+          "text": "HOW CAN IT BE REGISTERED WITHOUT A NAME? OR,IS IT A STRATEGY NOT TO TELL THE CUSTOMERS THE RESTALIRANT'S NAME?",
+          "confidence": 0.9,
+          "text_ar": "كيف يمكن تسجيله بدون اسم؟ أم أنها استراتيجية لعدم إخبار العملاء باسم المطعم؟"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "ALL RIGHT. ENOUGH THINKING. JUST EAT. THE DISHES WILL BE COOL LATER.",
+          "confidence": 0.938,
+          "text_ar": "حسناً. يكفي تفكيراً. كل وفقط. ستبرد الأطباق لاحقاً."
+        },
+        {
+          "text": "FINE.",
+          "confidence": 0.993,
+          "text_ar": "حسناً."
+        },
+        {
+          "text": "ALRIGHT, I'LL...",
+          "confidence": 0.879,
+          "text_ar": "حسناً، سأقوم بـ..."
+        },
+        {
+          "text": "lMic.Com IMic.Com",
+          "confidence": 0.898,
+          "text_ar": "ميك دوت كوم"
+        },
+        {
+          "text": "NO PHOTO TAKING HERE.",
+          "confidence": 0.955,
+          "text_ar": "يُمنع التقاط الصور هنا."
+        },
+        {
+          "text": "WHAT? WHAT DO YOU MEAN? THESE DISHES LOOK SO BEALTIFUL. ISN'T IT A WASTE NOT TO TAKE PHOTOS OF THEM?",
+          "confidence": 0.917,
+          "text_ar": "ماذا؟ ماذا تعني؟ هذه الأطباق تبدو جميلة جداً. أليس من الإسراف عدم التقاط صور لها؟"
+        },
+        {
+          "text": "BESIDES, IF THE CUSTOMERS TAKE PHOTOS OF THE DISHES AND SHARE THEM WITH MORE PEOPLE, IT'LL BE LIKE AFREE AD. WHYNOT?",
+          "confidence": 0.906,
+          "text_ar": "علاوة على ذلك، إذا التقط العملاء صوراً للأطباق وشاركوها مع المزيد من الناس، ستكون بمثابة إعلان مجاني. لما لا؟"
+        },
+        {
+          "text": "TAKINGPHOTOS CAN DISTRACT THE ATTENTIONFROM THE FOOD.",
+          "confidence": 0.968,
+          "text_ar": "التقاط الصور قد يشتت الانتباه عن الطعام."
+        },
+        {
+          "text": "THE OWNER OF THIS RESTALRANT BELIEVES THAT ONLY WHEN ONE PUTS DOWN THE PHONE CAN HE FOCUS ONCOMMLNICATING WITH HIS FRIENDS AND ENJOYING THE FOODIN A TOTALLY RELAXED CONDITION.",
+          "confidence": 0.923,
+          "text_ar": "يعتقد صاحب هذا المطعم أنه فقط عندما يترك المرء هاتفه جانباً يمكنه التركيز على التواصل مع أصدقائه والاستمتاع بالطعام في حالة استرخاء تام."
+        },
+        {
+          "text": "SO, WE'D BETTER FOLLOW THE RLLES HERE.I KNOW YOU'RE BUSY, BUT A MEAL WON'T HOLD YOU LP FOR LONG. JUST PUT YOUR PHONE AWAY.",
+          "confidence": 0.922,
+          "text_ar": "لذا، من الأفضل أن نتبع القواعد هنا. أعلم أنك مشغول، لكن الوجبة لن تعطلك لفترة طويلة. فقط أبعد هاتفك."
+        },
+        {
+          "text": "TRY THIS.",
+          "confidence": 0.973,
+          "text_ar": "جرب هذا."
+        },
+        {
+          "text": "HOW IS IT? DO YOU LIKE IT?",
+          "confidence": 0.972,
+          "text_ar": "كيف هي؟ هل تعجبك؟"
+        },
+        {
+          "text": "PRETTYNICE.",
+          "confidence": 0.996,
+          "text_ar": "رائعة جداً."
+        },
+        {
+          "text": "I EVEN FEEL THAT IT SEEMS TO BE BETTER THANWHAT I HAD BEFORE.",
+          "confidence": 0.945,
+          "text_ar": "أشعر حتى أنها تبدو أفضل مما تناولته من قبل."
+        },
+        {
+          "text": "LIKE THE CAVIAR, I'VE HAD THIS IN SOME RESTALRANTSINCAPITAL CITY AND MAGIC CITY.",
+          "confidence": 0.961,
+          "text_ar": "مثل الكافيار، لقد تناولت هذا في بعض المطاعم في العاصمة والمدينة الساحرة."
+        },
+        {
+          "text": "POKE",
+          "confidence": 0.997,
+          "text_ar": "وخزة"
+        },
+        {
+          "text": "BUT SOMEHOW, I FEEL THE CAVIAR HERE TASTES BETTER.CAN TT BE",
+          "confidence": 0.934,
+          "text_ar": "لكن بطريقة ما، أشعر أن الكافيار هنا مذاقه أفضل. أيمكن أن يكون..."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "A MENTAL EFFECT OF THE TABLEWARE AND THE ENVIRONMENT?",
+          "confidence": 0.923,
+          "text_ar": "تأثيراً نفسياً من أدوات المائدة والبيئة؟"
+        },
+        {
+          "text": "BY THE WAY, THIS PARLOR HAS BEEN RENOVATED, FROMTHE DECORATION TO THE TABLE AND TABLEWARE. EVERYTHING IS GREATLY DIFFERENT FROM WHEN I CAME BEFORE.",
+          "confidence": 0.943,
+          "text_ar": "بالمناسبة، هذه الصالة تم تجديدها، من الديكور إلى الطاولات وأدوات المائدة. كل شيء مختلف تماماً عن الوقت الذي جئت فيه سابقاً."
+        },
+        {
+          "text": "WHY DID YOU CHANGE THESE THINGS?",
+          "confidence": 0.962,
+          "text_ar": "لماذا غيرت هذه الأشياء؟"
+        },
+        {
+          "text": "BECALSE OURBOSSBELIEVES THAT THE ENVIRONMENT IS SORT OF A KEY PART OF THE DINING EXPERIENCE.",
+          "confidence": 0.958,
+          "text_ar": "لان رئيسنا يعتقد أن البيئة هي نوع من الجزء الأساسي لتجربة تناول الطعام."
+        },
+        {
+          "text": "IT'S LIKE THE DRINKING METHODS OF ANCIENT SCHOLARS.DIFFERENT KINDS OF ALCOHOL SHOULDBE DRUNKWITH DIFFERENT WINE CLPS.",
+          "confidence": 0.921,
+          "text_ar": "إنه مثل طرق الشرب لدى العلماء القدماء. أنواع مختلفة من الكحول يجب أن تُشرب بكؤوس نبيذ مختلفة."
+        },
+        {
+          "text": "THERE SHOULD BE MANY COMPLICATED STEPS.IT'SA SENSE OF RITLIAL.BESIDES,PROPER TABLEWARE CANALSO BRING OUT THE ALCOHOL'S QLIALITY AND SET OFF A SPECIAL VIBE.",
+          "confidence": 0.946,
+          "text_ar": "يجب أن تكون هناك العديد من الخطوات المعقدة. إنه شعور بالطقوس. علاوة على ذلك، أدوات المائدة المناسبة يمكنها أيضاً إبراز جودة الكحول وإضفاء أجواء خاصة."
+        },
+        {
+          "text": "TovelMic.",
+          "confidence": 0.871,
+          "text_ar": "نوفل ميك دوت كوم"
+        },
+        {
+          "text": "SO SPLENDID!",
+          "confidence": 0.969,
+          "text_ar": "يا له من روعة!"
+        },
+        {
+          "text": "HOW MLICH DOES THIS MEAL COST?",
+          "confidence": 0.937,
+          "text_ar": "كم تكلف هذه الوجبة؟"
+        },
+        {
+          "text": "JUST 13,000 YLAN.",
+          "confidence": 0.919,
+          "text_ar": "فقط 13,000 يوان."
+        },
+        {
+          "text": "OH, IT'S PRETTY WORTHIT.",
+          "confidence": 0.947,
+          "text_ar": "أوه، إنها تستحق ذلك حقاً."
+        },
+        {
+          "text": "IJUST SENT YOUA LOCATION. THERE'SA HIGH-END RESTALRANTIN THIS PLACE.REGISTER ITONLINE AND I'LL WRITE THE REVIEW LATER.",
+          "confidence": 0.946,
+          "text_ar": "لقد أرسلت لك الموقع للتو. يوجد مطعم راقٍ في هذا المكان. سجله عبر الإنترنت وسأكتب المراجعة لاحقاً."
+        },
+        {
+          "text": "A NAME? IT DOESN'T HAVE A NAME. JUST LEAVE IT BLANK.",
+          "confidence": 0.949,
+          "text_ar": "الاسم؟ ليس له اسم. اتركه فارغاً فحسب."
+        },
+        {
+          "text": "FRIDAY, ALGLIST 27",
+          "confidence": 0.906,
+          "text_ar": "الجمعة، 27 أغسطس"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "THE GAME... WAS PRETTY HARD WHEN I STARTED TO PLAY IT, BUT IT WASN'T THAT EXTREMELY HARD.IT WAS MORE LIKE A NEW GAME MODEL.",
+          "confidence": 0.942,
+          "text_ar": "اللعبة... كانت صعبة جداً عندما بدأت لعبها، لكنها لم تكن صعبة إلى هذا الحد. كانت أشبه بنمط لعبة جديد."
+        },
+        {
+          "text": "THIS GAME REQUIRES THE PLAYER TO BE FLLLY CONCENTRATED AND EVEN MEMORIZE EVERY MOB'S WAY AND FREQLENCYOF ATTACKING WHILE HE BEATS THE MOBS.",
+          "confidence": 0.941,
+          "text_ar": "هذه اللعبة تتطلب من اللاعب أن يكون في تركيز تام بل وحفظ طريقة كل وحش وتكرار هجماته أثناء تغلبه عليها."
+        },
+        {
+          "text": "AS LONG AS THE PLAYER CAN ADAPT TO THIS MODEL, THE GAME WON'T BE THAT DIFFICULT.",
+          "confidence": 0.936,
+          "text_ar": "طالما يستطيع اللاعب التكيف مع هذا النمط، فلن تكون اللعبة بهذه الصعوبة."
+        },
+        {
+          "text": "I GOT YOU WRONG BEFORE. THIS IS A GAME TRULY MADE FOR HARDCORE PLAYERS AND FILLED WITH MASSIVE INNOVATIVE ELEMENTS,IT'S DEFINITELY NOT CREATED TO DISGUST OTHERS!",
+          "confidence": 0.93,
+          "text_ar": "لقد أخطأت في حقك سابقاً. هذه لعبة مصممة حقاً للاعبي الهاردكور ومليئة بالعناصر المبتكرة الهائلة، بالتأكيد لم تُصمم لتثير اشمئزاز الآخرين!"
+        },
+        {
+          "text": "HOLY CRAP! ISN'T THIS THE END OF THE NETHERWORLD PATH? IT'LL BE FORGETFLLNESS RIVERAND BRIDGE OF FORGETFULNESS AFTER HE PASSES THIS PLACE! WHAT'S GOING ON?",
+          "confidence": 0.955,
+          "text_ar": "يا له من بحق الجحيم! أليست هذه نهاية طريق العالم السفلي؟ سيكون هناك نهر النسيان وجسر النسيان بعد اجتيازه لهذا المكان! ما الذي يجري؟"
+        },
+        {
+          "text": "OH NO,I LINDERESTIMATED MR.QIAO'S ENDLRANCE AND GAME IQ!",
+          "confidence": 0.934,
+          "text_ar": "أوه لا، لقد استخففت باحتمال السيد تشياو وذكائه في الألعاب!"
+        },
+        {
+          "text": "AFTER I GOT SALVATIONANDTOOK THE PATH TO THE SIX GREAT DIVISIONS IN THE WHEEL OF KARMA,I'D SKIP SCENES LIKE BRIDGE OFFORGETFLLNESS AND THREE LIVES STONE..BUT MR.QIAO DIDN'T.IT MEANS THAT HE'S GONE FURTHER THANME!",
+          "confidence": 0.927,
+          "text_ar": "بعد أن أحصل على الخلاص وأسلك طريق الأقسام الستة الكبرى في عجلة الكارما، كنت سأتخطى مشاهد مثل جسر النسيان وحجر الحيوات الثلاث... لكن السيد تشياو لم يفعل. هذا يعني أنه ذهب أبعد مني!"
+        },
+        {
+          "text": "AND ACCORDING TO HIS FACIAL EXPRESSION, HE'S LEARNED TO TAKE PLEASURE IN THE SUFFERING AND EVENSORTOF ENJOYIT... HE IS NO LONGER SUFFERING. MY DAILY PLEASURE IS GONE THEN!",
+          "confidence": 0.937,
+          "text_ar": "وحسب تعبير وجهه، فقد تعلم كيف يجد متعة في المعاناة بل ويستمتع بها نوعاً ما... إنه لم يعد يعاني بعد الآن. متعتي اليومية قد ذهبت إذن!"
+        },
+        {
+          "text": "COLD",
+          "confidence": 0.94,
+          "text_ar": "بارد"
+        },
+        {
+          "text": "EH, MR. PEI?",
+          "confidence": 0.933,
+          "text_ar": "إه، السيد بي؟"
+        },
+        {
+          "text": "MR.QIAO, I'M HERE TO SEE YOL.",
+          "confidence": 0.927,
+          "text_ar": "السيد تشياو، أنا هنا لرؤيتك."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "AMIABLE",
+          "confidence": 0.999,
+          "text_ar": "لطيف"
+        },
+        {
+          "text": "IF THE GAME ISN'T DIFFICULT ENOUGH, IT CAN'T REPEL ENOUGH PLAYERS. MAYBE IT'LL STILL MAKE MONEY. I MLST DO SOMETHING!",
+          "confidence": 0.913,
+          "text_ar": "إذا لم تكن اللعبة صعبة بما يكفي، فلن تتمكن من صد ما يكفي من اللاعبين. ربما ستربح المال مع ذلك. يجب أن أفعل شيئاً!"
+        },
+        {
+          "text": "HOW DO YOU FEEL?",
+          "confidence": 0.96,
+          "text_ar": "كيف تشعر؟"
+        },
+        {
+          "text": "NovelMic.Com",
+          "confidence": 0.983,
+          "text_ar": "نوفل ميك دوت كوم"
+        },
+        {
+          "text": "w THE SAME QLESTION! AT THAT TIME,",
+          "confidence": 0.286,
+          "text_ar": "نفس السؤال! في ذلك الوقت،"
+        },
+        {
+          "text": "I THOUGHT MR. PEI GOT THE WRONG FIGURES,BUT NOW I REALIZE NOTHING IS WRONG WITH THE GAME'S DIFFICULTY. THE DIFFICULTY OF THE GAME IS MR.PEI'S DELIBERATE ACT!",
+          "confidence": 0.939,
+          "text_ar": "ظننت أن السيد بي حصل على الأرقام الخاطئة، لكنني أدرك الآن أنه لا يوجد خطأ في صعوبة اللعبة. صعوبة اللعبة هي فعل متعمد من السيد بي!"
+        },
+        {
+          "text": "I FEEL SO GOOD!",
+          "confidence": 0.989,
+          "text_ar": "أشعر بحالة رائعة جداً!"
+        },
+        {
+          "text": "I HAVEN'T FELT THIS KIND OF CHALLENGE IN GAMES FOR A LONG TIME.",
+          "confidence": 0.962,
+          "text_ar": "لم أشعر بهذا النوع من التحدي في الألعاب منذ وقت طويل."
+        },
+        {
+          "text": "TO BE CONTINUED... Please visit and bookmark our website NovelMic.Com Thank you very much!",
+          "confidence": 0.871,
+          "text_ar": "يتبع... يرجى زيارة موقعنا ووضع إشارة مرجعية عليه نوفل ميك دوت كوم شكراً جزيلاً لك!"
+        }
+      ]
+    }
+  ]
+}
