@@ -1220,6 +1220,27 @@
           "compressedBytes": 1285750
         }
       ]
+    },
+    "manhwashot.lat__losing-money-to-be-a-tycoon": {
+      "name": "losing money to be a tycoon",
+      "chapters": [
+        {
+          "label": "الفصل 68",
+          "num": "68",
+          "chNum": 68.0,
+          "sourceUrl": "https://manhwashot.lat/en/series/losing-money-to-be-a-tycoon/chapter-68/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/manhwashot.lat__losing-money-to-be-a-tycoon/ch-68/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/manhwashot.lat__losing-money-to-be-a-tycoon/ch-68/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/manhwashot.lat__losing-money-to-be-a-tycoon/ch-68/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/manhwashot.lat__losing-money-to-be-a-tycoon/ch-68/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/manhwashot.lat__losing-money-to-be-a-tycoon/ch-68/005.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/manhwashot.lat__losing-money-to-be-a-tycoon/ch-68/006.webp"
+          ],
+          "originalBytes": 9203906,
+          "compressedBytes": 1935336
+        }
+      ]
     }
   }
 }
