@@ -1,0 +1,633 @@
+{
+  "manga_id": "manhwashot.lat__losing-money-to-be-a-tycoon",
+  "chapter_num": "108",
+  "manga_title": "Losing Money to Be a Tycoon 108",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "CLACK CLACK F11 F12",
+          "confidence": 0.957,
+          "text_ar": "نقرات متتالية F11 F12"
+        },
+        {
+          "text": "D*MN!",
+          "confidence": 0.943,
+          "text_ar": "تباً!"
+        },
+        {
+          "text": "Deckapaco",
+          "confidence": 0.848,
+          "text_ar": "ديكاباكُو"
+        },
+        {
+          "text": "Loon",
+          "confidence": 0.566,
+          "text_ar": "لوون"
+        },
+        {
+          "text": "PoUp",
+          "confidence": 0.836,
+          "text_ar": "بوب أب"
+        },
+        {
+          "text": "Enhe",
+          "confidence": 0.534,
+          "text_ar": "إينه"
+        },
+        {
+          "text": "SO MANY TROLLS! I MLIST TAKE YOU DOWN!",
+          "confidence": 0.931,
+          "text_ar": "كمية كبيرة من المتصيدين! يجب أن أطيح بك!"
+        },
+        {
+          "text": "CLACK LIKE COMMENT",
+          "confidence": 0.986,
+          "text_ar": "انقر علق"
+        },
+        {
+          "text": "REPOST",
+          "confidence": 0.999,
+          "text_ar": "أعد النشر"
+        },
+        {
+          "text": "I DON'T UINDERSTAND WHY YOU'RE SO EMOTIONAL IN THE COMMENT SECTION.",
+          "confidence": 0.97,
+          "text_ar": "لا أفهم لماذا أنت عاطفي هكذا في قسم التعليقات."
+        },
+        {
+          "text": "LIKE",
+          "confidence": 1.0,
+          "text_ar": "أعجبني"
+        },
+        {
+          "text": "COMMENT",
+          "confidence": 1.0,
+          "text_ar": "تعليق"
+        },
+        {
+          "text": "REPOST",
+          "confidence": 1.0,
+          "text_ar": "إعادة نشر"
+        },
+        {
+          "text": "I FORWARDED THIS VIDEO FOR FLN. MANY PEOPLE LIKE TAKING THE MORAL HIGH GROLIND. ARE THEY PARANOID?",
+          "confidence": 0.956,
+          "text_ar": "لقد أعدت توجيه هذا الفيديو من أجل فلان. الكثير من الناس يحبون اتخاذ موقف الأخلاق العالية. هل هم مصابون بجنون العظمة؟"
+        },
+        {
+          "text": "CLACK CLACK BESIDES, I JUST FEEL THE VIDEO IS INTERESTING. THIS KIND OF VIOLENT DISASSEMBLY CAN SHOW SOMETHING LIKE THE PHONE'S STRUICTURE, QLALITY, LAYOUT OF COMPONENTS, ETC.",
+          "confidence": 0.937,
+          "text_ar": "نقرات متتالية علاوة على ذلك، أشعر فقط أن الفيديو ممتع. هذا النوع من التفكيك العنيف يمكن أن يوضح شيئاً مثل هيكل الهاتف، جودته، تخطيط المكونات، إلخ."
+        },
+        {
+          "text": "Q:ARGLE AGAINST ALL",
+          "confidence": 0.935,
+          "text_ar": "س: جدل ضد الجميع"
+        },
+        {
+          "text": "ACTLALLY,ACCORDING TO THE VIDEO, IT'S NOT THAT THE GRANDEUR PHONE IS BAD, BUT STILL HAS ROOM FOR IMPROVEMENT COMPARED WITH FOREIGN BRANDS LIKE MSC.",
+          "confidence": 0.956,
+          "text_ar": "في الواقع، وفقاً للفيديو، ليس الأمر أن هاتف غراندر سيء، ولكنه لا يزال يملك مجالاً للتحسين مقارنة بالعلامات التجارية الأجنبية مثل إم إس سي."
+        },
+        {
+          "text": "W:IMMLINE TODAMAGE",
+          "confidence": 0.965,
+          "text_ar": "و: عرضة للتلف"
+        },
+        {
+          "text": "LIKE THE BACK, IT'S NOT OF POOR QLALITY BUT OBVIOUSLY NOT PUT ENOUGH THOUGHT. IT BROKE EASILY.A SIMILAR SITLATION WON'T HAPPEN TO AN MSC PHONE.",
+          "confidence": 0.951,
+          "text_ar": "مثل الخلفية، ليست ذات جودة سيئة ولكن من الواضح أنه لم يُفكر فيها بما يكفي. لقد تحطمت بسهولة. لن يحدث موقف مشابه لهاتف إم إس سي."
+        },
+        {
+          "text": "E:COURT ENVY",
+          "confidence": 0.953,
+          "text_ar": "ي: غيرة المحكمة"
+        },
+        {
+          "text": "INCLUDING SOME DETAILS OF THE INTERNAL STRLICTURE AND THE MATERIALS, IT CAN BE SEEN THAT WE'RE STILL A LOT BEHIND.THERE'SA REASONFOR LOT BEHIND.THERE'S A REASON FOR THE GRANDELRPHONE TO BE CHEAPER THE THAN THE FOREIGNFLAGSHIP PHONES.",
+          "confidence": 0.941,
+          "text_ar": "بما في ذلك بعض تفاصيل الهيكل الداخلي والمواد، يمكن ملاحظة أننا ما زلنا متخلفين كثيراً. هناك سبب لكون هاتف غراندر أرخص من الهواتف الرائدة الأجنبية."
+        },
+        {
+          "text": "TROLL JIAN PAN XIA",
+          "confidence": 0.956,
+          "text_ar": "المتصيد جيان بان شيا"
+        },
+        {
+          "text": "CONSIDER IT ASIT STANDS",
+          "confidence": 0.969,
+          "text_ar": "اعتبره كما هو"
+        },
+        {
+          "text": "WEBNOVEL W",
+          "confidence": 0.384,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "AWESOME! I HAVENT DONE THIS SO HAPPILY. I'M STILL GOOD!",
+          "confidence": 0.936,
+          "text_ar": "رائع! لم أقم بهذا بسعادة من قبل. ما زلت جيداً!"
+        },
+        {
+          "text": "PLIFF PUFF",
+          "confidence": 0.879,
+          "text_ar": "بفف بفف"
+        },
+        {
+          "text": "JENAHO",
+          "confidence": 0.704,
+          "text_ar": "جيناهو"
+        },
+        {
+          "text": "GRANDELIR DESERVES THIS! AFTER ALL,THEY REFUSED TO SPONSOR ME!",
+          "confidence": 0.939,
+          "text_ar": "غراندر تستحق هذا! ففي النهاية، لقد رفضوا رعايتي!"
+        },
+        {
+          "text": "HMM?",
+          "confidence": 0.99,
+          "text_ar": "مم؟"
+        },
+        {
+          "text": "WHAT'S GOING ON?",
+          "confidence": 0.971,
+          "text_ar": "ما الذي يحدث؟"
+        },
+        {
+          "text": "XIAOHUASSESSMENT",
+          "confidence": 0.996,
+          "text_ar": "تقييم شياوهوا"
+        },
+        {
+          "text": "INCLUIDING SOME DETAILS OF THE INTERNAL STRUCTURE AND THE MATERIALS,IT CAN BE SEEN THAT WE'RE STILL ALOT BEHIND.THERE'SA REASONFOR THE GRANDEURPHONE TO BE CHEAPER THAN THE FOREIGN FLAGSHIP PHONES.",
+          "confidence": 0.939,
+          "text_ar": "بما في ذلك بعض تفاصيل الهيكل الداخلي والمواد، يمكن ملاحظة أننا ما زلنا متخلفين كثيراً. هناك سبب لكون هاتف غراندر أرخص من الهواتف الرائدة الأجنبية."
+        },
+        {
+          "text": "FORTLINE WHOLESALER: HAHAHA, THEY'RE SO WELL-MATCHED. SUPERVISOR: HE GOT SLAPPED IN THE FACE RIGHT AFTER THIS WAS POSTED?",
+          "confidence": 0.951,
+          "text_ar": "تاجر فورتلاين: ههاها، إنهما متوافقان حقاً. المشرف: هل تلقى صفعة على وجهه مباشرة بعد نشر هذا؟"
+        },
+        {
+          "text": "PLMPKINCREAM: THE MSC PHONE IS EVEN WORSE THAN THE GRANDELIR. IT BREAKS SO EASILY. THE GRANDELIR.IT BREAKS SO EASILY.",
+          "confidence": 0.933,
+          "text_ar": "كريمة اليقطين: هاتف إم إس سي أسوأ حتى من غراندر. إنه ينكسر بسهولة شديدة."
+        },
+        {
+          "text": "CHEN LEI IS MY HUSBAND: LOL. SO EMBARRASSING.ACTLALLY, THE UPLOADER TREATS ALL PHONES THE SAME. HE ASSESSED THREE PHONES BUT DIDN'T POST ALL BEFORE. SLRPRISED, HUH?",
+          "confidence": 0.898,
+          "text_ar": "تشن لي هو زوجي: ههههه. يا لها من محرجة. في الواقع، الرافع يعامل جميع الهواتف بنفس الطريقة. لقد قيّم ثلاثة هواتف لكنه لم ينشرها كلها من قبل. متفاجئ، ها؟"
+        },
+        {
+          "text": "245 REPLIES IN TOTAL",
+          "confidence": 0.971,
+          "text_ar": "إجمالي 245 رد"
+        },
+        {
+          "text": "ALGUST 2 11:10",
+          "confidence": 0.937,
+          "text_ar": "2 أغسطس 11:10"
+        },
+        {
+          "text": "HAHA, SO HARSH!",
+          "confidence": 0.911,
+          "text_ar": "هاها، قاسي جداً!"
+        },
+        {
+          "text": "MSC TURNS OUT TO BE SO VULNERABLE.",
+          "confidence": 0.946,
+          "text_ar": "اتضح أن إم إس سي هش للغاية."
+        },
+        {
+          "text": "REALLY KILLING ME IT'S",
+          "confidence": 0.9,
+          "text_ar": "يموت ضحكاً حقاً"
+        },
+        {
+          "text": "HAHAHAHAHAHA!",
+          "confidence": 0.994,
+          "text_ar": "هههههههههه!"
+        },
+        {
+          "text": "HARDCORE ASSESSMENT",
+          "confidence": 0.993,
+          "text_ar": "تقييم متشدد"
+        },
+        {
+          "text": "HOW EMBARRASSING!",
+          "confidence": 0.902,
+          "text_ar": "يا لها من محرج!"
+        },
+        {
+          "text": "JUIST EAT IT!",
+          "confidence": 0.9,
+          "text_ar": "فقط كُله!"
+        },
+        {
+          "text": "HARDCORE ENOUGH",
+          "confidence": 0.956,
+          "text_ar": "متشدد بما فيه الكفاية"
+        },
+        {
+          "text": "THE RICH MAN ISAWESOME!",
+          "confidence": 0.953,
+          "text_ar": "الرجل الغني رائع!"
+        },
+        {
+          "text": "TURNSOUT IT'S NOT AS HARDAS GRANDELR!",
+          "confidence": 0.925,
+          "text_ar": "اتضح أنه ليس بقسوة غراندر!"
+        },
+        {
+          "text": "FOLLOWED HARDCORE ASSESSMENT EPISODE3T:MSC-B90",
+          "confidence": 0.96,
+          "text_ar": "متابعة تقييم متشدد الحلقة 3: إم إس سي-بي90"
+        },
+        {
+          "text": "BULLET",
+          "confidence": 0.781,
+          "text_ar": "تعليق طائر"
+        },
+        {
+          "text": "A BULLET COMMENT",
+          "confidence": 0.903,
+          "text_ar": "تعليق طائر"
+        },
+        {
+          "text": "CRAP!",
+          "confidence": 0.991,
+          "text_ar": "تباً!"
+        },
+        {
+          "text": "HARDCORE ASSESSMENT POSTED ANEW VIDEO AFEWMINLTESAFTER I SENTTHE TWEET?",
+          "confidence": 0.945,
+          "text_ar": "نشر التقييم المتشدد فيديو جديداً بعد بضع دقائق من إرسالي للغريدة؟"
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.977,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "CRAP! ALTHOUGH IT WAS OBVIOUSLY A COINCIDENCE...",
+          "confidence": 0.943,
+          "text_ar": "تباً! على الرغم من أن الأمر كان مجرد صدفة واضحة..."
+        },
+        {
+          "text": "EHHH",
+          "confidence": 0.994,
+          "text_ar": "آه..."
+        },
+        {
+          "text": "IT...WAS CLEARLY A SLAP IN MY FACE!",
+          "confidence": 0.926,
+          "text_ar": "لقد... كانت صفعة واضحة على وجهي!"
+        },
+        {
+          "text": "I DROVE TRAFFIC FOR YOU.HOW CANYOU BE SO LINGRATEFLL?",
+          "confidence": 0.928,
+          "text_ar": "لقد جلبت لك المشاهدات. كيف يمكنك أن تكون ناكراً للجميل هكذا؟"
+        },
+        {
+          "text": "ALGLST 3",
+          "confidence": 0.893,
+          "text_ar": "3 أغسطس"
+        },
+        {
+          "text": "N LPWIND LOGISTICS",
+          "confidence": 0.648,
+          "text_ar": "لوجستيات أبوايند"
+        },
+        {
+          "text": "V LIPWIND LOGISTICS",
+          "confidence": 0.34,
+          "text_ar": "لوجستيات أبوايند"
+        },
+        {
+          "text": "MR.PEI!",
+          "confidence": 0.992,
+          "text_ar": "السيد بي!"
+        },
+        {
+          "text": "LCOSNE",
+          "confidence": 0.363,
+          "text_ar": "لوسني"
+        },
+        {
+          "text": "WELL,GOOD.LOOKS QUITE GOOD.",
+          "confidence": 0.954,
+          "text_ar": "حسناً، جيد. يبدو جيداً جداً."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.973,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "WHAT DO YOU SAY? DO YOU FEEL YOU CAN TAKE OVER THE BUSINESS OF LPWIND LOGISTICS?",
+          "confidence": 0.923,
+          "text_ar": "ما رأيك؟ هل تشعر أنك تستطيع تولي أعمال لوجستيات أبوايند؟"
+        },
+        {
+          "text": "IT'S OK, A LOT BETTER THAN I EXPECTED... THAN IEXPECTED...",
+          "confidence": 0.911,
+          "text_ar": "الأمر בסדר، أفضل بكثير مما توقعت... مما توقعت..."
+        },
+        {
+          "text": "THE FIRST 1OO UPWIND STATIONS ARE EQLIPPED WITH AT LEAST THREE EMPLOYEES.",
+          "confidence": 0.941,
+          "text_ar": "أول 100 محطة لأبوايند مجهزة بثلاثة موظفين على الأقل."
+        },
+        {
+          "text": "THE SALARY COST OF ONE MANAGER AND TWO DELIVERY MEN IS MORE THAN1O,OOO YLAN.",
+          "confidence": 0.905,
+          "text_ar": "تكلفة راتب مدير واحد واثنين من عمال التوصيل تزيد عن 10,000 يوان."
+        },
+        {
+          "text": "NOW THE COURIER STATION IS MERELY TO DELIVER GOODS TO CUSTOMERS HOMES FOR OTHER LOGISTIC COMPANIES WITHIN THE LAST MILE.THE REVENLIE CANONLYROUGHLYOFFSET THE RENT OF THE STATION.",
+          "confidence": 0.937,
+          "text_ar": "الآن محطة البريد السريع مخصصة فقط لتسليم البضائع إلى منازل العملاء لشركات الخدمات اللوجستية الأخرى في الميل الأخير. الإيرادات يمكن أن تعوض إيجار المحطة تقريباً فقط."
+        },
+        {
+          "text": "THAT'S TO SAY, I'LL LOSE MORE THANONE MILLIONPER MONTH!",
+          "confidence": 0.931,
+          "text_ar": "هذا يعني أنني سأخسر أكثر من مليون شهرياً!"
+        },
+        {
+          "text": "YOU'LL BE IN CHARGE OF THE UPWIND LOGISTICS. CONTACT ME IF ANYTHING.",
+          "confidence": 0.948,
+          "text_ar": "ستكون مسؤولاً عن لوجستيات أبوايند. اتصل بي إذا حدث أي شيء."
+        },
+        {
+          "text": "IF YOU NEED MORE FLINDS LATER, JUST LET ME KNOW.",
+          "confidence": 0.962,
+          "text_ar": "إذا احتجت إلى أموال إضافية لاحقاً، فقط أخبرني."
+        },
+        {
+          "text": "MR. PEI!",
+          "confidence": 0.933,
+          "text_ar": "السيد بي!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "I'LL KEEP THE DREAM FLIND OF ONE MILLIONFOR YOU. IF YOU FEEL THE JOB HERE ISN'T SUITABLE FOR YOU, YOU MAY TRYANOTHER FIELD YOU LIKE.",
+          "confidence": 0.937,
+          "text_ar": "سأحتفظ بصندوق الأحلام البالغ مليوناً من أجلك. إذا شعرت أن الوظيفة هنا غير مناسبة لك، يمكنك تجربة مجال آخر تحبه."
+        },
+        {
+          "text": "WEBNOVEL",
+          "confidence": 0.971,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "REST ASSLRED, MR.PEI.I WILL...",
+          "confidence": 0.928,
+          "text_ar": "اطمئن، السيد بي. سأفعل..."
+        },
+        {
+          "text": "BUT HERE'S A HEADS-LIP.",
+          "confidence": 0.91,
+          "text_ar": "ولكن إليك تنبيه مسبق."
+        },
+        {
+          "text": "LIPWIND LOGISTICS IS A PARTOF MY BUSINESS PLAN.",
+          "confidence": 0.922,
+          "text_ar": "لوجستيات أبوايند هي جزء من خطتي العملياتية."
+        },
+        {
+          "text": "SO, IT DOESN'T MATTER THAT IT'S LOSING MONEY OR KEEPS LOSING MONEY!",
+          "confidence": 0.935,
+          "text_ar": "لذا، لا يهم أنها تخسر أموالاً أو تستمر في خسارتها!"
+        },
+        {
+          "text": "EARNING MONEY IS THE LAST GOAL OF UPWIND LOGISTICS.YOU MLST MARK THIS DOWN.",
+          "confidence": 0.959,
+          "text_ar": "جني الأفكار هو الهدف الأخير للوجستيات أبوايند. يجب أن تدوّن هذا."
+        },
+        {
+          "text": "EARNING MONEY IS THE LAST GOAL? WHATARE THE WW OTHER GOALS?",
+          "confidence": 0.356,
+          "text_ar": "جني الأفكار هو الهدف الأخير؟ ما هو الهدفان الآخران؟"
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.906,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "MR.PEI,ARE YOU SAYING THAT THE MAIN GOAL IS TO EXPAND THE CUSTOMER BASE? IN THE EARLY STAGE, TO ACHIEVE RAPID EXPANSION BY BURNING CASH? ？3? -",
+          "confidence": 0.137,
+          "text_ar": "السيد بي، هل تقصد أن الهدف الرئيسي هو توسيع قاعدة العملاء؟ في المرحلة المبكرة، لتحقيق توسع سريع عن طريق حرق الأموال؟"
+        },
+        {
+          "text": "SIGH",
+          "confidence": 0.997,
+          "text_ar": "تنهد"
+        },
+        {
+          "text": "NOW,MOST LOGISTICS COMPANIES ARE OBSESSED WITH PROFITS.THE ACTLIAL EXPERIENCE IS AWFLL.",
+          "confidence": 0.935,
+          "text_ar": "الآن، معظم شركات الخدمات اللوجستية مهووسة بالأرباح. التجربة الفعلية رهيبة."
+        },
+        {
+          "text": "LOGISTICS",
+          "confidence": 0.993,
+          "text_ar": "الخدمات اللوجستية"
+        },
+        {
+          "text": "AN IMPORTANT GOAL OF UPWIND LOGISTICS IS TO OFFER THE BEST LOGISTIC SERVICE FOR ALL.",
+          "confidence": 0.957,
+          "text_ar": "هدف مهم للوجستيات أبوايند هو تقديم أفضل خدمة لوجستية للجميع."
+        },
+        {
+          "text": "OTHER LOGISTICS OIHEREOGISTICS COMPANIES DON'TPROVIDE HOME DELIVERY.WE DO.",
+          "confidence": 0.9,
+          "text_ar": "شركات الخدمات اللوجستية الأخرى لا توفر التوصيل للمنازل. نحن نقوم بذلك."
+        },
+        {
+          "text": "PANT",
+          "confidence": 0.997,
+          "text_ar": "لهاث"
+        },
+        {
+          "text": "PANT",
+          "confidence": 0.999,
+          "text_ar": "لهاث"
+        },
+        {
+          "text": "OTHERS DON'T HELP LINBOXPARCELS AND THROW GARBAGE. WE DO.",
+          "confidence": 0.957,
+          "text_ar": "الآخرون لا يساعدون في تفريغ الطرود وإلقاء القمامة. نحن نقوم بذلك."
+        },
+        {
+          "text": "HAPPINESS",
+          "confidence": 0.99,
+          "text_ar": "سعادة"
+        },
+        {
+          "text": "THANK YOU, YOLING MAN!",
+          "confidence": 0.931,
+          "text_ar": "شكراً لك أيها الشاب!"
+        },
+        {
+          "text": "HARMONY BRINGS LUCK.",
+          "confidence": 0.876,
+          "text_ar": "الوئام يجلب الحظ."
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.939,
+          "text_ar": "رواية ويب"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "ANYWAY,WHATWE NEED IS NOT ONLY CLIENTS AND MONEY BUT ALSO GOOD WORD OF MOLTH. THE WORD OF MOUTH EVEN COMES FIRST!",
+          "confidence": 0.929,
+          "text_ar": "على أي حال، ما نحتاجه ليس فقط العملاء والمال بل وأيضاً سمعة حسنة. السمعة تأتي في المقام الأول حتى!"
+        },
+        {
+          "text": "YOUR TASK IS TO TRY YOUR BEST TO ESTABLISH A GOOD REPUTATIONFOR UIPWIND LOGISTICS! REMEMBER THIS, YOU'RE AN EMPLOYEE OF SUCCESS. DON'T BE AFRAID OF SPENDING MONEY, GOT IT?",
+          "confidence": 0.933,
+          "text_ar": "مهمتك هي بذل قصارى جهدك لتأسيس سمعة طيبة لوجستيات أبوايند! تذكر هذا، أنت موظف لدى سكسس. لا تخف من إنفاق الأموال، أفهِمت؟"
+        },
+        {
+          "text": "I GOT IT, MR. PEI!",
+          "confidence": 0.944,
+          "text_ar": "أفهِمت، السيد بي!"
+        },
+        {
+          "text": "OK, I'LL GET OUT OF YOUR HAIR. I'VE GOT TO GO.",
+          "confidence": 0.898,
+          "text_ar": "حسناً، سأتركك وشأنك الآن. عليّ الذهاب."
+        },
+        {
+          "text": "STAY PUT.",
+          "confidence": 0.921,
+          "text_ar": "ابق في مكانك."
+        },
+        {
+          "text": "LYU MINGLIANG'S BIGGEST MERIT IS OBEDIENCE.NOW SINCE HE HAS ACKNOWLEDGED MY IDEA OF ESTABLISHING AGOOD REPUTATIONBY BURNING CASH, LPWIND LOGISTICS WON'T BE PROFITABLE OVER A LONG TIME.",
+          "confidence": 0.953,
+          "text_ar": "أكبر مزايا ليو مينغليانغ هي الطاعة. الآن بما أنه أقرّ بفكرتي في تأسيس سمعة طيبة عن طريق حرق الأموال، فإن لوجستيات أبوايند لن تكون مربحة لفترة طويلة."
+        },
+        {
+          "text": "LWEBNOVEL",
+          "confidence": 0.943,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "MR.PEI INDEED!",
+          "confidence": 0.988,
+          "text_ar": "إنه السيد بي حقاً!"
+        },
+        {
+          "text": "TO WORK ON SOMETHING THAT CAN MAKE LIFE MORECONVENIENT FOR EVERYONE IS MEANINGFLL AND VALLIABLE, EVEN IF IT'S NOT PROFITABLE.",
+          "confidence": 0.936,
+          "text_ar": "العمل على شيء يمكن أن يجعل حياة الجميع أكثر ملاءمة هو أمر ذو مغزى وقيم، حتى لو لم يكن مربحاً."
+        },
+        {
+          "text": "VASZ3S",
+          "confidence": 0.488,
+          "text_ar": "فاسزس"
+        },
+        {
+          "text": "QIAN, BAD NEWS!",
+          "confidence": 0.956,
+          "text_ar": "تشيان، أخبار سيئة!"
+        },
+        {
+          "text": "RECENTLY, ANOTHER NEW CHAIN INTERNET CAFE HASBEEN OPENED IN JINGZHOU CITY. IT'SCALLED STAR INTERNET CAFE. IT ALSO WANTS TO TAKE THE HIGH-END PATH.",
+          "confidence": 0.935,
+          "text_ar": "في الآونة الأخيرة، تم افتتاح مقهى إنترنت سلسلي جديد آخر في مدينة جينغتشو. يسمى مقهى ستار للإنترنت. وهو يريد أيضاً اتخاذ المسار الراقي."
+        },
+        {
+          "text": "AND THEY ALSO GOT THE INVESTMENT OF FLHLI INVESTMENTS. THEY DON'T MEAN WELL.",
+          "confidence": 0.933,
+          "text_ar": "وقد حصلوا أيضاً على استثمار من استثمارات فوهوي. إنهم لا يضمرون نوايا حسنة."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "LaWEBNOVEL",
+          "confidence": 0.886,
+          "text_ar": "رواية ويب"
+        },
+        {
+          "text": "I REMEMBER THERE SEEMS TO BE A NEW INTERNET CAFE NEARBY...",
+          "confidence": 0.92,
+          "text_ar": "أتذكر أنه يبدو أن هناك مقهى إنترنت جديداً بالقرب من هنا..."
+        },
+        {
+          "text": "THLIMR",
+          "confidence": 0.949,
+          "text_ar": "ثليمير"
+        },
+        {
+          "text": "IT'S A BRANCH OF STAR INTERNET CAFE HERE!",
+          "confidence": 0.939,
+          "text_ar": "إنه فرع لمقهى ستار للإنترنت هنا!"
+        },
+        {
+          "text": "AND I'VE ASKED AROLND. THE ENVIRONMENT AND THE COMPUTERS OF STARINTERNET CAFE ARE SLIGHTLY WORSE THAN OURS, BUT THE PRICE IS A LOT CHEAPER.SO, IT'S QLITE POPULAR!",
+          "confidence": 0.939,
+          "text_ar": "لقد سألت حول المكان. البيئة وأجهزة الكمبيوتر في مقهى ستار للإنترنت أسوأ قليلاً من تلك الخاصة بنا، لكن السعر أرخص بكثير. لذا، فهو يحظى بشعبية كبيرة!"
+        },
+        {
+          "text": "STAR INTERNET CAFE.. FLHUIINVESTMENTS... MR.LI?",
+          "confidence": 0.932,
+          "text_ar": "مقهى ستار للإنترنت.. استثمارات فوهوي... السيد لي؟"
+        },
+        {
+          "text": "A GOOD MAN! WHAT A GOOD MAN! HE'S BURNING HIS MONEY TO STOP ME FROM MAKING MONEY!",
+          "confidence": 0.927,
+          "text_ar": "رجل طيب! يا له من رجل طيب! إنه يحرق أمواله ليمنعني من جني الأموال!"
+        },
+        {
+          "text": "TOLCHED",
+          "confidence": 0.904,
+          "text_ar": "مؤثر"
+        },
+        {
+          "text": "umMangalcom",
+          "confidence": 0.974,
+          "text_ar": "أوم مانغالكوم"
+        },
+        {
+          "text": "HE'S SUICH A GOOD MAN!",
+          "confidence": 0.935,
+          "text_ar": "إنه رجل طيب حقاً!"
+        },
+        {
+          "text": "TOBECONTINUED... Please visit and bookmark our website NovelMic.Com Thank you very much!",
+          "confidence": 0.943,
+          "text_ar": "يتبع... يرجى زيارة وإشارة موقعنا الإلكتروني NovelMic.Com شكراً جزيلاً لك!"
+        }
+      ]
+    }
+  ]
+}
