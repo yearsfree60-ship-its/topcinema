@@ -164,6 +164,20 @@
           ],
           "originalBytes": 6924390,
           "compressedBytes": 1191308
+        },
+        {
+          "label": "الفصل 12",
+          "num": "12",
+          "chNum": 12.0,
+          "sourceUrl": "https://starzmanga.org/manga/father-i-dont-want-to-get-married/12/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-12/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-12/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-12/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-12/004.webp"
+          ],
+          "originalBytes": 6507865,
+          "compressedBytes": 1180626
         }
       ]
     }
