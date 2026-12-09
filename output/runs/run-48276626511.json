@@ -1,0 +1,24 @@
+{
+  "manga": {
+    "starzmanga.org__father-i-dont-want-to-get-married": {
+      "name": "father i dont want to get married",
+      "chapters": [
+        {
+          "label": "الفصل 1",
+          "num": "1",
+          "chNum": 1.0,
+          "sourceUrl": "https://starzmanga.org/manga/father-i-dont-want-to-get-married/1/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-1/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-1/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-1/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-1/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-1/005.webp"
+          ],
+          "originalBytes": 33151171,
+          "compressedBytes": 1536480
+        }
+      ]
+    }
+  }
+}
