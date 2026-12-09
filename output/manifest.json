@@ -136,6 +136,20 @@
           ],
           "originalBytes": 24853695,
           "compressedBytes": 1387402
+        },
+        {
+          "label": "الفصل 10",
+          "num": "10",
+          "chNum": 10.0,
+          "sourceUrl": "https://starzmanga.org/manga/father-i-dont-want-to-get-married/10/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-10/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-10/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-10/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-10/004.webp"
+          ],
+          "originalBytes": 21096240,
+          "compressedBytes": 1193148
         }
       ]
     }
