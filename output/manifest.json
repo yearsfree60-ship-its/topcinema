@@ -5004,6 +5004,22 @@
           ],
           "originalBytes": 45919518,
           "compressedBytes": 4052210
+        },
+        {
+          "label": "الفصل 123",
+          "num": "123",
+          "chNum": 123.0,
+          "sourceUrl": "https://starzmanga.org/manga/father-i-dont-want-to-get-married/123/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-123/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-123/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-123/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-123/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-123/005.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__father-i-dont-want-to-get-married/ch-123/006.webp"
+          ],
+          "originalBytes": 16182068,
+          "compressedBytes": 1863054
         }
       ]
     }
