@@ -3794,6 +3794,21 @@
           ],
           "originalBytes": 43382684,
           "compressedBytes": 1789684
+        },
+        {
+          "label": "الفصل 90",
+          "num": "90",
+          "chNum": 90.0,
+          "sourceUrl": "https://starzmanga.org/manga/stairway-of-time/90/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-90/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-90/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-90/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-90/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-90/005.webp"
+          ],
+          "originalBytes": 40834000,
+          "compressedBytes": 1081524
         }
       ]
     }
