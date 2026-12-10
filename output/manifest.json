@@ -5364,6 +5364,19 @@
           ],
           "originalBytes": 7773777,
           "compressedBytes": 1588582
+        },
+        {
+          "label": "الفصل 5",
+          "num": "5",
+          "chNum": 5.0,
+          "sourceUrl": "https://starzmanga.org/manga/stairway-of-time/5/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-5/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-5/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stairway-of-time/ch-5/003.webp"
+          ],
+          "originalBytes": 10441030,
+          "compressedBytes": 837990
         }
       ]
     }
