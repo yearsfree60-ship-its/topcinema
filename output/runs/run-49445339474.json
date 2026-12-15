@@ -1028,6 +1028,19 @@
           ],
           "originalBytes": 139402,
           "compressedBytes": 89948
+        },
+        {
+          "label": "الفصل 75",
+          "num": "75",
+          "chNum": 75.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/75/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-75/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-75/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-75/003.webp"
+          ],
+          "originalBytes": 209340,
+          "compressedBytes": 112958
         }
       ]
     }
