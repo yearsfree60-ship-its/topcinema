@@ -207,6 +207,30 @@
           ],
           "originalBytes": 1660818,
           "compressedBytes": 689706
+        },
+        {
+          "label": "الفصل 18",
+          "num": "18",
+          "chNum": 18.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/18/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-18/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-18/002.webp"
+          ],
+          "originalBytes": 888161,
+          "compressedBytes": 545362
+        },
+        {
+          "label": "الفصل 19",
+          "num": "19",
+          "chNum": 19.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/19/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-19/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-19/002.webp"
+          ],
+          "originalBytes": 604278,
+          "compressedBytes": 446674
         }
       ]
     }
