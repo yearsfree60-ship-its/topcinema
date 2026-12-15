@@ -99,6 +99,18 @@
           ],
           "originalBytes": 1882445,
           "compressedBytes": 590928
+        },
+        {
+          "label": "الفصل 9",
+          "num": "9",
+          "chNum": 9.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/9/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-9/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-9/002.webp"
+          ],
+          "originalBytes": 2430327,
+          "compressedBytes": 668554
         }
       ]
     }
