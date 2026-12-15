@@ -123,6 +123,30 @@
           ],
           "originalBytes": 2087379,
           "compressedBytes": 625110
+        },
+        {
+          "label": "الفصل 11",
+          "num": "11",
+          "chNum": 11.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/11/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-11/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-11/002.webp"
+          ],
+          "originalBytes": 2774912,
+          "compressedBytes": 752392
+        },
+        {
+          "label": "الفصل 12",
+          "num": "12",
+          "chNum": 12.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/12/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-12/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-12/002.webp"
+          ],
+          "originalBytes": 1478343,
+          "compressedBytes": 544058
         }
       ]
     }
