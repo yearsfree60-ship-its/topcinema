@@ -1502,6 +1502,19 @@
           ],
           "originalBytes": 3555615,
           "compressedBytes": 1353054
+        },
+        {
+          "label": "الفصل 42",
+          "num": "42",
+          "chNum": 42.0,
+          "sourceUrl": "https://starzmanga.org/manga/cultivation-chat-group/42/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-42/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-42/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-42/003.webp"
+          ],
+          "originalBytes": 3206923,
+          "compressedBytes": 1057882
         }
       ]
     }
