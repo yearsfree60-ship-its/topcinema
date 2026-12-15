@@ -159,6 +159,30 @@
           ],
           "originalBytes": 941239,
           "compressedBytes": 539036
+        },
+        {
+          "label": "الفصل 14",
+          "num": "14",
+          "chNum": 14.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/14/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-14/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-14/002.webp"
+          ],
+          "originalBytes": 1243739,
+          "compressedBytes": 604948
+        },
+        {
+          "label": "الفصل 15",
+          "num": "15",
+          "chNum": 15.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/15/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-15/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-15/002.webp"
+          ],
+          "originalBytes": 637840,
+          "compressedBytes": 488286
         }
       ]
     }
