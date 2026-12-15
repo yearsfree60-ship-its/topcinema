@@ -4328,6 +4328,19 @@
           ],
           "originalBytes": 867023,
           "compressedBytes": 484710
+        },
+        {
+          "label": "الفصل 23",
+          "num": "23",
+          "chNum": 23.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/23/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-23/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-23/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-23/003.webp"
+          ],
+          "originalBytes": 1039833,
+          "compressedBytes": 520708
         }
       ]
     }
