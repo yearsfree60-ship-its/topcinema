@@ -591,6 +591,21 @@
           ],
           "originalBytes": 3809170,
           "compressedBytes": 1243362
+        },
+        {
+          "label": "الفصل 15",
+          "num": "15",
+          "chNum": 15.0,
+          "sourceUrl": "https://starzmanga.org/manga/cultivation-chat-group/15/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-15/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-15/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-15/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-15/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-15/005.webp"
+          ],
+          "originalBytes": 3680420,
+          "compressedBytes": 1192580
         }
       ]
     }
