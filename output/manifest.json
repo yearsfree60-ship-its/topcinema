@@ -4111,6 +4111,19 @@
           ],
           "originalBytes": 432741,
           "compressedBytes": 65774
+        },
+        {
+          "label": "الفصل 5",
+          "num": "5",
+          "chNum": 5.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/5/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-5/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-5/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-5/003.webp"
+          ],
+          "originalBytes": 302647,
+          "compressedBytes": 63190
         }
       ]
     }
