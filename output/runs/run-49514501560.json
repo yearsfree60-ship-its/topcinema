@@ -63,6 +63,18 @@
           ],
           "originalBytes": 1635412,
           "compressedBytes": 566484
+        },
+        {
+          "label": "الفصل 6",
+          "num": "6",
+          "chNum": 6.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/6/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-6/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-6/002.webp"
+          ],
+          "originalBytes": 1300501,
+          "compressedBytes": 533218
         }
       ]
     }
