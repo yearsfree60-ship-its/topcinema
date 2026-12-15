@@ -4078,6 +4078,17 @@
           ],
           "originalBytes": 534179,
           "compressedBytes": 145604
+        },
+        {
+          "label": "الفصل 2",
+          "num": "2",
+          "chNum": 2.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/2/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-2/001.webp"
+          ],
+          "originalBytes": 389229,
+          "compressedBytes": 53758
         }
       ]
     }
