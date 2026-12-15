@@ -481,6 +481,21 @@
           ],
           "originalBytes": 335633,
           "compressedBytes": 90360
+        },
+        {
+          "label": "الفصل 35",
+          "num": "35",
+          "chNum": 35.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/35/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-35/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-35/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-35/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-35/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-35/005.webp"
+          ],
+          "originalBytes": 454726,
+          "compressedBytes": 94580
         }
       ]
     }
