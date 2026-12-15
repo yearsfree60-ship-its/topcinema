@@ -243,6 +243,18 @@
           ],
           "originalBytes": 871339,
           "compressedBytes": 441384
+        },
+        {
+          "label": "الفصل 21",
+          "num": "21",
+          "chNum": 21.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/21/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-21/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-21/002.webp"
+          ],
+          "originalBytes": 1577632,
+          "compressedBytes": 680064
         }
       ]
     }
