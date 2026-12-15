@@ -496,6 +496,21 @@
           ],
           "originalBytes": 454726,
           "compressedBytes": 94580
+        },
+        {
+          "label": "الفصل 36",
+          "num": "36",
+          "chNum": 36.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/36/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-36/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-36/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-36/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-36/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-36/005.webp"
+          ],
+          "originalBytes": 382213,
+          "compressedBytes": 125780
         }
       ]
     }
