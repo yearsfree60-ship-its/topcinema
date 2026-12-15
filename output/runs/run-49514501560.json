@@ -51,6 +51,18 @@
           ],
           "originalBytes": 1665031,
           "compressedBytes": 571520
+        },
+        {
+          "label": "الفصل 5",
+          "num": "5",
+          "chNum": 5.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/5/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-5/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-5/002.webp"
+          ],
+          "originalBytes": 1635412,
+          "compressedBytes": 566484
         }
       ]
     }
