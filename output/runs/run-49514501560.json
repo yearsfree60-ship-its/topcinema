@@ -231,6 +231,18 @@
           ],
           "originalBytes": 604278,
           "compressedBytes": 446674
+        },
+        {
+          "label": "الفصل 20",
+          "num": "20",
+          "chNum": 20.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/20/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-20/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-20/002.webp"
+          ],
+          "originalBytes": 871339,
+          "compressedBytes": 441384
         }
       ]
     }
