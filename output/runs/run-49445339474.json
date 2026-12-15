@@ -793,6 +793,21 @@
           ],
           "originalBytes": 215505,
           "compressedBytes": 70004
+        },
+        {
+          "label": "الفصل 56",
+          "num": "56",
+          "chNum": 56.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/56/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-56/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-56/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-56/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-56/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-56/005.webp"
+          ],
+          "originalBytes": 278815,
+          "compressedBytes": 90250
         }
       ]
     }
