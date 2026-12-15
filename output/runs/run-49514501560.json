@@ -183,6 +183,18 @@
           ],
           "originalBytes": 637840,
           "compressedBytes": 488286
+        },
+        {
+          "label": "الفصل 16",
+          "num": "16",
+          "chNum": 16.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/16/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-16/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-16/002.webp"
+          ],
+          "originalBytes": 1676889,
+          "compressedBytes": 709364
         }
       ]
     }
