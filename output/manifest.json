@@ -4323,6 +4323,21 @@
           ],
           "originalBytes": 393020,
           "compressedBytes": 87264
+        },
+        {
+          "label": "الفصل 20",
+          "num": "20",
+          "chNum": 20.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/20/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-20/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-20/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-20/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-20/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-20/005.webp"
+          ],
+          "originalBytes": 551772,
+          "compressedBytes": 101140
         }
       ]
     }
