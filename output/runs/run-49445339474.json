@@ -340,6 +340,20 @@
           ],
           "originalBytes": 691469,
           "compressedBytes": 179656
+        },
+        {
+          "label": "الفصل 25",
+          "num": "25",
+          "chNum": 25.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/25/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-25/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-25/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-25/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-25/004.webp"
+          ],
+          "originalBytes": 353390,
+          "compressedBytes": 110060
         }
       ]
     }
