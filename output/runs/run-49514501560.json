@@ -39,6 +39,18 @@
           ],
           "originalBytes": 1699792,
           "compressedBytes": 577144
+        },
+        {
+          "label": "الفصل 4",
+          "num": "4",
+          "chNum": 4.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/4/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-4/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-4/002.webp"
+          ],
+          "originalBytes": 1665031,
+          "compressedBytes": 571520
         }
       ]
     }
