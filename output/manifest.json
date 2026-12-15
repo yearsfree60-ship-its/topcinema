@@ -4737,6 +4737,21 @@
           ],
           "originalBytes": 248794,
           "compressedBytes": 89474
+        },
+        {
+          "label": "الفصل 49",
+          "num": "49",
+          "chNum": 49.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/49/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-49/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-49/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-49/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-49/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-49/005.webp"
+          ],
+          "originalBytes": 256045,
+          "compressedBytes": 93228
         }
       ]
     }
