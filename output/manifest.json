@@ -4135,6 +4135,20 @@
           ],
           "originalBytes": 381473,
           "compressedBytes": 57934
+        },
+        {
+          "label": "الفصل 7",
+          "num": "7",
+          "chNum": 7.0,
+          "sourceUrl": "https://starzmanga.org/manga/stalker-x-stalker/7/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-7/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-7/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-7/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__stalker-x-stalker/ch-7/004.webp"
+          ],
+          "originalBytes": 447897,
+          "compressedBytes": 108894
         }
       ]
     }
