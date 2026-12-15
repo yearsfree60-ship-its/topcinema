@@ -27,6 +27,18 @@
           ],
           "originalBytes": 1142330,
           "compressedBytes": 524036
+        },
+        {
+          "label": "الفصل 3",
+          "num": "3",
+          "chNum": 3.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/3/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-3/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-3/002.webp"
+          ],
+          "originalBytes": 1699792,
+          "compressedBytes": 577144
         }
       ]
     }
