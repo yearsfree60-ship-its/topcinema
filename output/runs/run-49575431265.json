@@ -1919,6 +1919,19 @@
           ],
           "originalBytes": 3465325,
           "compressedBytes": 918494
+        },
+        {
+          "label": "الفصل 60",
+          "num": "60",
+          "chNum": 60.0,
+          "sourceUrl": "https://starzmanga.org/manga/cultivation-chat-group/60/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-60/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-60/002.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__cultivation-chat-group/ch-60/003.webp"
+          ],
+          "originalBytes": 4433732,
+          "compressedBytes": 1199622
         }
       ]
     }
