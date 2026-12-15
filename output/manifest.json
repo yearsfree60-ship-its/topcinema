@@ -4172,6 +4172,18 @@
           ],
           "originalBytes": 2430327,
           "compressedBytes": 668554
+        },
+        {
+          "label": "الفصل 10",
+          "num": "10",
+          "chNum": 10.0,
+          "sourceUrl": "https://starzmanga.org/manga/clinic-of-horrors/10/",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-10/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/starzmanga.org__clinic-of-horrors/ch-10/002.webp"
+          ],
+          "originalBytes": 2087379,
+          "compressedBytes": 625110
         }
       ]
     }
