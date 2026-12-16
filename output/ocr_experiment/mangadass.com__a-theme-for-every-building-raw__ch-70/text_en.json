@@ -1,0 +1,367 @@
+{
+  "original_bytes": 3034441,
+  "compressed_bytes": 1744114,
+  "manga_id": "mangadass.com__a-theme-for-every-building-raw",
+  "chapter_num": "70",
+  "source_url": "https://mangadass.com/manga/a-theme-for-every-building-raw/chapter-70",
+  "chapter_slug": "mangadass.com__a-theme-for-every-building-raw__ch-70",
+  "manga_title": "A Theme For Every Building Raw",
+  "page_layout": "webtoon",
+  "text": "Page 001\n001-1. BANGBROS\n\nPage 002\n002-1. MANGA18FX.COM\n002-2. Read Manga Online in English Free!\n002-3. newxtoon5.com\n002-4. 丑，丑言..\n\nPage 003\n\nPage 004\n\nPage 005\n005-1. TOON 大\n\nPage 006\n006-1. TOON 文 人是\n\nPage 007\n007-1. TOON\n\nPage 008\n008-1. TOON\n\nPage 009\n\nPage 010\n010-1. TOON\n\nPage 011\n\nPage 012\n\nPage 013\n013-1. O M 古\n\nPage 014\n\nPage 015\n015-1. 訓吴 Mm\n\nPage 016\n\nPage 017\n\nPage 018\n018-1. TOON X\n018-2. - 百 1 M0 己\n\nPage 019\n\nPage 020\n020-1. TOON 王\n\nPage 021\n\nPage 022\n\nPage 023\n\nPage 024\n\nPage 025\n\nPage 026\n\nPage 027\n\nPage 028\n028-1. . HE豆.\n\nPage 029\n\nPage 030\n\nPage 031\n031-1. 言言言\n\nPage 032\n\nPage 033\n\nPage 034\n034-1. HT THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.COM\n\nPage 035\n\nPage 036\n\nPage 037\n\nPage 038",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "BANGBROS",
+          "confidence": 0.993
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "MANGA18FX.COM",
+          "confidence": 0.96
+        },
+        {
+          "text": "Read Manga Online in English Free!",
+          "confidence": 0.964
+        },
+        {
+          "text": "newxtoon5.com",
+          "confidence": 0.997
+        },
+        {
+          "text": "丑，丑言..",
+          "confidence": 0.687
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "TOON 大",
+          "confidence": 0.108
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "TOON 文 人是",
+          "confidence": 0.085
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.973
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.98
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.928
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "O M 古",
+          "confidence": 0.221
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "訓吴 Mm",
+          "confidence": 0.283
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "TOON X",
+          "confidence": 0.182
+        },
+        {
+          "text": "- 百 1 M0 己",
+          "confidence": 0.1
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "TOON 王",
+          "confidence": 0.072
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 25,
+      "image_id": 25,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 26,
+      "image_id": 26,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 27,
+      "image_id": 27,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 28,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": ". HE豆.",
+          "confidence": 0.552
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 29,
+      "image_id": 29,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 30,
+      "image_id": 30,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 31,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "言言言",
+          "confidence": 0.609
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 32,
+      "image_id": 32,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 33,
+      "image_id": 33,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 34,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "HT THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.COM",
+          "confidence": 0.667
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 35,
+      "image_id": 35,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 36,
+      "image_id": 36,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 37,
+      "image_id": 37,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 38,
+      "image_id": 38,
+      "sentences": [],
+      "order_method": "webtoon"
+    }
+  ],
+  "image_paths": [
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/001.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/002.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/003.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/004.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/005.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/006.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/007.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/008.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/009.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/010.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/011.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/012.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/013.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/014.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/015.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/016.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/017.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/018.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/019.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/020.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/021.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/022.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/023.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/024.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/025.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/026.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/027.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/028.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/029.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/030.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/031.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/032.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/033.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/034.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/035.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/036.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/037.webp",
+    "mangadass.com__a-theme-for-every-building-raw/ch-70/038.webp"
+  ]
+}
