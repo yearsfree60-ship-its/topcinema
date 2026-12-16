@@ -1,0 +1,475 @@
+{
+  "manga_id": "mangadass.com__living-in-a-fuck-room",
+  "chapter_num": "2",
+  "manga_title": "Living in a Fuck Room",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "BANGBROS",
+          "confidence": 0.993,
+          "text_ar": "بانغ بروس"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "LIVING IN A FUCK ROOM Suika",
+          "confidence": 0.917,
+          "text_ar": "العيش في غرفة حمراء سويكا"
+        },
+        {
+          "text": "EPISODE 2",
+          "confidence": 0.991,
+          "text_ar": "الحلقة 2"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "HEY YAYOI..",
+          "confidence": 0.899,
+          "text_ar": "مهلاً يايوي.."
+        },
+        {
+          "text": "WHYEXACTLYDID YOU ENDUPINVITING YOURSELF OVER TO MY PLACE?",
+          "confidence": 0.935,
+          "text_ar": "لماذا بحق الجحيم قمتِ بدعوة نفسكِ إلى منزلي؟"
+        },
+        {
+          "text": "MUNCH",
+          "confidence": 0.981,
+          "text_ar": "قضم"
+        },
+        {
+          "text": "MUNCH",
+          "confidence": 0.985,
+          "text_ar": "قضم"
+        },
+        {
+          "text": "ITOLD YOU ALREADY! A STALKER FOUND OUT WHERE ILIVE.",
+          "confidence": 0.954,
+          "text_ar": "أخبرتكِ مسبقاً! اكتشف أحدهم مكان عيشي."
+        },
+        {
+          "text": "I'M GONNA STAY HEREUNTIL ICANFINDA NEW PLACE.",
+          "confidence": 0.948,
+          "text_ar": "سأبقى هنا إلى أن أجد منزلاً جديداً."
+        },
+        {
+          "text": "YOU'RE A MODEL,SO YOUR AGENCYCAN SURELYARRANGE A HOTEL FOR A HOTELFOR YOU!",
+          "confidence": 0.925,
+          "text_ar": "أنتِ عارضة أزياء، لذا يمكن لوكالتكِ توفير فندق لكِ بالتأكيد!"
+        },
+        {
+          "text": "DONT DECIDE THAT ALL 2 ONYOUR OWN! OWN/",
+          "confidence": 0.074,
+          "text_ar": "لا تقرري ذلك وحدكِ هكذا!"
+        },
+        {
+          "text": "WELL,I'M NOTEXACTLY. KEENONTHAT ARRANGEMENT",
+          "confidence": 0.899,
+          "text_ar": "حسنًا، لستُ متحمسة تماماً لهذا الخيار."
+        },
+        {
+          "text": "ALSO...",
+          "confidence": 0.909,
+          "text_ar": "وأيضاً..."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "AREYOU JUST GOING TO LEAVEAGIRL IN NEED?",
+          "confidence": 0.958,
+          "text_ar": "أستتركين فتاة في محنة هكذا؟"
+        },
+        {
+          "text": "YOUR CHILDHOOD FRIENDAT THAT!?",
+          "confidence": 0.989,
+          "text_ar": "صديقة طفولتكِ فوق ذلك!؟"
+        },
+        {
+          "text": "む SLIP",
+          "confidence": 0.404,
+          "text_ar": "زحلقة"
+        },
+        {
+          "text": "OKAY FINE!YOUCAN STAY HEREUNTIL YOU SORT YOUR SITUATION OUT!",
+          "confidence": 0.933,
+          "text_ar": "حسناً لا بأس! يمكنكِ البقاء هنا حتى تسوي أموركِ!"
+        },
+        {
+          "text": "HU- UUH !?",
+          "confidence": 0.899,
+          "text_ar": "هاه.. ماذا!؟"
+        },
+        {
+          "text": "BUT YOU ARE SLEEPING IN THE STORE- ROOM!",
+          "confidence": 0.948,
+          "text_ar": "لكن ستنامين في غرفة التخزين!"
+        },
+        {
+          "text": "FREE- LOADERS HAVENO RIGHTTO COMPLAIN!",
+          "confidence": 0.983,
+          "text_ar": "ليس للمتطفلين حق الشكوى!"
+        },
+        {
+          "text": "REALLYTHIS IS COMPLETELY DIFFERENTFROM WHEN WE WERE KIDS...",
+          "confidence": 0.899,
+          "text_ar": "حقاً، هذا مختلف تماماً عما كنا عليه عندما كنت أطفالاً..."
+        },
+        {
+          "text": "AND THIS IS HOWIENDED UP LIVING TO- GETHERWITH YAYOI MUTO..",
+          "confidence": 0.882,
+          "text_ar": "وهكذا انتهى بي المطاف أعيش مع يايوي موتو..."
+        },
+        {
+          "text": "POTATO CHIPS",
+          "confidence": 0.976,
+          "text_ar": "رقائق بطاطس"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "1:42 P.M. lcodomo KAORU",
+          "confidence": 0.837,
+          "text_ar": "1:42 ظهراً"
+        },
+        {
+          "text": "SO SHE'S STAYING OVERAT YOUR PLACE NOW?",
+          "confidence": 0.792,
+          "text_ar": "إذن هي تمكث في منزلك الآن؟"
+        },
+        {
+          "text": "SIG-H は",
+          "confidence": 0.851,
+          "text_ar": "تنهد"
+        },
+        {
+          "text": "DONTACT SO SURPRISED, KAORU!",
+          "confidence": 0.989,
+          "text_ar": "لا تبدي كل هذه الدهشة يا كاورو!"
+        },
+        {
+          "text": "YOU'RE HER SISTER, SO WHY DONT YOU LET HER STAY WITH YOU?",
+          "confidence": 0.923,
+          "text_ar": "أنتِ شقيقتها، فلماذا لا تدعينها تبقى معكِ؟"
+        },
+        {
+          "text": "WELL, YEAH...BUT IT'DPUTMEIN HARM'SWAY G THEN...",
+          "confidence": 0.958,
+          "text_ar": "حسنًا، أجل... لكن ذلك سيعرضني للخطر حينها..."
+        },
+        {
+          "text": "..SO IT'S FINE IFIT'S HE?",
+          "confidence": 0.793,
+          "text_ar": "..لذا لا بأس إن كان معه؟"
+        },
+        {
+          "text": "ANYWAY, KAZUTO!I UNDERSTAND THATSHE RELIESON YOU...",
+          "confidence": 0.921,
+          "text_ar": "على أي حال، يا كازوتو! أنا أدرك أنها تعتمد عليك..."
+        },
+        {
+          "text": "BUT DON'T FORGET,SHES NOTLIVING WITH YOU CAUSEYOU'RE HERBOYFRIEND! DON'TDO ANY- THING WEIRD, GOTIT!?",
+          "confidence": 0.918,
+          "text_ar": "لكن لا تنسَ، فهي لا تعيش معك لأنك حبيبها! إياك أن تقم بأي تصرف غريب، أفهِمت!؟"
+        },
+        {
+          "text": "IKNOW I'M NOT HER BOYFRIEND...",
+          "confidence": 0.917,
+          "text_ar": "أعلم أنني لست حبيبها..."
+        },
+        {
+          "text": "GLANCE",
+          "confidence": 0.99,
+          "text_ar": "التفاتة"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "术 山 SHE 000 ALREADY.. MUMBLE",
+          "confidence": 0.199,
+          "text_ar": "لقد فعلتها بالفعل.. تمتمة"
+        },
+        {
+          "text": "HAS ONE.",
+          "confidence": 0.963,
+          "text_ar": "لديها واحد."
+        },
+        {
+          "text": "1 HM? DIDYOU SAY SOMETHING?",
+          "confidence": 0.134,
+          "text_ar": "هاه؟ أقلتَ شيئاً؟"
+        },
+        {
+          "text": "THEN WHY..",
+          "confidence": 0.867,
+          "text_ar": "إذن لماذا.."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "I'M OFFTO WORK.",
+          "confidence": 0.87,
+          "text_ar": "أنا ذاهب إلى العمل."
+        },
+        {
+          "text": "WHY HAVE YOU COME TO MY PLACE?",
+          "confidence": 0.93,
+          "text_ar": "لماذا أتيتَ إلى منزلي؟"
+        },
+        {
+          "text": "YOU'LL BE BACK AT DAWN LIKELAST TIME?",
+          "confidence": 0.931,
+          "text_ar": "ستعود عند الفجر مثل المرة السابقة؟"
+        },
+        {
+          "text": "AS USUAL WHENIWORK MY NIGHT SHIFTS ON MONDAYS, WEDNESDAYS, AND FRIDAYS.",
+          "confidence": 0.95,
+          "text_ar": "كالعادة عندما أعمل في مناوباتي الليلية أيام الإثنين والأربعاء والجمعة."
+        },
+        {
+          "text": "ISEE.",
+          "confidence": 0.956,
+          "text_ar": "أهذا ما الأمر."
+        },
+        {
+          "text": "ANDYOU REALLY WON'T BECOMING BACKIN THEMEANTIME?",
+          "confidence": 0.938,
+          "text_ar": "وهقاً لن تعود خلال تلك الأثناء؟"
+        },
+        {
+          "text": "WHY ARE YOU SO PERSISTENT ABOUTIT?",
+          "confidence": 0.936,
+          "text_ar": "لماذا أنتِ مصرة جداً على الأمر؟"
+        },
+        {
+          "text": "I WON'T.",
+          "confidence": 0.913,
+          "text_ar": "لن أعود."
+        },
+        {
+          "text": "FIDGET",
+          "confidence": 0.965,
+          "text_ar": "تململ"
+        },
+        {
+          "text": "IJUST WANTEDTO MAKE SUREYOU WOULDN'TBE COMINGBACKIN THE MIDDLEOF THE NIGHT...",
+          "confidence": 0.908,
+          "text_ar": "كنت أود فقط التأكد من أنك لن تعود في منتصف الليل..."
+        },
+        {
+          "text": "FIDGET",
+          "confidence": 0.977,
+          "text_ar": "تململ"
+        },
+        {
+          "text": "I WANTED TO DOUBLE CHECK....",
+          "confidence": 0.85,
+          "text_ar": "أردت فقط التحقق من ذلك..."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "WHY ARE YOU SO RESTLESS ANDFIDGETY? DO YOU HAVE SOME PLANS?",
+          "confidence": 0.935,
+          "text_ar": "لماذا أنتِ قلقة وتململين هكذا؟ ألديكِ أي خطط؟"
+        },
+        {
+          "text": "W- WELL...!",
+          "confidence": 0.899,
+          "text_ar": "حـ- حسنًا...!"
+        },
+        {
+          "text": "ILL HAVEA FRIENDCOMING OVER!",
+          "confidence": 0.946,
+          "text_ar": "سأستضيف صديقاً!"
+        },
+        {
+          "text": "SO IWOULD APPRECIATEIT IF YOU DIDNT COME BACK DURING THENIGHT!",
+          "confidence": 0.944,
+          "text_ar": "لذا سأكون ممتناً لو لم تعد خلال الليل!"
+        },
+        {
+          "text": "A FRIEND THATCANNOT COME OVER WHILE IAMIN THE HOUSE, HM?",
+          "confidence": 0.835,
+          "text_ar": "صديق لا يمكنه القدوم بينما أنا في المنزل، هاه؟"
+        },
+        {
+          "text": "CHILLING ON THE BED..",
+          "confidence": 0.864,
+          "text_ar": "تسترخي على السرير.."
+        },
+        {
+          "text": "ICAN GUESS WHAT KIND OF THINGS SHE'S GOING TO DO WITH HER \"FRIEND\"",
+          "confidence": 0.933,
+          "text_ar": "يمكنني تخيل نوع الأمور التي ستفعلها مع \"صديقها\""
+        },
+        {
+          "text": "DRESSED UPLIKETHAT..",
+          "confidence": 0.933,
+          "text_ar": "وهي مرتدية هكذا.."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "SHE'S GOT SOME NERVE TO TURN SOME- ONE'S HOME INTO A FUCK ROOM...",
+          "confidence": 0.918,
+          "text_ar": "تتمتع بوقاحة تجعلها تحيل منزل شخص آخر إلى غرفة حمراء..."
+        },
+        {
+          "text": "JUST DONTLEAVE A MESS.",
+          "confidence": 0.925,
+          "text_ar": "فقط لا تتركي فوضى."
+        },
+        {
+          "text": "IT'S BEEN A MONTH ALREADY.",
+          "confidence": 0.931,
+          "text_ar": "لقد مر شهر بالفعل."
+        },
+        {
+          "text": "THEY MUSTBE ATITAGAIN TONIGHT..",
+          "confidence": 0.954,
+          "text_ar": "لابد أنهما في الأمر مجدداً الليلة.."
+        },
+        {
+          "text": "SIGH は ?",
+          "confidence": 0.286,
+          "text_ar": "تنهد؟"
+        },
+        {
+          "text": "SHOULD IJUSTGIVE UPONTHE PHONE..?",
+          "confidence": 0.842,
+          "text_ar": "أفترض أن أتخلى عن الهاتف..؟"
+        },
+        {
+          "text": "GIVE UP..",
+          "confidence": 0.836,
+          "text_ar": "التخلي.."
+        },
+        {
+          "text": "WAIT...",
+          "confidence": 0.825,
+          "text_ar": "انتظر..."
+        },
+        {
+          "text": "THIS IS HY HOME! IAM THEONE PAYINGALL THE BILLS!!",
+          "confidence": 0.903,
+          "text_ar": "هذا منزلي! أنا من يدفع جميع الفواتير!!"
+        },
+        {
+          "text": "NOYED WHY SHOULDITBE ME WHO WALKS ONTIPTOES!? IT SHOULD BE HER!",
+          "confidence": 0.924,
+          "text_ar": "تباً، لماذا يجب أن أكون أنا من يمشي على أطراف أصابعه؟! يجب أن تكون هي!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "h CLANK 一 金 EVENIF IRUN INTO THEM...",
+          "confidence": 0.135,
+          "text_ar": "صليل - حتى لو اصطدمت بهما..."
+        },
+        {
+          "text": "ILLGIVE THEM APIECE OF MY MIND!",
+          "confidence": 0.913,
+          "text_ar": "سأقول لهما ما في جعبتي!"
+        },
+        {
+          "text": "OPEN カ4 4△0",
+          "confidence": 0.4,
+          "text_ar": "فتح"
+        },
+        {
+          "text": "d 市 WAFT .",
+          "confidence": 0.169,
+          "text_ar": "هبوب ريح."
+        },
+        {
+          "text": "HER SMELL ISSO STRONG,",
+          "confidence": 0.911,
+          "text_ar": "رائحتها قوية جداً،"
+        },
+        {
+          "text": "BUT IT'S UNEXPECTEDLY QUIET.",
+          "confidence": 0.903,
+          "text_ar": "لكنه هادئ بشكل غير متوقع."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "TO BE CONTINUED.",
+          "confidence": 0.948,
+          "text_ar": "يتبع."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": []
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": []
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": []
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "鸣 音 の",
+          "confidence": 0.239,
+          "text_ar": "صوت رنين"
+        }
+      ]
+    }
+  ]
+}
