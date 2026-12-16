@@ -1,0 +1,425 @@
+{
+  "manga_id": "mangadass.com__living-in-a-fuck-room",
+  "chapter_num": "5",
+  "manga_title": "Living in a Fuck Room",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [
+        {
+          "text": "BANGBROS",
+          "confidence": 0.993,
+          "text_ar": "بانغ بروس"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "LIVING IN A FUCK ROOM Suika",
+          "confidence": 0.917,
+          "text_ar": "العيش في غرفة مريبة سويكا"
+        },
+        {
+          "text": "EPISODE 5",
+          "confidence": 0.984,
+          "text_ar": "الفصل 5"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "IONLY HAD TO HELP IN THE SHOP FORAFEW HOURS.",
+          "confidence": 0.952,
+          "text_ar": "كان عليّ فقط مساعدة صاحب المتجر لبضع ساعات."
+        },
+        {
+          "text": "力 8 STEP 力 7 STEP",
+          "confidence": 0.291,
+          "text_ar": "خطوة 8 .. خطوة 7"
+        },
+        {
+          "text": "YES- TERDAY I MISSED HIM.",
+          "confidence": 0.95,
+          "text_ar": "بالأمس لقد فاتني."
+        },
+        {
+          "text": "BUT TONIGHT..",
+          "confidence": 0.93,
+          "text_ar": "لكن الليلة.."
+        },
+        {
+          "text": "ILLTELL HIM WHAT I THINK OF USING MY HOMEASA LOVEHOTEL!",
+          "confidence": 0.909,
+          "text_ar": "سأخبره برأيي في استخدام منزلي كفندق حب!"
+        },
+        {
+          "text": "AND YAYOI...",
+          "confidence": 0.865,
+          "text_ar": "ويايوي..."
+        },
+        {
+          "text": "IF THINGS KEEPGOING ASTHEY ARE, I MIGHT....",
+          "confidence": 0.834,
+          "text_ar": "إذا استمرت الأمور على هذا النحو، فقد أستطيع...."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "TURN THAT DREAM..",
+          "confidence": 0.863,
+          "text_ar": "تحويل ذلك الحلم.."
+        },
+        {
+          "text": "INTO REALITY.",
+          "confidence": 0.975,
+          "text_ar": "إلى حقيقة."
+        },
+        {
+          "text": "BUT ASAGUY",
+          "confidence": 0.954,
+          "text_ar": "ولكن كشخص"
+        },
+        {
+          "text": "ASA PERSON",
+          "confidence": 0.982,
+          "text_ar": "كإنسان"
+        },
+        {
+          "text": "THIS IS SOME- THING..",
+          "confidence": 0.918,
+          "text_ar": "هذا أمر.."
+        },
+        {
+          "text": "THATI ABSOLUTELY SHOULDNT DO.",
+          "confidence": 0.945,
+          "text_ar": "يجب ألا أفعله على الإطلاق."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "THERE ARE ONLY YAYOI'S SHOES HERE....",
+          "confidence": 0.855,
+          "text_ar": "لا توجد سوى أحذية يايوي هنا...."
+        },
+        {
+          "text": "HASN'T HE..",
+          "confidence": 0.863,
+          "text_ar": "ألم يأتِ.."
+        },
+        {
+          "text": "COME YET?",
+          "confidence": 0.894,
+          "text_ar": "بعد؟"
+        },
+        {
+          "text": "NAH, THAT'S ONLY ME WHOASSUMEDTHAT THE GUY WOULD COME, SO IT'S ALSO POSSIBLE THAT HE HASNT.",
+          "confidence": 0.912,
+          "text_ar": "حسناً، أنا وحدي من افترض أن ذلك الفتى سيحضر، لذا فمن الممكن أنه لم يأتِ."
+        },
+        {
+          "text": "AND SHE...",
+          "confidence": 0.893,
+          "text_ar": "وهي..."
+        },
+        {
+          "text": "MAY'VE JUST HAP- PENED TOBE STAYINGUP LATE...",
+          "confidence": 0.91,
+          "text_ar": "ربما كانت ساهرة لسبب ما..."
+        },
+        {
+          "text": "AH! 迎 MN..",
+          "confidence": 0.357,
+          "text_ar": "آه! أمم.."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "HUH?",
+          "confidence": 0.96,
+          "text_ar": "هاه؟"
+        },
+        {
+          "text": "SO HE'S HERE...",
+          "confidence": 0.797,
+          "text_ar": "إذن هو هنا..."
+        },
+        {
+          "text": "AFTER ALL!?",
+          "confidence": 0.958,
+          "text_ar": "بعد كل شيء!؟"
+        },
+        {
+          "text": "BUT THE SHOES",
+          "confidence": 0.927,
+          "text_ar": "ولكن الأحذية"
+        },
+        {
+          "text": "DID HE HIDE THEM!?",
+          "confidence": 0.841,
+          "text_ar": "هل أخفاها!؟"
+        },
+        {
+          "text": "THIS ISALL JUST TOO WEIRD!!",
+          "confidence": 0.949,
+          "text_ar": "هذا أغرب من أن يصدق!!"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "HE'S TRYING TO BE SO SNEAKY!",
+          "confidence": 0.892,
+          "text_ar": "إنه يحاول التصرف بتسلل شديد!"
+        },
+        {
+          "text": "WHILE HE'S USING SOMEONE'S HOMEASA DAMNFUCK ROOM!!!",
+          "confidence": 0.96,
+          "text_ar": "بينما يستخدم منزل شخص آخر كغرفة دعارة لعينة!!!"
+        },
+        {
+          "text": "MNN..",
+          "confidence": 0.839,
+          "text_ar": "أمم.."
+        },
+        {
+          "text": "HFF..",
+          "confidence": 0.87,
+          "text_ar": "هاه.."
+        },
+        {
+          "text": "OVER THERE, MNN..",
+          "confidence": 0.872,
+          "text_ar": "هناك، أمم.."
+        },
+        {
+          "text": "IT FEELS....",
+          "confidence": 0.917,
+          "text_ar": "الأمر شعوره...."
+        },
+        {
+          "text": "SO GOOD.",
+          "confidence": 0.879,
+          "text_ar": "رائع للغاية."
+        },
+        {
+          "text": "AHN!",
+          "confidence": 0.961,
+          "text_ar": "آه!"
+        },
+        {
+          "text": "月一八喜",
+          "confidence": 0.513,
+          "text_ar": "آه"
+        },
+        {
+          "text": "CREAK ル W",
+          "confidence": 0.27,
+          "text_ar": "صرير"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "AHN!",
+          "confidence": 0.987,
+          "text_ar": "آه!"
+        },
+        {
+          "text": "WHAT'S",
+          "confidence": 0.975,
+          "text_ar": "ما الذي"
+        },
+        {
+          "text": "GOING ONWITH MEP",
+          "confidence": 0.894,
+          "text_ar": "يجري معي؟"
+        },
+        {
+          "text": "BOING 川",
+          "confidence": 0.877,
+          "text_ar": "ارتداد"
+        },
+        {
+          "text": "MNN!",
+          "confidence": 0.985,
+          "text_ar": "أمم!"
+        },
+        {
+          "text": "IVE GOTTEN TOTALLY",
+          "confidence": 0.941,
+          "text_ar": "لقد أصبحت"
+        },
+        {
+          "text": "HORNY!!",
+          "confidence": 0.971,
+          "text_ar": "مُثارة للغاية!!"
+        },
+        {
+          "text": "SQUEEZEI",
+          "confidence": 0.947,
+          "text_ar": "عصر"
+        },
+        {
+          "text": "C'MON, ICAME HEREKNOWING WHATTO EXPECT!",
+          "confidence": 0.933,
+          "text_ar": "هيا، لقد أتيت إلى هنا وأنا أعرف ما أتوقعه!"
+        },
+        {
+          "text": "IM FINALLY GOING TO",
+          "confidence": 0.845,
+          "text_ar": "سأضع حدًا"
+        },
+        {
+          "text": "PUT AN END TO THIS!!",
+          "confidence": 0.868,
+          "text_ar": "لهذا أخيرًا!!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "HAH! 6 。",
+          "confidence": 0.124,
+          "text_ar": "هاه!"
+        },
+        {
+          "text": "SHUDDER",
+          "confidence": 0.989,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "HAH..",
+          "confidence": 0.944,
+          "text_ar": "هاه.."
+        },
+        {
+          "text": "CUM- MING!",
+          "confidence": 0.947,
+          "text_ar": "أنا أوشك على بلوغ النشوة!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "AH! 山 TWITCH",
+          "confidence": 0.108,
+          "text_ar": "آه! تشنج"
+        },
+        {
+          "text": "TREMBLE",
+          "confidence": 0.991,
+          "text_ar": "ارتجاف"
+        },
+        {
+          "text": "TWITCH TREMBLE ガい N",
+          "confidence": 0.134,
+          "text_ar": "تشنج وارتجاف"
+        },
+        {
+          "text": "TREMBLE か",
+          "confidence": 0.228,
+          "text_ar": "ارتجاف"
+        },
+        {
+          "text": "は PANT AH...",
+          "confidence": 0.935,
+          "text_ar": "لهاث آه..."
+        },
+        {
+          "text": "り RUB",
+          "confidence": 0.172,
+          "text_ar": "فرك"
+        },
+        {
+          "text": "HFF...",
+          "confidence": 0.899,
+          "text_ar": "هف..."
+        },
+        {
+          "text": "SHUDDER",
+          "confidence": 0.986,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "SHUDDER",
+          "confidence": 0.985,
+          "text_ar": "ارتعاش"
+        },
+        {
+          "text": "SHE....",
+          "confidence": 0.729,
+          "text_ar": "إنها...."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "TO BE CONTINUED.",
+          "confidence": 0.948,
+          "text_ar": "يتبع."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": []
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": []
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": []
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "鸣 音 の",
+          "confidence": 0.239,
+          "text_ar": "صوت رنين"
+        }
+      ]
+    }
+  ]
+}
