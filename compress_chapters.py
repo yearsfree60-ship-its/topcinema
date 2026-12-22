@@ -743,6 +743,11 @@ PROFILES = {
         "label": "ستارز مانجا (SeleniumBase UC+CDP)",
         "fetch_mode": "http",
         "sb_page_fetch": True,
+        # [إضافة — تشخيص run-50970233131، starzmanga.org] التحدي التفاعلي على النطاق الجذري لا يُحَل
+        # بأي متصفح آلي (6 استراتيجيات × مباشر/WARP فشلت كلها)، بينما www.starzmanga.org رجع 200 بلا
+        # cf-mitigated (host_exposure.unchallenged_hosts). نجرّب القناة الجانبية بـHTTP أولًا (ثوانٍ، بلا
+        # متصفح) ثم نسقط إلى SeleniumBase كما كان فقط إن فشلت.
+        "side_channel_hosts": ["www."],
     },
     # [إضافة — مبنية على تشخيص فعلي bypass-winners.json run_id=38689044342،
     # 2026-10-15] comix.to محمي بتحدٍّ Cloudflare مُدار مثل starzmanga: الناجح
@@ -1317,12 +1322,97 @@ def _prefetch_images_sync(urls: list[str], referer: str, no_referer: bool = Fals
     return ok
 
 
+_SIDE_CHANNEL_DEAD: set[str] = set()      # مضيفات جُرِّبت وفشلت بهذه التشغيلة (قاطع دائرة: لا تكرار)
+_SIDE_CHANNEL_LOCK = threading.Lock()
+_READING_MARKERS = ("reading-content", "read-container", "readerarea", "chapter-content")
+_NON_CONTENT_IMG_RE = re.compile(
+    r"(logo|favicon|avatar|banner|emoji|sprite|/themes?/|/plugins/|gravatar|placeholder|loading\.|-\d{2,3}x\d{2,3}\.)",
+    re.I)
+
+
+def _side_channel_urls(chapter_url: str, prefixes: list[str]) -> list[str]:
+    """نفس مسار الفصل على مضيفات بديلة (www.) غير مشمولة بقاعدة التحدّي. تُستبعد المطابقة لنفس المضيف."""
+    p = urlparse(chapter_url)
+    host = (p.hostname or "").lower()
+    base = host.removeprefix("www.")
+    out = []
+    for pref in prefixes:
+        alt = (pref + base) if pref else base
+        if alt != host:
+            out.append(p._replace(netloc=alt + (f":{p.port}" if p.port else "")).geturl())
+    return out
+
+
+def _extract_reading_images(html: str, page_url: str) -> list[str]:
+    """صور حاوية القراءة فقط من HTML الثابت (قوالب Madara) — بلا شعارات/مصغّرات. [] إن لا حاوية."""
+    low = html.lower()
+    idxs = [i for i in (low.find(m) for m in _READING_MARKERS) if i >= 0]
+    if not idxs:
+        return []
+    urls = extract_images_from_html(html[min(idxs):], page_url)
+    return [u for u in urls if not _NON_CONTENT_IMG_RE.search(urlparse(u).path)]
+
+
+def _side_channel_get(url: str):
+    hdrs = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9,ar;q=0.8",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"}
+    if _cffi_requests is not None:   # بصمة TLS لـChrome — أقوى من requests العادي أمام Cloudflare
+        try:
+            return _cffi_requests.get(url, headers=hdrs, timeout=25, impersonate="chrome",
+                                      allow_redirects=True)
+        except Exception:
+            pass
+    return _HTTP_SESSION.get(url, headers=hdrs, timeout=25, allow_redirects=True)
+
+
+def _fetch_via_side_channel_sync(chapter_url: str, profile: dict) -> tuple[list[str], str, str]:
+    """[قناة جانبية بلا متصفح] يجرّب مضيفات بديلة (profile['side_channel_hosts'] كبوادئ مثل 'www.').
+    يُرجع (urls, "", title) عند النجاح، وإلا ([], سبب, "") ليسقط المستدعي إلى SeleniumBase."""
+    reasons = []
+    for alt in _side_channel_urls(chapter_url, list(profile.get("side_channel_hosts") or [])):
+        alt_host = (urlparse(alt).hostname or "").lower()
+        with _SIDE_CHANNEL_LOCK:
+            if alt_host in _SIDE_CHANNEL_DEAD:
+                reasons.append(f"{alt_host}: مُعطَّل بهذه التشغيلة")
+                continue
+        try:
+            resp = _side_channel_get(alt)
+        except Exception as e:
+            reasons.append(f"{alt_host}: {type(e).__name__}")
+            continue
+        final_host = (urlparse(str(getattr(resp, "url", alt))).hostname or "").lower()
+        cfm = resp.headers.get("cf-mitigated")
+        html = resp.text or ""
+        if resp.status_code != 200 or cfm or _looks_like_challenge_html(html):
+            why = f"{alt_host}: status={resp.status_code}" + (f" cf-mitigated={cfm}" if cfm else "")
+            reasons.append(why)
+            with _SIDE_CHANNEL_LOCK:
+                _SIDE_CHANNEL_DEAD.add(alt_host)   # محمي أيضًا ← لا نكرر بباقي الفصول
+            continue
+        urls = _extract_reading_images(html, alt)
+        if not urls:
+            reasons.append(f"{alt_host}: 200 لكن بلا صور حاوية قراءة (final={final_host})")
+            continue   # لا نعطّل المضيف: قد يكون الفصل نفسه فارغًا لا المضيف محميًا
+        urls = _apply_http_content_filter(urls, profile)
+        if not urls:
+            reasons.append(f"{alt_host}: كل الصور سقطت بمرشّح المحتوى")
+            continue
+        print(f"  🛰️ [قناة جانبية] {alt_host}: {len(urls)} صورة بلا متصفح")
+        return urls, "", extract_manga_title_from_html(html)
+    return [], "القناة الجانبية فشلت — " + "؛ ".join(reasons or ["لا مضيفات بديلة"]), ""
+
+
 def fetch_via_http_simple_sync(chapter_url: str, profile: dict | None = None) -> tuple[list[str], str, str]:
     use_wayback_proxy = bool(profile and profile.get("use_wayback_proxy"))
 
     if profile and profile.get("mangadex_api"):
         return _fetch_mangadex_sync(chapter_url, profile)
     if profile and profile.get("sb_page_fetch"):
+        if profile.get("side_channel_hosts"):
+            urls, why, title = _fetch_via_side_channel_sync(chapter_url, profile)
+            if urls:
+                return urls, "", title
+            print(f"  ↩️ {why} — السقوط إلى SeleniumBase")
         return _fetch_images_via_sb_sync(chapter_url, no_referer=bool(profile.get("no_referer")))
     if use_wayback_proxy:
         # لا مفتاح ولا تسجيل — راجع _wayback_fetch_html. مسار مختلف كليًا
