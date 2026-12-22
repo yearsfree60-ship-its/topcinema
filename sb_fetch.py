@@ -695,9 +695,15 @@ _DIAG_FILES: list[str] = []      # مسار الـzip نسبةً لـOUTPUT_DIR 
 _DIAG_STAGE: Path | None = None  # مجلد مؤقت خارج المستودع تُجمَع فيه الملفات قبل ضغطها
 
 
+def _clicked_box() -> bool:
+    return any("نقر فأرة" in n for n in _CLICK_LOG)
+
+
 def _guess_reason(title: str, html: str, res: dict) -> str:
     """تخمين سبب الفشل من محتوى الصفحة. الصورة هي المرجع النهائي."""
     low, t = html.lower(), title.lower()
+    if "just a moment" in t and _clicked_box():
+        return "رفض Cloudflare: نُقر مربع التحقق ثم بقيت صفحة التحدي. ليس عطلًا في الكود"
     if "sorry, you have been blocked" in low or "you have been blocked" in low:
         return "حظر نهائي من الحماية (WAF/IP): لا يفيد الانتظار ولا النقر، المطلوب تغيير عنوان IP"
     if "error 1015" in low or "you are being rate limited" in low:
@@ -922,9 +928,11 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
                 res["error"] = f"لم يُحَل التحدي خلال {wait_sec:.0f}ث"
                 res["restart"] = True
                 unresolved += 1
-                if unresolved >= SB_CHALLENGE_MAX_ATTEMPTS:
+                rejected = _clicked_box()      # وصل النقر ورُفض: إعادة المحاولة تكرر النتيجة
+                if rejected or unresolved >= SB_CHALLENGE_MAX_ATTEMPTS:
                     res["fatal"] = True
-                    res["error"] += f" (بعد {unresolved} محاولات — تحدٍّ غير قابل للحل آليًا، فشل سريع)"
+                    res["error"] += f" (بعد {unresolved} محاولة — " \
+                        + ("الموقع رفض التحقق" if rejected else "تحدٍّ غير قابل للحل آليًا") + "، فشل سريع)"
                     break
                 time.sleep(3)
                 continue
