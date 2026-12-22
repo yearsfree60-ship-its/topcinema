@@ -10,9 +10,12 @@ starzmanga.com (تشغيلة 37178175830: حُلَّ التحدي خلال ~17ث
     results[url] -> {"ok","html","images","cookies","user_agent","error","waited_sec"}
     sess = build_requests_session(results[url])            # لتحميل الصور بنفس الكوكيز/UA
 """
+import atexit
 import base64
+import hashlib
 import os
 import time
+from pathlib import Path
 from urllib.parse import urlparse, unquote
 
 import requests
@@ -20,7 +23,8 @@ import requests
 import json
 import re
 
-from compress_chapters import (WIDGET_CONTEXT_PATTERN, _classify_challenge_html,
+from compress_chapters import (ENABLE_INCREMENTAL_PUSH, GIT_BRANCH, GIT_COMMIT_DIR, OUTPUT_DIR, RUN_ID,
+                               WIDGET_CONTEXT_PATTERN, _classify_challenge_html, _commit_and_push_sync,
                                _looks_like_challenge_html, extract_images_from_html)
 
 DEFAULT_WAIT_SEC = 45.0
@@ -74,6 +78,10 @@ _SCROLL_STEP_JS = "(() => { window.scrollBy(0, Math.round(window.innerHeight * 0
 READING_CONTAINER_MARKERS = ("reading-content", "read-container", "readerarea", "chapter-content", "rpage-main")
 _READING_IMG_SEL = ", ".join(f"#{m} img" if m == "readerarea" else f".{m} img" for m in READING_CONTAINER_MARKERS)
 _READING_RC_SEL = ", ".join(f"#{m}" if m == "readerarea" else f".{m}" for m in READING_CONTAINER_MARKERS)
+
+
+_READING_HTML_RE = re.compile(
+    r"""(?:class|id)\s*=\s*["'][^"']*\b(?:""" + "|".join(READING_CONTAINER_MARKERS) + r""")\b""", re.I)
 
 
 def _sb_eval(sb, js: str):
@@ -679,6 +687,120 @@ def _wait_reading_images(sb, timeout: float = 25.0, absent_grace: float | None =
         time.sleep(0.15)
 
 
+# ---------- تشخيص الفشل: صورة + HTML + تقرير لكل فصل لم ينجح ----------
+SB_FAIL_CAPTURE = os.environ.get("SB_FAIL_CAPTURE", "true").strip().lower() == "true"
+_DIAG_FILES: list[str] = []      # مسارات نسبية لـOUTPUT_DIR كتبتها هذه التشغيلة (تُدفَع عند الخروج)
+
+
+def _guess_reason(title: str, html: str, res: dict) -> str:
+    """تخمين سبب الفشل من محتوى الصفحة. الصورة هي المرجع النهائي."""
+    low, t = html.lower(), title.lower()
+    if "sorry, you have been blocked" in low or "you have been blocked" in low:
+        return "حظر نهائي من الحماية (WAF/IP): لا يفيد الانتظار ولا النقر، المطلوب تغيير عنوان IP"
+    if "error 1015" in low or "you are being rate limited" in low:
+        return "تقييد معدل الطلبات (rate limit)"
+    if "just a moment" in t or "cf-chl" in low or "challenge-platform/h/" in low and "cf_chl_opt" in low:
+        if "challenges.cloudflare.com" in low or "cf-turnstile" in low:
+            return "تحدي Cloudflare مع Turnstile لم يُحَل (غالبًا بسبب سمعة IP لخادم التشغيل)"
+        return "صفحة تحدي Cloudflare عالقة دون ظهور مربع التحقق (غالبًا رفض بسبب سمعة IP)"
+    if res.get("final_url") and "أُعيد التوجيه" in (res.get("error") or ""):
+        return "تحويل إلى صفحة أخرى (الفصل غير موجود أو تغيّر رابطه)"
+    if not html:
+        return "تعذّرت قراءة الصفحة (المتصفح انهار أو لم يحمّل شيئًا)"
+    return "غير مصنَّف: راجع الصورة وملف HTML"
+
+
+def _runner_ip_info() -> dict:
+    try:
+        d = requests.get("https://ipinfo.io/json", timeout=6).json()
+        return {k: d.get(k) for k in ("ip", "org", "country")}
+    except Exception:
+        return {}
+
+
+def _capture_failure(sb, url: str, res: dict) -> None:
+    """لا يرمي استثناءً أبدًا: التشخيص لا يجوز أن يُفسد مسار الفشل الأصلي."""
+    if not SB_FAIL_CAPTURE:
+        return
+    try:
+        p = urlparse(url)
+        name = re.sub(r"[^A-Za-z0-9]+", "-", f"{p.hostname}{p.path}").strip("-")[-60:]
+        name += "-" + hashlib.md5(url.encode()).hexdigest()[:6]
+        rel_dir = f"diagnostics/sb-failures/run-{RUN_ID}"
+        out = (OUTPUT_DIR / rel_dir).resolve()
+        out.mkdir(parents=True, exist_ok=True)
+
+        title = str(_first_ok(sb, ["cdp.get_title", "get_title"], "") or "")
+        html = str(_first_ok(sb, ["cdp.get_page_source", "get_page_source"], "") or res.get("html") or "")
+        text = str(_sb_eval(sb, "(() => (document.body ? document.body.innerText : '').slice(0, 1500))()") or "")
+
+        shot, shot_err = out / f"{name}.png", []
+        for take in (lambda: sb.cdp.save_screenshot(shot.name, folder=str(out)),
+                     lambda: sb.save_screenshot(shot.name, folder=str(out))):
+            try:
+                take()
+            except Exception as e:
+                shot_err.append(f"{type(e).__name__}: {e}"[:200])
+            if shot.is_file() and shot.stat().st_size > 0:
+                break
+        has_shot = shot.is_file() and shot.stat().st_size > 0
+
+        report = {
+            "url": url,
+            "final_url": _first_ok(sb, ["cdp.get_current_url", "get_current_url"], None),
+            "error": res.get("error"),
+            "reason_guess": _guess_reason(title, html, res),
+            "title": title,
+            "classification": _classify_challenge_html(html) if html else None,
+            "turnstile_in_html": "challenges.cloudflare.com" in html or "cf-turnstile" in html,
+            "waited_sec": res.get("waited_sec"),
+            "user_agent": _first_ok(sb, ["cdp.get_user_agent"], None),
+            "cookie_names": sorted({c["name"] for c in _cookies_dict(sb)}),   # الأسماء فقط، لا القيم
+            "runner_network": _runner_ip_info(),
+            "visible_text": text,
+            "screenshot": shot.name if has_shot else None,
+            "screenshot_errors": shot_err,
+        }
+        files = [f"{name}.json"]
+        if has_shot:
+            files.append(shot.name)
+        if html:
+            (out / f"{name}.html").write_text(html[:500_000], encoding="utf-8", errors="replace")
+            files.append(f"{name}.html")
+        (out / f"{name}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+        _DIAG_FILES.extend(f"{rel_dir}/{f}" for f in files)
+
+        print(f"  🔎 [SB] سبب الفشل المرجَّح: {report['reason_guess']}")
+        print(f"     العنوان: {title!r} | الشبكة: {report['runner_network'].get('org')}")
+        print(f"     نص الصفحة: {' '.join(text.split())[:300]}")
+        print(f"     📸 الملفات: {out}" + ("" if has_shot else f" (تعذّرت الصورة: {shot_err})"))
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a", encoding="utf-8") as fh:
+                fh.write(f"\n### ❌ {url}\n- {report['reason_guess']}\n- `{res.get('error')}`\n")
+                repo = os.environ.get("GITHUB_REPOSITORY")
+                if repo and GIT_COMMIT_DIR and has_shot:
+                    rel = (out / shot.name).relative_to(Path(GIT_COMMIT_DIR).resolve()).as_posix()
+                    fh.write(f"- [الصورة](https://github.com/{repo}/blob/{GIT_BRANCH}/{rel})\n")
+    except Exception as e:
+        print(f"  ⚠️ [SB] تعذّر توثيق الفشل: {type(e).__name__}: {e}")
+
+
+def _push_failure_diagnostics() -> None:
+    """دفع ملفات التشخيص عند الخروج: يغطي كل الأوضاع (إنتاج/OCR/كامل) بعد انتهاء دفعاتها."""
+    if not (_DIAG_FILES and ENABLE_INCREMENTAL_PUSH and GIT_COMMIT_DIR):
+        return
+    try:
+        ok, msg = _commit_and_push_sync(GIT_COMMIT_DIR, GIT_BRANCH,
+                                        f"تشخيص فشل SeleniumBase - {RUN_ID}", list(_DIAG_FILES))
+        print(f"{'✅' if ok else '⚠️'} دفع التشخيص: {msg}")
+    except Exception as e:
+        print(f"⚠️ تعذّر دفع التشخيص: {type(e).__name__}: {e}")
+
+
+atexit.register(_push_failure_diagnostics)
+
+
 def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     t0 = time.monotonic()
     deadline = t0 + wait_sec
@@ -688,8 +810,9 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     while True:
         title = _first_ok(sb, ["cdp.get_title", "get_title"], "") or ""
         html = _first_ok(sb, ["cdp.get_page_source", "get_page_source"], "") or ""
-        if html and _classify_challenge_html(html) in (None, "none") \
-                and "just a moment" not in title.lower() and not _looks_like_challenge_html(html):
+        # وجود حاوية القراءة دليل قاطع: عبارة مثل "just a moment" في تعليقات القرّاء كانت تُحسب تحديًا
+        if html and "just a moment" not in title.lower() \
+                and (_READING_HTML_RE.search(html) or not _looks_like_challenge_html(html)):
             return True, html, round(time.monotonic() - t0, 2)
         now = time.monotonic()
         if now >= deadline:
@@ -697,9 +820,12 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
         if now >= next_solve and solves < 4:
             solves += 1
             try:
-                sb.solve_captcha()
-            except Exception:
-                pass
+                if solves % 2:
+                    sb.solve_captcha()              # نقر عبر CDP
+                else:
+                    sb.cdp.gui_click_captcha()      # نقر بفأرة حقيقية (PyAutoGUI تحت Xvfb)
+            except Exception as e:
+                print(f"  ⚠️ [SB] محاولة الحل {solves} فشلت: {type(e).__name__}: {e}"[:200])
             next_solve = now + 8.0
         try:
             sb.sleep(0.25)
@@ -848,6 +974,8 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
         res["ok"] = False
     if res.get("ok"):
         res.pop("restart", None)
+    else:
+        _capture_failure(sb, url, res)      # قبل أن يُعاد تشغيل المتصفح وتضيع الصفحة
     return res, activated
 
 
