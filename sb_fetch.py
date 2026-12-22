@@ -14,7 +14,9 @@ import atexit
 import base64
 import hashlib
 import os
+import tempfile
 import time
+import zipfile
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 
@@ -687,9 +689,10 @@ def _wait_reading_images(sb, timeout: float = 25.0, absent_grace: float | None =
         time.sleep(0.15)
 
 
-# ---------- تشخيص الفشل: صورة + HTML + تقرير لكل فصل لم ينجح ----------
+# ---------- تشخيص الفشل: صور + HTML + تقرير لكل فصل لم ينجح، في zip واحد للتشغيلة ----------
 SB_FAIL_CAPTURE = os.environ.get("SB_FAIL_CAPTURE", "true").strip().lower() == "true"
-_DIAG_FILES: list[str] = []      # مسارات نسبية لـOUTPUT_DIR كتبتها هذه التشغيلة (تُدفَع عند الخروج)
+_DIAG_FILES: list[str] = []      # مسار الـzip نسبةً لـOUTPUT_DIR (يُدفَع عند الخروج)
+_DIAG_STAGE: Path | None = None  # مجلد مؤقت خارج المستودع تُجمَع فيه الملفات قبل ضغطها
 
 
 def _guess_reason(title: str, html: str, res: dict) -> str:
@@ -720,15 +723,19 @@ def _runner_ip_info() -> dict:
 
 def _capture_failure(sb, url: str, res: dict) -> None:
     """لا يرمي استثناءً أبدًا: التشخيص لا يجوز أن يُفسد مسار الفشل الأصلي."""
+    global _DIAG_STAGE
     if not SB_FAIL_CAPTURE:
         return
     try:
         p = urlparse(url)
         name = re.sub(r"[^A-Za-z0-9]+", "-", f"{p.hostname}{p.path}").strip("-")[-60:]
         name += "-" + hashlib.md5(url.encode()).hexdigest()[:6]
-        rel_dir = f"diagnostics/sb-failures/run-{RUN_ID}"
-        out = (OUTPUT_DIR / rel_dir).resolve()
-        out.mkdir(parents=True, exist_ok=True)
+        rel_zip = f"diagnostics/sb-failures/run-{RUN_ID}.zip"
+        zip_path = (OUTPUT_DIR / rel_zip).resolve()
+        zip_path.parent.mkdir(parents=True, exist_ok=True)
+        if _DIAG_STAGE is None:
+            _DIAG_STAGE = Path(tempfile.mkdtemp(prefix="sb-diag-"))
+        out = _DIAG_STAGE
 
         title = str(_first_ok(sb, ["cdp.get_title", "get_title"], "") or "")
         html = str(_first_ok(sb, ["cdp.get_page_source", "get_page_source"], "") or res.get("html") or "")
@@ -758,30 +765,36 @@ def _capture_failure(sb, url: str, res: dict) -> None:
             "cookie_names": sorted({c["name"] for c in _cookies_dict(sb)}),   # الأسماء فقط، لا القيم
             "runner_network": _runner_ip_info(),
             "visible_text": text,
+            "solve_attempts": list(_CLICK_LOG),
             "screenshot": shot.name if has_shot else None,
             "screenshot_errors": shot_err,
         }
-        files = [f"{name}.json"]
-        if has_shot:
-            files.append(shot.name)
+        if _CLICK_SHOT.is_file():
+            (out / f"{name}-after-click.png").write_bytes(_CLICK_SHOT.read_bytes())
         if html:
             (out / f"{name}.html").write_text(html[:500_000], encoding="utf-8", errors="replace")
-            files.append(f"{name}.html")
         (out / f"{name}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-        _DIAG_FILES.extend(f"{rel_dir}/{f}" for f in files)
+        # يُعاد بناء الـzip من المجلد كاملًا، فيضم كل الفصول الفاشلة حتى الآن ويبقى سليمًا عند الإيقاف
+        tmp_zip = zip_path.with_suffix(".zip.tmp")
+        with zipfile.ZipFile(tmp_zip, "w", zipfile.ZIP_DEFLATED) as z:
+            for f in sorted(out.iterdir()):
+                z.write(f, f.name)
+        os.replace(tmp_zip, zip_path)
+        if rel_zip not in _DIAG_FILES:
+            _DIAG_FILES.append(rel_zip)
 
         print(f"  🔎 [SB] سبب الفشل المرجَّح: {report['reason_guess']}")
         print(f"     العنوان: {title!r} | الشبكة: {report['runner_network'].get('org')}")
         print(f"     نص الصفحة: {' '.join(text.split())[:300]}")
-        print(f"     📸 الملفات: {out}" + ("" if has_shot else f" (تعذّرت الصورة: {shot_err})"))
+        print(f"     📦 التقرير: {zip_path}" + ("" if has_shot else f" (تعذّرت الصورة: {shot_err})"))
         summary = os.environ.get("GITHUB_STEP_SUMMARY")
         if summary:
             with open(summary, "a", encoding="utf-8") as fh:
                 fh.write(f"\n### ❌ {url}\n- {report['reason_guess']}\n- `{res.get('error')}`\n")
                 repo = os.environ.get("GITHUB_REPOSITORY")
-                if repo and GIT_COMMIT_DIR and has_shot:
-                    rel = (out / shot.name).relative_to(Path(GIT_COMMIT_DIR).resolve()).as_posix()
-                    fh.write(f"- [الصورة](https://github.com/{repo}/blob/{GIT_BRANCH}/{rel})\n")
+                if repo and GIT_COMMIT_DIR:
+                    rel = zip_path.relative_to(Path(GIT_COMMIT_DIR).resolve()).as_posix()
+                    fh.write(f"- [تنزيل التقرير (zip)](https://github.com/{repo}/raw/{GIT_BRANCH}/{rel})\n")
     except Exception as e:
         print(f"  ⚠️ [SB] تعذّر توثيق الفشل: {type(e).__name__}: {e}")
 
@@ -799,6 +812,40 @@ def _push_failure_diagnostics() -> None:
 
 
 atexit.register(_push_failure_diagnostics)
+
+
+# ---------- نقر Turnstile مباشرة بالفأرة (صفحة التحدي الكاملة) ----------
+# الإطار نفسه داخل shadow root مغلق؛ لكن حقل cf-turnstile-response وحاويته في DOM العادي، فنحدد الصندوق منهما.
+_MARK_TURNSTILE_JS = """(() => {
+  document.querySelectorAll('[data-sbcf]').forEach(e => e.removeAttribute('data-sbcf'));
+  let n = document.querySelector('input[name="cf-turnstile-response"], [id^="cf-chl-widget"]');
+  for (let i = 0; n && i < 5; i++, n = n.parentElement) {
+    const r = n.getBoundingClientRect();
+    if (r.width >= 250 && r.height >= 50 && r.height <= 110) {
+      n.setAttribute('data-sbcf', '1');
+      return JSON.stringify([Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]);
+    }
+  }
+  return '';
+})()"""
+_CLICK_LOG: list[str] = []      # محاولات الحل للفصل الحالي (تُضاف لتقرير الفشل)
+_CLICK_SHOT = Path(tempfile.gettempdir()) / f"sb-after-click-{os.getpid()}.png"
+
+
+def _click_turnstile_box(sb) -> str:
+    box = _sb_eval(sb, _MARK_TURNSTILE_JS)
+    if not box:
+        return "لم يُعثر على صندوق Turnstile في DOM"
+    sb.cdp.bring_active_window_to_front()
+    r = sb.cdp.get_gui_element_rect('[data-sbcf="1"]', timeout=2)      # إحداثيات الشاشة
+    x, y = r["x"] + 22, r["y"] + r["height"] / 2                       # المربع أقصى يسار الودجت
+    sb.cdp.gui_click_x_y(x, y)
+    time.sleep(2.5)
+    try:
+        sb.cdp.save_screenshot(_CLICK_SHOT.name, folder=str(_CLICK_SHOT.parent))
+    except Exception:
+        pass
+    return f"نقر فأرة على الشاشة ({x:.0f},{y:.0f}) — الصندوق بالصفحة {box}"
 
 
 def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
@@ -820,12 +867,18 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
         if now >= next_solve and solves < 4:
             solves += 1
             try:
-                if solves % 2:
-                    sb.solve_captcha()              # نقر عبر CDP
+                if solves % 2 == 0:                 # المحاولتان 2 و4: نقر مباشر على المربع
+                    note = _click_turnstile_box(sb)
+                elif solves == 1:
+                    sb.solve_captcha()
+                    note = "solve_captcha (CDP)"
                 else:
-                    sb.cdp.gui_click_captcha()      # نقر بفأرة حقيقية (PyAutoGUI تحت Xvfb)
+                    sb.cdp.gui_click_captcha()
+                    note = "gui_click_captcha (SeleniumBase)"
             except Exception as e:
-                print(f"  ⚠️ [SB] محاولة الحل {solves} فشلت: {type(e).__name__}: {e}"[:200])
+                note = f"{type(e).__name__}: {e}"[:200]
+            _CLICK_LOG.append(f"{solves}: {note}")
+            print(f"  🖱️ [SB] محاولة الحل {solves}: {note}")
             next_solve = now + 8.0
         try:
             sb.sleep(0.25)
@@ -841,6 +894,8 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
     res = {"ok": False, "html": "", "images": [], "cookies": [], "user_agent": None,
            "error": None, "waited_sec": None}
     page_url = url
+    _CLICK_LOG.clear()
+    _CLICK_SHOT.unlink(missing_ok=True)
     _t0 = time.monotonic()
     unresolved = 0
     for attempt in range(1, retries + 2):
