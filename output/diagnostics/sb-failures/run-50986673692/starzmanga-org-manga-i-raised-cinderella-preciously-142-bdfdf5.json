@@ -1,0 +1,23 @@
+{
+  "url": "https://starzmanga.org/manga/i-raised-cinderella-preciously/142/",
+  "final_url": "https://starzmanga.org/manga/i-raised-cinderella-preciously/142/",
+  "error": "لم يُحَل التحدي خلال 45ث (بعد 2 محاولات — تحدٍّ غير قابل للحل آليًا، فشل سريع)",
+  "reason_guess": "تحدي Cloudflare مع Turnstile لم يُحَل (غالبًا بسبب سمعة IP لخادم التشغيل)",
+  "title": "Just a moment...",
+  "classification": "solvable_challenge",
+  "turnstile_in_html": true,
+  "waited_sec": 45.15,
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "cookie_names": [
+    "cf_chl_rc_ni",
+    "cf_clearance"
+  ],
+  "runner_network": {
+    "ip": "3.42.157.92",
+    "org": "AS16509 Amazon.com, Inc.",
+    "country": "US"
+  },
+  "visible_text": "starzmanga.org\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a6dcf1cf2cecad76\nPerformance and Security by Cloudflare\nPrivacy",
+  "screenshot": "starzmanga-org-manga-i-raised-cinderella-preciously-142-bdfdf5.png",
+  "screenshot_errors": []
+}
