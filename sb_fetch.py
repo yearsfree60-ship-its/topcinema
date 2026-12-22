@@ -24,6 +24,12 @@ from compress_chapters import (WIDGET_CONTEXT_PATTERN, _classify_challenge_html,
                                _looks_like_challenge_html, extract_images_from_html)
 
 DEFAULT_WAIT_SEC = 45.0
+# [فشل سريع — تشخيص run-50970233131] تحدٍّ لا يُحَل آليًا (Turnstile لا يظهر أصلًا) كان يستهلك 3 محاولات × 45ث
+# داخل الجلسة ثم محاولة خارجية ثانية (≈5 دقائق/فصل). الآن: محاولتان لا غير ثم فشل حتمي، وبعد SB_UNSOLVABLE_LIMIT
+# فصلًا فاشلًا بنفس النمط على المضيف نفسه تُتخطّى باقي فصوله فورًا بلا إطلاق متصفح.
+SB_CHALLENGE_MAX_ATTEMPTS = max(1, int(os.environ.get("SB_CHALLENGE_MAX_ATTEMPTS", "2") or 2))
+SB_UNSOLVABLE_LIMIT = max(1, int(os.environ.get("SB_UNSOLVABLE_LIMIT", "2") or 2))
+_UNSOLVABLE_COUNT: dict[str, int] = {}
 # [تسريع] عدد الفصول قبل إعادة تشغيل المتصفح الدائم (تفادي تسرّب الذاكرة)، وتوازي تنزيل صور الفصل داخل الصفحة.
 SB_RECYCLE_EVERY = max(1, int(os.environ.get("SB_RECYCLE_EVERY", "20") or 20))
 SB_IMG_CONCURRENCY = max(1, min(12, int(os.environ.get("SB_IMG_CONCURRENCY", "8") or 8)))
@@ -710,6 +716,7 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
            "error": None, "waited_sec": None}
     page_url = url
     _t0 = time.monotonic()
+    unresolved = 0
     for attempt in range(1, retries + 2):
         try:
             if not activated:
@@ -733,6 +740,11 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
             if not ok:
                 res["error"] = f"لم يُحَل التحدي خلال {wait_sec:.0f}ث"
                 res["restart"] = True
+                unresolved += 1
+                if unresolved >= SB_CHALLENGE_MAX_ATTEMPTS:
+                    res["fatal"] = True
+                    res["error"] += f" (بعد {unresolved} محاولات — تحدٍّ غير قابل للحل آليًا، فشل سريع)"
+                    break
                 time.sleep(3)
                 continue
             res["ok"], res["html"] = True, html
@@ -908,7 +920,17 @@ class SBSession:
 
     def fetch(self, url: str, *, wait_sec: float = DEFAULT_WAIT_SEC, retries: int = 2,
               download_images: bool = False, no_referer: bool = False) -> dict:
-        return self._run(self._job, url, wait_sec, retries, download_images, no_referer)
+        host = (urlparse(url).hostname or "").lower().removeprefix("www.")
+        if _UNSOLVABLE_COUNT.get(host, 0) >= SB_UNSOLVABLE_LIMIT:
+            return {"ok": False, "fatal": True, "html": "", "images": [], "cookies": [], "user_agent": None,
+                    "waited_sec": 0,
+                    "error": f"تخطٍّ فوري: {host} فشل تحدّيه {SB_UNSOLVABLE_LIMIT} فصولًا متتالية بهذه التشغيلة"}
+        res = self._run(self._job, url, wait_sec, retries, download_images, no_referer)
+        if res.get("ok"):
+            _UNSOLVABLE_COUNT.pop(host, None)
+        elif "لم يُحَل التحدي" in (res.get("error") or ""):
+            _UNSOLVABLE_COUNT[host] = _UNSOLVABLE_COUNT.get(host, 0) + 1
+        return res
 
     def fetch_bytes(self, urls: list[str], no_referer: bool = False) -> dict:
         """احتياطي: تنزيل صور بعينها من داخل المتصفح الحالي (لما فشل تنزيلها خارجه)."""
