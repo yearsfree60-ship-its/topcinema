@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """استيراد فصول رواية ويب وترجمتها للعربية، مع لقطات وتقرير فشل داخل out/."""
-import html, json, os, re, sys, time, traceback
+import json, os, random, re, shutil, subprocess, sys, tempfile, time, traceback
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
@@ -8,10 +8,11 @@ import requests
 from bs4 import BeautifulSoup
 from curl_cffi import requests as curl
 from playwright.sync_api import sync_playwright
+from playwright_stealth import Stealth
 
 NUM = re.compile(r"chapter[\s\-_:#]*0*(\d+)", re.I)
 OUT = Path("out")
-SHOTS, DEBUG = OUT / "screenshots", OUT / "debug"
+DIAG = {}  # لقطات وصفحات: تُكتب على القرص فقط عند الفشل
 REPORT = {"status": "بدأ", "discovered_links": 0, "chapters": {}, "events": []}
 
 
@@ -39,6 +40,7 @@ class Fetcher:
         except Exception:
             self.browser = pw.chromium.launch(headless=False)
         ctx = self.browser.new_context(locale="en-US", viewport={"width": 412, "height": 915})
+        Stealth().apply_stealth_sync(ctx)  # يخفي آثار أتمتة المتصفح (navigator.webdriver وغيرها)
         ctx.route("**/*", lambda r: r.abort() if r.request.resource_type in ("image", "media")
                   else r.continue_())
         self.page = ctx.new_page()
@@ -52,15 +54,15 @@ class Fetcher:
     def shot(self, name, source):
         """لقطة لما استلمه السكربت فعليًا (بما فيه صفحة الحظر)."""
         try:
-            SHOTS.mkdir(parents=True, exist_ok=True)
+            key = f"screenshots/{name}.png"
             if source == "browser":
-                self.page.screenshot(path=str(SHOTS / f"{name}.png"), timeout=20000)
+                DIAG[key] = self.page.screenshot(timeout=20000)
             else:
                 doc = BeautifulSoup(self.last_html, "html.parser")
                 for t in doc(["script", "select", "link"]):
                     t.decompose()
                 self.viewer.set_content(str(doc), timeout=20000)
-                self.viewer.screenshot(path=str(SHOTS / f"{name}.png"), timeout=20000)
+                DIAG[key] = self.viewer.screenshot(timeout=20000)
         except Exception as e:
             log(f"  ⚠️ تعذرت اللقطة {name}: {type(e).__name__}")
 
@@ -69,6 +71,7 @@ class Fetcher:
         return r.status_code, r.text
 
     def _browser(self, url, referer):
+        time.sleep(random.uniform(0.4, 1.3))  # تفاوت بسيط قبل التصفح لتقليل بصمة الأتمتة
         r = self.page.goto(url, referer=referer, wait_until="domcontentloaded", timeout=60000)
         try:
             self.page.wait_for_function(
@@ -91,8 +94,7 @@ class Fetcher:
                         return text
                     errors.append(f"{method}: HTTP {status}")
                     self.shot(f"{name}_FAIL_{method}", method)
-                    DEBUG.mkdir(parents=True, exist_ok=True)
-                    (DEBUG / f"{name}_{method}.html").write_text(text, "utf-8")
+                    DIAG[f"debug/{name}_{method}.html"] = text.encode()
                     if status == 404:
                         raise RuntimeError("الصفحة غير موجودة (404)")
                 except RuntimeError:
@@ -268,31 +270,7 @@ class Translator:
         return done[0], [done[i] for i in range(1, len(paras) + 1)]
 
 
-# ================= المخرجات =================
-def write_book(work, slug, a, b):
-    chapters = [(n, json.loads(p.read_text("utf-8")))
-                for n in range(a, b + 1) if (p := work / f"{n}.json").exists()]
-    if not chapters:
-        return
-    (OUT / "chapters").mkdir(parents=True, exist_ok=True)
-    full, toc, body = [], [], []
-    for n, c in chapters:
-        text = c["title"] + "\n\n" + "\n\n".join(c["paras"]) + "\n"
-        (OUT / "chapters" / f"{n:04d}.txt").write_text(text, "utf-8")
-        full.append(text)
-        toc.append(f'<li value="{n}"><a href="#c{n}">{html.escape(c["title"])}</a></li>')
-        body.append(f'<h2 id="c{n}">{html.escape(c["title"])}</h2>'
-                    + "".join(f"<p>{html.escape(p)}</p>" for p in c["paras"])
-                    + '<a href="#top">↑ الفهرس</a>')
-    (OUT / f"{slug}_{a}-{b}.txt").write_text("\n\n".join(full), "utf-8")
-    (OUT / f"{slug}_{a}-{b}.html").write_text(
-        '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">'
-        '<meta name="viewport" content="width=device-width,initial-scale=1">'
-        '<style>:root{color-scheme:light dark}body{max-width:42em;margin:auto;padding:16px;'
-        'font:20px/2 serif}h2{margin-top:2.5em}</style>'
-        f'<body id="top"><ol>{"".join(toc)}</ol>{"".join(body)}', "utf-8")
-
-
+# ================= التقرير =================
 def write_report(a, b):
     done = [n for n, c in REPORT["chapters"].items() if c.get("ok")]
     bad = {n: c for n, c in REPORT["chapters"].items() if not c.get("ok")}
@@ -304,6 +282,51 @@ def write_report(a, b):
     lines += ["", "== السجل =="] + REPORT["events"]
     (OUT / "report.txt").write_text("\n".join(lines), "utf-8")
     (OUT / "report.json").write_text(json.dumps(REPORT, ensure_ascii=False, indent=2), "utf-8")
+
+
+# ================= النشر =================
+def publish(work, slug):
+    """يرفع الفصول وmanifest.json إلى فرع novels في نفس مستودع التشغيل (كمشروع المانهوا)."""
+    repo, token = os.environ["GITHUB_REPOSITORY"], os.environ["GH_TOKEN"].strip()
+    remote = f"https://x-access-token:{token}@github.com/{repo}.git"
+
+    def git(*args, cwd=None):
+        r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, timeout=180)
+        if r.returncode:
+            raise RuntimeError(f"git {args[0]}: " + r.stderr.replace(token, "***")[-300:])
+        return r.stdout
+
+    for attempt in range(3):
+        d = Path(tempfile.mkdtemp())
+        try:
+            if git("ls-remote", "--heads", remote, "novels").strip():
+                git("clone", "--depth", "1", "--branch", "novels", remote, str(d))
+            else:
+                git("init", "-b", "novels", cwd=d)
+                git("remote", "add", "origin", remote, cwd=d)
+            (d / slug).mkdir(exist_ok=True)
+            for p in work.glob("*.json"):
+                if p.stem.isdigit():
+                    shutil.copy(p, d / slug / p.name)
+            mf = d / "manifest.json"
+            data = json.loads(mf.read_text("utf-8")) if mf.exists() else {"novels": {}}
+            chapters = {p.stem: json.loads(p.read_text("utf-8"))["title"]
+                        for p in sorted((d / slug).glob("*.json"), key=lambda p: int(p.stem))}
+            data["novels"][slug] = {"title": slug.replace("-", " ").title(), "chapters": chapters}
+            mf.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+            git("add", "-A", cwd=d)
+            if git("status", "--porcelain", cwd=d).strip():
+                git("-c", "user.name=novel-bot", "-c", "user.email=novel-bot@users.noreply.github.com",
+                    "commit", "-m", f"{slug}: {len(chapters)} chapters", cwd=d)
+                git("push", "origin", "HEAD:novels", cwd=d)
+            log(f"📤 نُشر في فرع novels: {len(chapters)} فصل")
+            return
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(10)
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
 
 
 def run(novel, a, b, work, translator, gpath, force):
@@ -335,8 +358,7 @@ def run(novel, a, b, work, translator, gpath, force):
                 if m and int(m.group(1)) != n:
                     raise RuntimeError(f"الصفحة تخص الفصل {m.group(1)}")
                 if sum(map(len, paras)) < 300:
-                    DEBUG.mkdir(parents=True, exist_ok=True)
-                    (DEBUG / f"chapter_{n:04d}_short.html").write_text(text, "utf-8")
+                    DIAG[f"debug/chapter_{n:04d}_short.html"] = text.encode()
                     raise RuntimeError("المحتوى فارغ أو ناقص")
                 log(f"🌐 الفصل {n}: {len(paras)} فقرة")
                 mark(n, stage="الترجمة", paragraphs=len(paras))
@@ -356,9 +378,9 @@ def run(novel, a, b, work, translator, gpath, force):
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
     a = b = None
     work = slug = None
+    ok = False
     try:
         url = os.environ.get("NOVEL_URL", "").strip().split("?")[0].split("#")[0].rstrip("/")
         url = re.sub(r"/chapter-\d+[^/]*$", "", url)  # يقبل رابط فصل أيضًا
@@ -382,9 +404,19 @@ def main():
         REPORT["status"] = f"توقف: {e}"
         log(traceback.format_exc())
     finally:
-        if work and work.exists():
-            write_book(work, slug, a, b)
-        write_report(a, b)
+        if work and any(p.stem.isdigit() for p in work.glob("*.json")):
+            try:
+                publish(work, slug)
+            except Exception as e:
+                ok = False
+                REPORT["status"] = f"فشل النشر: {e}"
+                log(REPORT["status"])
+        if not ok:  # لا ملفات إطلاقًا عند النجاح
+            OUT.mkdir(exist_ok=True)
+            for rel, blob in DIAG.items():
+                (OUT / rel).parent.mkdir(parents=True, exist_ok=True)
+                (OUT / rel).write_bytes(blob)
+            write_report(a, b)
     log(REPORT["status"])
     sys.exit(0 if ok else 1)
 
