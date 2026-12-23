@@ -29,7 +29,7 @@ on:
         type: boolean
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: novel-import
@@ -48,7 +48,7 @@ jobs:
 
       - name: تثبيت المتطلبات
         run: |
-          pip install -q requests beautifulsoup4 playwright curl_cffi
+          pip install -q requests beautifulsoup4 playwright curl_cffi playwright-stealth
           playwright install --with-deps chromium
           which xvfb-run || { sudo apt-get update && sudo apt-get install -y xvfb; }
 
@@ -68,6 +68,7 @@ jobs:
           FORCE: ${{ inputs.force }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONUNBUFFERED: "1"
+          GH_TOKEN: ${{ github.token }}
         run: xvfb-run -a python novel_import.py
 
       - name: حفظ الفصول والقاموس
@@ -77,10 +78,10 @@ jobs:
           path: work
           key: novel-${{ github.run_id }}-${{ github.run_attempt }}
 
-      - name: رفع ملف ZIP (الترجمة + اللقطات + التقرير)
-        if: always()
+      - name: تقرير الفشل ولقطاته
+        if: failure()
         uses: actions/upload-artifact@v6
         with:
-          name: novel-${{ inputs.from_chapter }}-${{ inputs.to_chapter }}-run${{ github.run_number }}
+          name: failure-report-run${{ github.run_number }}
           path: out
-          if-no-files-found: warn
+          if-no-files-found: ignore
