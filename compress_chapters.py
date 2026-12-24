@@ -2432,6 +2432,16 @@ def merge_manifest_dict(base: dict, results: list) -> dict:
         if r.get("original_bytes"):
             new_chapter["originalBytes"] = int(r["original_bytes"])
             new_chapter["compressedBytes"] = int(r.get("compressed_bytes") or 0)
+        # رابط الترجمة العربية المرافقة للفصل (يقرؤه القارئ عند الاستيراد)
+        if r.get("translation_path"):
+            tp = r["translation_path"]
+            new_chapter["translation"] = f"{CDN_BASE}/{tp}" if CDN_BASE else tp
+        else:
+            # إعادة ضغط نفس الفصل بلا ترجمة جديدة لا تُسقط رابط ترجمته السابق
+            for old in entry["chapters"]:
+                same_num = old.get("num") == r["chapter_num"] or (old.get("num") is None and old.get("chNum") == chNum)
+                if same_num and old.get("translation") and old.get("sourceUrl") == r["source_url"]:
+                    new_chapter["translation"] = old["translation"]
         replaced = False
         for idx, ch in enumerate(entry["chapters"]):
             existing_num = ch.get("num")
