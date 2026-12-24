@@ -11227,6 +11227,29 @@
           "originalBytes": 8816326,
           "compressedBytes": 2630098,
           "translation": "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/ocr_experiment/mangadass.com__common-sense-manipulation-program__ch-23/text_ar.json"
+        },
+        {
+          "label": "الفصل 24",
+          "num": "24",
+          "chNum": 24.0,
+          "sourceUrl": "https://mangadass.com/manga/common-sense-manipulation-program/chapter-24",
+          "images": [
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/001.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/003.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/004.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/005.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/006.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/007.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/008.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/009.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/011.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/012.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/013.webp",
+            "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/mangadass.com__common-sense-manipulation-program/ch-24/014.webp"
+          ],
+          "originalBytes": 5932257,
+          "compressedBytes": 1759502,
+          "translation": "https://raw.githubusercontent.com/yearsfree60-ship-its/topcinema/output/output/ocr_experiment/mangadass.com__common-sense-manipulation-program__ch-24/text_ar.json"
         }
       ]
     }
