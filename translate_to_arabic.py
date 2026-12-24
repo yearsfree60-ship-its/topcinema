@@ -72,7 +72,14 @@ GEMINI_CHUNK_SIZE = max(40, int(os.environ.get("GEMINI_CHUNK_SIZE", "140")))
 # عبر WATERMARK_TEXTS (نصوص مفصولة بفاصلة، تُحذَف أي جملة تحتويها بعد التطبيع). WATERMARK_FILTER=0 للتعطيل.
 WATERMARK_FILTER = os.environ.get("WATERMARK_FILTER", "1").strip().lower() not in ("0", "false", "no", "off")
 WATERMARK_TEXTS = [t.strip() for t in re.split(r"[,،;\n]+", os.environ.get("WATERMARK_TEXTS", "")) if t.strip()]
-_use_thinking = True
+# [نماذج بديلة] عند تكرار الخطأ بنفس الفصل يُنتقَل للنموذج التالي؛ الفصل التالي يبدأ بالأساسي مجددًا.
+# GEMINI_FALLBACK_MODELS (مفصولة بفاصلة) تستبدل القائمة، و"none" تعطّل التبديل.
+_raw_fallback = os.environ.get("GEMINI_FALLBACK_MODELS", "").strip() or (
+    "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash,gemini-3.8-flash")
+GEMINI_MODEL_CHAIN = list(dict.fromkeys([GEMINI_MODEL_NAME] + [
+    m.strip() for m in _raw_fallback.split(",") if m.strip() and m.strip().lower() != "none"]))
+GEMINI_OVERLOAD_RETRIES = max(1, int(os.environ.get("GEMINI_OVERLOAD_RETRIES", "2")))  # محاولات 503 قبل التبديل
+_no_thinking_models: set[str] = set()
 _rate_lock = None
 GEMINI_MAX_RETRIES = int(os.environ.get("GEMINI_MAX_RETRIES", "3"))
 
@@ -341,52 +348,62 @@ async def _respect_rate_limit() -> None:
         await asyncio.sleep(wait)
 
 
-async def _call_gemini_with_retry(prompt: str, system_instruction: str | None = None) -> dict | None:
+async def _call_gemini_with_retry(prompt: str, system_instruction: str | None = None) -> tuple[dict, str] | None:
+    """يُرجع (النتيجة، النموذج الذي نجح) أو None بعد استنفاد كل نماذج السلسلة."""
     from google.genai import types
 
-    global _use_thinking
     client = _get_client()
     last_err: Exception | None = None
-    attempt = 0
-    while attempt < GEMINI_MAX_RETRIES:
-        attempt += 1
-        await _respect_rate_limit()
-        try:
-            kw = dict(
-                system_instruction=system_instruction or _SYSTEM_INSTRUCTION_EN,
-                response_mime_type="application/json",
-                response_schema=_RESPONSE_SCHEMA,
-                temperature=0.3,
-            )
-            if _use_thinking and GEMINI_THINKING_LEVEL not in ("", "default"):
-                kw["thinking_config"] = types.ThinkingConfig(thinking_level=GEMINI_THINKING_LEVEL)
-            response = await asyncio.to_thread(
-                client.models.generate_content,
-                model=GEMINI_MODEL_NAME,
-                contents=prompt,
-                config=types.GenerateContentConfig(**kw),
-            )
-            return json.loads(response.text)
-        except Exception as e:
-            last_err = e
-            msg = str(e)
-            if _use_thinking and "thinking" in msg.lower():
-                _use_thinking = False   # الإصدار/النموذج لا يدعم الإعداد ← تعطيله وإعادة المحاولة فورًا
-                print("  ⚠️ [ترجمة] thinking_level غير مدعوم هنا — إعادة المحاولة بالإعداد الافتراضي")
-                attempt -= 1
-                continue
-            # [بحث فعلي] 429 / RESOURCE_EXHAUSTED هو خطأ تجاوز الحدود
-            # الموثَّق بتوثيق Gemini الرسمي — يستحق انتظارًا أطول من أي
-            # خطأ عابر آخر (شبكة، انقطاع لحظي) قبل إعادة المحاولة.
-            is_rate_limit = ("429" in msg) or ("RESOURCE_EXHAUSTED" in msg) or ("rate limit" in msg.lower())
-            backoff = (2 ** attempt) * (5 if is_rate_limit else 1)
-            print(
-                f"  ⚠️ [ترجمة] محاولة {attempt}/{GEMINI_MAX_RETRIES} فشلت "
-                f"({msg[:150]}) — إعادة محاولة بعد {backoff}ث"
-            )
-            if attempt < GEMINI_MAX_RETRIES:
-                await asyncio.sleep(backoff)
-    print(f"  ❌ [ترجمة] فشلت ترجمة هذا الفصل نهائيًا بعد {GEMINI_MAX_RETRIES} محاولات: {last_err}")
+    for pos, model in enumerate(GEMINI_MODEL_CHAIN):
+        attempt = 0
+        while attempt < GEMINI_MAX_RETRIES:
+            attempt += 1
+            await _respect_rate_limit()
+            use_thinking = model not in _no_thinking_models and GEMINI_THINKING_LEVEL not in ("", "default")
+            try:
+                kw = dict(
+                    system_instruction=system_instruction or _SYSTEM_INSTRUCTION_EN,
+                    response_mime_type="application/json",
+                    response_schema=_RESPONSE_SCHEMA,
+                    temperature=0.3,
+                )
+                if use_thinking:
+                    kw["thinking_config"] = types.ThinkingConfig(thinking_level=GEMINI_THINKING_LEVEL)
+                response = await asyncio.to_thread(
+                    client.models.generate_content,
+                    model=model,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(**kw),
+                )
+                data = json.loads(response.text)
+                if not isinstance(data, dict):
+                    raise ValueError("استجابة غير متوقَّعة")
+                return data, model
+            except Exception as e:
+                last_err = e
+                msg = str(e)
+                low = msg.lower()
+                if use_thinking and "thinking" in low:
+                    _no_thinking_models.add(model)   # هذا النموذج لا يدعم الإعداد ← إعادة فورًا بدونه
+                    attempt -= 1
+                    continue
+                # مفتاح/صلاحية: تبديل النموذج لا يفيد
+                if "API_KEY_INVALID" in msg or "api key not valid" in low or "401" in msg[:5] or "PERMISSION_DENIED" in msg:
+                    print(f"  ❌ [ترجمة] مشكلة بمفتاح Gemini أو صلاحيته: {msg[:150]}")
+                    return None
+                is_rate_limit = ("429" in msg) or ("RESOURCE_EXHAUSTED" in msg) or ("rate limit" in low)
+                overloaded = "503" in msg or "UNAVAILABLE" in msg or "overloaded" in low or "high demand" in low
+                not_found = "404" in msg[:5] or "NOT_FOUND" in msg
+                limit = 1 if not_found else (
+                    min(GEMINI_OVERLOAD_RETRIES, GEMINI_MAX_RETRIES)
+                    if overloaded and len(GEMINI_MODEL_CHAIN) > 1 else GEMINI_MAX_RETRIES)
+                print(f"  ⚠️ [ترجمة] {model}: محاولة {attempt}/{limit} فشلت ({msg[:150]})")
+                if attempt >= limit:
+                    break
+                await asyncio.sleep((2 ** attempt) * (5 if is_rate_limit else 1))
+        if pos + 1 < len(GEMINI_MODEL_CHAIN):
+            print(f"  🔀 [ترجمة] الانتقال للنموذج البديل: {GEMINI_MODEL_CHAIN[pos + 1]}")
+    print(f"  ❌ [ترجمة] تعذّرت الترجمة بكل النماذج ({len(GEMINI_MODEL_CHAIN)}): {last_err}")
     return None
 
 
@@ -441,6 +458,8 @@ async def translate_chapter_to_arabic(chapter_result: dict, output_dir: Path, ou
     results = await asyncio.gather(*[_call_gemini_with_retry(pr, system_instruction) for pr in prompts])
     if any(r is None for r in results):
         return []   # أي دفعة فاشلة ← الفصل كله لطابور إعادة المحاولة (لا ترجمة ناقصة صامتة)
+    used_models = ", ".join(dict.fromkeys(m for _, m in results))
+    results = [r for r, _ in results]
     result = {"translations": [t for r in results for t in (r.get("translations") or [])],
               "glossary_additions": [a for r in results for a in (r.get("glossary_additions") or [])]}
 
@@ -485,7 +504,7 @@ async def translate_chapter_to_arabic(chapter_result: dict, output_dir: Path, ou
         "manga_id": manga_id,
         "chapter_num": chapter_num,
         "manga_title": manga_title,
-        "translation_model": GEMINI_MODEL_NAME,
+        "translation_model": used_models,
         "pages": translated_pages,
     }
     json_path.write_text(json.dumps(json_payload, ensure_ascii=False, indent=2), encoding="utf-8")
