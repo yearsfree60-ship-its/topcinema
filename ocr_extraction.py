@@ -48,6 +48,7 @@ from PIL import Image
 from playwright.async_api import async_playwright
 
 from compress_chapters import (
+    CDN_BASE,
     GIT_BRANCH,
     GIT_COMMIT_DIR,
     HTTP_CONCURRENCY,
@@ -740,6 +741,31 @@ def _sfx_token(text: str) -> str:
     return re.sub(r"[^a-z]", "", text.lower())
 
 
+def _squash(tok: str) -> str:
+    """يطوي الحروف المكرَّرة: noooo → no، wwhat → what (للمطابقة مع كلمات الحوار)."""
+    return re.sub(r"(.)\1+", r"\1", tok)
+
+
+# كلمات حوار لا تُستبعَد أبدًا مهما كبرت أو خرجت عن الفقاعة أو قصرت (صراخ/رد/نداء)
+_DIALOGUE_WORDS = {_squash(w) for w in (
+    "no go ok okay hi hey yo me my we us he she it so oh yes yeah yep nope not now why who what when where how huh hmm "
+    "stop wait run help die kill come back look out move fire damn shit please sorry thanks you your i im am is are was "
+    "be do did done dont cant wont here there this that them him her his all die dead live never ever again enough "
+    "really right good bad fine sure well mom mum dad father mother brother sister sir lord master king queen boss "
+    "idiot fool bastard liar monster demon dragon one two three four five six seven eight nine ten attack defend shoot "
+    "leave stay get let lets give take tell say see know mine ours impossible dammit shut up down off on in"
+).split()}
+
+
+def _sfx_like(tok: str) -> bool:
+    """شكل صوتي: كلمة صوتية معروفة، حرف مكرَّر 3 مرات فأكثر، ضحك، أو بلا أي حرف علّة."""
+    if not tok or _squash(tok) in _DIALOGUE_WORDS:
+        return False
+    return (tok in _SFX_STRONG or tok in _SFX_WEAK or bool(re.search(r"(.)\1{2,}", tok))
+            or bool(len(tok) >= 2 and _SFX_LAUGH_STRICT.match(tok))
+            or (len(tok) >= 3 and not re.search(r"[aeiouy]", tok)))
+
+
 def _outside_bubble(gray, bbox, line_h: float) -> bool | None:
     """True إن كانت حلقة البكسلات حول صندوق النص غير بيضاء غالبًا (نص فوق الرسم)، False داخل فقاعة بيضاء،
     None إن تعذّر القياس."""
@@ -756,51 +782,57 @@ def _outside_bubble(gray, bbox, line_h: float) -> bool | None:
         vals = gray[ey0:ey1, ex0:ex1][ring]
         if vals.size < 20:
             return None
-        return float((vals >= 215).mean()) < OCR_SFX_BUBBLE_WHITE_FRAC
+        if float((vals >= 215).mean()) >= OCR_SFX_BUBBLE_WHITE_FRAC:
+            return False
+        # صندوق سرد/فقاعة سوداء مصمتة (نص أبيض) ليست "خارج الفقاعة"
+        return not (np.median(vals) <= 40 and float((vals <= 55).mean()) >= 0.92)
     except Exception:
         return None
 
 
-def _sfx_reason(s: dict, med_h: float, gray) -> str | None:
+def _sfx_reason(s: dict, med_h: float, gray, page_w: float = 0.0) -> str | None:
     """سبب اعتبار البند مؤثرًا صوتيًا، أو None للنص الحواري."""
     text = s["text"]
     letters = sum(c.isalpha() for c in text)
     if OCR_SOURCE_LANG == "ko":
         # مصدر كوري: قاعدة الحد الأدنى للحروف فقط (str.isalpha تشمل الهنغول) — بلا قوائم/قواعد إنجليزية
         return "قصير" if letters < OCR_SFX_MIN_LETTERS_KO else None
+    # كلمات بينها شرطة تُعدّ كلمة واحدة (KA-BOOM، W-WHAT)
+    words = re.findall(r"[A-Za-z']+", re.sub(r"(?<=[A-Za-z])[-~–—]+(?=[A-Za-z])", "", text))
+    toks = [t for t in (_sfx_token(w) for w in words) if t]
+    spoken = any(_squash(t) in _DIALOGUE_WORDS for t in toks)
     if letters < OCR_SFX_MIN_LETTERS:
-        return "قصير"
-    if OCR_SFX_FILTER == "off":
+        return None if spoken else "قصير"
+    if OCR_SFX_FILTER == "off" or not toks or spoken:
         return None
-    words = re.findall(r"[A-Za-z']+", text)
-    tok = _sfx_token(text)
-    single = len(words) == 1
-    # [بطلب صريح] جملة من عدة كلمات لا تُستبعَد لمجرد أنها كبيرة/خارج فقاعة — الاستبعاد بحجم/موضع النص حصرًا للكلمة
-    # المنفردة (مؤثر صوتي/تعجب/ضحك). متعدد الكلمات يُستبعَد فقط لو كل كلماته مؤثرات صريحة ("Ha ha ha"، "Boom boom").
-    all_sfx_words = (not single and 2 <= len(words) <= 4 and all(
-        (_sfx_token(w) in _SFX_STRONG) or (len(_sfx_token(w)) >= 2 and _SFX_LAUGH_STRICT.match(_sfx_token(w)))
-        for w in words))
-    if all_sfx_words:
-        return "مؤثرات متكررة"
+    # "ليست جملة": كلمة واحدة، أو 2–4 كلمات كلها صوتية الشكل أو تكرار لنفس الكلمة (DUN DUN)
+    single = len(toks) == 1
+    if not single:
+        if len(toks) > 4 or not (all(_sfx_like(t) for t in toks) or len(set(toks)) == 1):
+            return None
+        if all(t in _SFX_STRONG or _SFX_LAUGH_STRICT.match(t) for t in toks):
+            return "مؤثرات متكررة"
+    tok = "".join(toks)
     h = s.get("_line_h") or 0
-    big = med_h > 0 and h >= OCR_SFX_BIG_RATIO * med_h
-    outside = _outside_bubble(gray, s["_bbox"], h) if (gray is not None and "_bbox" in s) else None
-    out = bool(outside)
+    big = (med_h > 0 and h >= OCR_SFX_BIG_RATIO * med_h) or (page_w > 0 and h >= 0.07 * page_w)
+    huge = (med_h > 0 and h >= 1.5 * OCR_SFX_BIG_RATIO * med_h) or (page_w > 0 and h >= 0.11 * page_w)
+    out = bool(_outside_bubble(gray, s["_bbox"], h)) if (gray is not None and "_bbox" in s) else False
     if single and tok in _SFX_STRONG:
         return "كلمة صوتية"
-    if single and tok in _SFX_WEAK and (out or big):
-        return "كلمة صوتية (خارج فقاعة)"
-    if single and big and out:
+    if (out or big) and all(_sfx_like(t) for t in toks):
+        return "شكل صوتي (كبير/خارج فقاعة)"
+    if big and out:
         return "كبير خارج فقاعة"
-    if single and re.search(r"(.)\1{2,}", tok) and (out or big):
-        return "حروف مكرَّرة"
-    if OCR_SFX_FILTER == "strict":
-        if single and out and med_h > 0 and h >= 1.5 * med_h:
+    # ضخم جدًا فوق خلفية بيضاء (يشبه الفقاعة بالقياس): يُستبعَد ما لم تكن له علامة كلام
+    if huge and not re.search(r"[.?,…]\s*[\"'”’)]*$", text):
+        return "ضخم وليس جملة"
+    if OCR_SFX_FILTER == "strict" and out:
+        if med_h > 0 and h >= 1.5 * med_h:
             return "أكبر من المعتاد خارج فقاعة"
-        if single and out and text.strip().endswith("!") and text.strip().upper() == text.strip() and len(tok) <= 10:
+        if text.strip().endswith("!") and text.strip().upper() == text.strip() and len(tok) <= 10:
             return "تعجب منفرد خارج فقاعة"
-        if single and _SFX_LAUGH.match(tok) and len(tok) >= 4 and (out or big):
-            return "ضحك مكرَّر"
+    if OCR_SFX_FILTER == "strict" and big and _SFX_LAUGH.match(tok) and len(tok) >= 4:
+        return "ضحك مكرَّر"
     return None
 
 
@@ -815,11 +847,24 @@ def _filter_sfx_sentences(sentences: list[dict], raw: bytes | None = None, med_h
             gray = np.asarray(Image.open(BytesIO(raw)).convert("L"))
         except Exception:
             gray = None
+    page_w = 0.0
+    if raw:
+        try:
+            page_w = float(Image.open(BytesIO(raw)).width)
+        except Exception:
+            pass
+    # مرجع حجم خط الحوار: الأسطر ذات 3 كلمات فأكثر فقط (المؤثرات الكبيرة لا ترفع المرجع)؛
+    # وصفحة بلا حوار: وسيط الصفحة مقيَّدًا بنسبة من عرضها
+    dialog_h = sorted(s["_line_h"] for s in sentences if s.get("_line_h") and len(s["text"].split()) >= 3)
+    if dialog_h:
+        med_h = dialog_h[len(dialog_h) // 2]
+    elif page_w and med_h:
+        med_h = min(med_h, 0.035 * page_w)
     kept: list[dict] = []
     dropped_samples: list[str] = []
     dropped = 0
     for s in sentences:
-        why = _sfx_reason(s, med_h, gray)
+        why = _sfx_reason(s, med_h, gray, page_w)
         if why:
             dropped += 1
             if len(dropped_samples) < 6:
@@ -902,7 +947,16 @@ def group_ocr_lines_into_sentences(items: list[dict], rtl: bool = False) -> list
             x_overlap = min(right_i, right_j) - max(left_i, left_j)
             close_horizontally = x_overlap >= -OCR_CLUSTER_X_OVERLAP_TOLERANCE
 
-            if close_vertically and close_horizontally:
+            # كلمة منفردة أكبر بكثير من سطر متعدد الكلمات = مؤثر مجاور لا جزء من الجملة
+            big_i, small_i = (i, j) if height_i >= height_j else (j, i)
+            sfx_next_to_text = (
+                OCR_SFX_FILTER != "off" and OCR_SOURCE_LANG != "ko"
+                and max(height_i, height_j) >= 2.2 * min(height_i, height_j)
+                and len(items[big_i]["text"].split()) == 1 and len(items[small_i]["text"].split()) >= 2
+                and _squash(_sfx_token(items[big_i]["text"])) not in _DIALOGUE_WORDS
+            )
+
+            if close_vertically and close_horizontally and not sfx_next_to_text:
                 union(i, j)
 
     # تجميع الصناديق حسب جذرها النهائي = كل فقاعة/سطر متصل كمجموعة واحدة،
@@ -1839,6 +1893,43 @@ async def _ocr_http_consumer(
     return files_written, skipped_urls, success_count, succeeded_meta
 
 
+def _translation_relpath(out_dir: Path) -> str | None:
+    """مسار text_ar.json نسبةً لـOUTPUT_DIR إن وُجد فعليًا، وإلا None."""
+    path = out_dir / "text_ar.json"
+    return path.relative_to(OUTPUT_DIR).as_posix() if path.is_file() else None
+
+
+async def _link_translation_in_manifest(chapter_result: dict, out_dir: Path) -> None:
+    """للترجمات المتأخرة/المعادة: يضيف رابطها لفصلها الموجود بـmanifest.json ويدفعهما معًا."""
+    rel = _translation_relpath(out_dir)
+    if not rel:
+        return
+    try:
+        manifest = None
+        if GIT_COMMIT_DIR:
+            manifest = await asyncio.to_thread(_read_remote_manifest_sync, GIT_COMMIT_DIR, GIT_BRANCH)
+        manifest_path = OUTPUT_DIR / "manifest.json"
+        if manifest is None and manifest_path.is_file():
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        entry = (manifest or {}).get("manga", {}).get(chapter_result["manga_id"], {})
+        url = f"{CDN_BASE}/{rel}" if CDN_BASE else rel
+        num = str(chapter_result["chapter_num"])
+        matches = [c for c in entry.get("chapters", []) if str(c.get("num")) == num]
+        if matches:
+            for c in matches:
+                c["translation"] = url
+            manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+        if GIT_COMMIT_DIR:
+            paths = ["ocr_experiment"] + (["manifest.json"] if matches else [])
+            ok, msg = await asyncio.to_thread(
+                _commit_and_push_sync, GIT_COMMIT_DIR, GIT_BRANCH,
+                f"ربط ترجمة: {chapter_result['manga_id']} - الفصل {num}", paths,
+            )
+            print(f"  {'✅' if ok else '⚠️'} دفع الترجمة ({num}): {msg}")
+    except Exception as e:
+        print(f"  ⚠️ تعذّر ربط ترجمة الفصل {chapter_result.get('chapter_num')} بـmanifest.json: {e}")
+
+
 async def _final_retry_translations(pending: list[dict]) -> tuple[list[dict], list["Path"]]:
     """[مُستخرَجة كدالة مشتركة] نفس آلية إعادة المحاولة الهجينة بالضبط (فشل
     سريع داخل _call_gemini_with_retry بـtranslate_to_arabic.py، ثم انتظار
@@ -1870,12 +1961,7 @@ async def _final_retry_translations(pending: list[dict]) -> tuple[list[dict], li
         retried_files = await _translate_chapter_if_enabled(cr, od, None)
         if retried_files:
             files_written.extend(retried_files)
-            if GIT_COMMIT_DIR:
-                ok, msg = await asyncio.to_thread(
-                    _commit_and_push_sync, GIT_COMMIT_DIR, GIT_BRANCH,
-                    f"ترجمة متأخرة نجحت: {cr['manga_id']} - الفصل {cr['chapter_num']}", ["ocr_experiment"],
-                )
-                print(f"  {'✅' if ok else '⚠️'} دفع ترجمة متأخرة ({cr['chapter_num']}): {msg}")
+            await _link_translation_in_manifest(cr, od)
         else:
             still_failed.append(item)
     if not still_failed:
@@ -2190,6 +2276,9 @@ async def _run_full_production_chapters(
             json_path.write_text(json.dumps(r, ensure_ascii=False, indent=2), encoding="utf-8")
             files_written.extend([txt_path, json_path])
             files_written.extend(await _translate_chapter_if_enabled(r, out_dir, failed_translations))
+            rel = _translation_relpath(out_dir)
+            if rel:
+                r["translation_path"] = rel
             if GIT_COMMIT_DIR:
                 async with push_lock:
                     remote = await asyncio.to_thread(_read_remote_manifest_sync, GIT_COMMIT_DIR, GIT_BRANCH)
@@ -2474,12 +2563,7 @@ async def run_retranslate_mode(chapter_urls: list[str]) -> None:
                 "index": i, "manga_id": manga_id, "chapter_num": chapter_num,
                 "manga_title": chapter_result.get("manga_title"),
             })
-            if GIT_COMMIT_DIR:
-                ok, msg = await asyncio.to_thread(
-                    _commit_and_push_sync, GIT_COMMIT_DIR, GIT_BRANCH,
-                    f"إعادة ترجمة: {manga_id} - الفصل {chapter_num}", ["ocr_experiment"],
-                )
-                print(f"  {'✅' if ok else '⚠️'} دفع: {msg}")
+            await _link_translation_in_manifest(chapter_result, out_dir)
         else:
             pending.append({"chapter_result": chapter_result, "out_dir": out_dir, "index": i})
 
