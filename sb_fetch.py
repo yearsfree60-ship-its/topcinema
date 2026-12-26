@@ -14,6 +14,7 @@ import atexit
 import base64
 import hashlib
 import os
+import random
 import tempfile
 import time
 import zipfile
@@ -86,14 +87,78 @@ _READING_HTML_RE = re.compile(
     r"""(?:class|id)\s*=\s*["'][^"']*\b(?:""" + "|".join(READING_CONTAINER_MARKERS) + r""")\b""", re.I)
 
 
-def _sb_eval(sb, js: str):
-    for call in (lambda: sb.cdp.evaluate(js), lambda: sb.execute_script("return " + js)):
+# ---------- سلوك بشري: توقيت عشوائي وحركة فأرة منحنية ----------
+SB_HUMAN = os.environ.get("SB_HUMAN", "true").strip().lower() == "true"
+SB_PAGE_DELAY = max(0.0, float(os.environ.get("SB_PAGE_DELAY", "3") or 3))   # متوسط الفاصل بين الفصول
+_MOUSE = {"pos": None, "fails": 0}
+_REFUSED_HOSTS: dict[str, int] = {}   # عداد فشل متتالٍ لكل موقع؛ يُصفَّر مع كل متصفح جديد
+SB_HOST_GIVEUP = max(1, int(os.environ.get("SB_HOST_GIVEUP", "3") or 3))  # إعادات متتالية بمتصفح نظيف قبل اليأس من الموقع
+
+
+def _jitter(sec: float, spread: float = 0.35) -> float:
+    return sec * random.uniform(1 - spread, 1 + spread) if SB_HUMAN else sec
+
+
+def _pause(sec: float, spread: float = 0.35) -> None:
+    time.sleep(_jitter(sec, spread))
+
+
+def _bezier(a, c, b, t):
+    return tuple((1 - t) ** 2 * p + 2 * (1 - t) * t * q + t ** 2 * r for p, q, r in zip(a, c, b))
+
+
+def _human_mouse(sb, target=None) -> None:
+    """تحريك الفأرة الحقيقية بمسار منحنٍ نحو هدف (أو نقطة عشوائية داخل النافذة).
+    أي فشل لا يؤثر على الجلب، وتُعطَّل الحركة بعد فشلين."""
+    if not SB_HUMAN or _MOUSE["fails"] >= 2:
+        return
+    try:
+        w = sb.cdp.get_window_rect()
+        def rand_point():
+            return (w["x"] + w["width"] * random.uniform(0.15, 0.85),
+                    w["y"] + w["height"] * random.uniform(0.25, 0.8))
+        start, end = _MOUSE["pos"] or rand_point(), target or rand_point()
+        ctrl = ((start[0] + end[0]) / 2 + random.uniform(-120, 120),
+                (start[1] + end[1]) / 2 + random.uniform(-90, 90))
+        steps = random.randint(3, 5)
+        for i in range(1, steps + 1):
+            x, y = _bezier(start, ctrl, end, i / steps)
+            sb.cdp.gui_hover_x_y(max(1, x), max(1, y), timeframe=random.uniform(0.05, 0.14))
+        _MOUSE["pos"] = end
+    except Exception as e:
+        _MOUSE["fails"] += 1
+        print(f"  ⚠️ [SB] تعذرت حركة الفأرة: {type(e).__name__}")
+
+
+def _cdp_only(sb, method: str, default=None, tries: int = 3, delay: float = 0.12):
+    """نفس سبب _sb_eval أدناه: cdp.<method>() فقط، بلا تراجع لواجهة Selenium الكلاسيكية، تفاديًا
+    لتسريب Runtime.enable أثناء وجود تحدٍّ نشط على الصفحة."""
+    for i in range(tries):
         try:
-            v = call()
+            v = getattr(sb.cdp, method)()
             if v is not None:
                 return v
         except Exception:
-            continue
+            pass
+        if i < tries - 1:
+            time.sleep(delay)
+    return default
+
+
+def _sb_eval(sb, js: str, tries: int = 3, delay: float = 0.12):
+    """cdp.evaluate فقط. لا نتراجع إلى execute_script الكلاسيكي: ذلك يُفعِّل Runtime domain عبر
+    chromedriver، وهو ما يكشف جلسة CDP "غير القابلة للاكتشاف" لـ Cloudflare فيُعاد ضبط Turnstile صامتًا
+    فور النقر. فشل عابر في cdp.evaluate (مثلًا: الهدف لم يستقر بعد) يُعاد تجربته بنفس الواجهة فقط،
+    لا بالتراجع لواجهة أخرى تحرق بصمة الجلسة."""
+    for i in range(tries):
+        try:
+            v = sb.cdp.evaluate(js)
+            if v is not None:
+                return v
+        except Exception:
+            pass
+        if i < tries - 1:
+            time.sleep(delay)
     return None
 
 
@@ -271,7 +336,7 @@ def _collect_reading_by_scroll(sb, base_url: str, max_sec: float | None = None) 
         need = 2 if (exp and found_n >= exp) else (8 if exp else 3)
         if at_end and stable >= need:
             break
-        time.sleep(SB_SCROLL_STEP_SLEEP)
+        _pause(SB_SCROLL_STEP_SLEEP, 0.5)
 
     # مسار الإصلاح: صفحات ما زالت بلا صورة حقيقية (nw<300) أو مفقودة تمامًا ← إعادتها للشاشة وانتظار الاستبدال
     weak = [c for c in range(exp) if c not in best or best[c][1] < 300] if exp else []
@@ -829,7 +894,8 @@ _MARK_TURNSTILE_JS = """(() => {
     const r = n.getBoundingClientRect();
     if (r.width >= 250 && r.height >= 50 && r.height <= 110) {
       n.setAttribute('data-sbcf', '1');
-      return JSON.stringify([Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]);
+      const dir = getComputedStyle(n).direction === 'rtl' ? 'rtl' : 'ltr';
+      return JSON.stringify([Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height), dir]);
     }
   }
   return '';
@@ -842,11 +908,18 @@ def _click_turnstile_box(sb) -> str:
     box = _sb_eval(sb, _MARK_TURNSTILE_JS)
     if not box:
         return "لم يُعثر على صندوق Turnstile في DOM"
+    bx, by, _bw, _bh, direction = json.loads(box)
+    time.sleep(0.12)   # تحقق من ثبات الصندوق؛ نقرة أثناء إعادة رسم الودجت تُحتسب خطأ فيُعاد التحدي
     sb.cdp.bring_active_window_to_front()
     r = sb.cdp.get_gui_element_rect('[data-sbcf="1"]', timeout=2)      # إحداثيات الشاشة
-    x, y = r["x"] + 22, r["y"] + r["height"] / 2                       # المربع أقصى يسار الودجت
-    sb.cdp.gui_click_x_y(x, y)
-    time.sleep(2.5)
+    # مربع التحقق شبه مربّع بارتفاع الودجت، ملاصق لحافته البادئة؛ RTL يقلب الودجت فيصير يمينًا لا يسارًا
+    edge_x = r["x"] + r["width"] - r["height"] / 2 if direction == "rtl" else r["x"] + r["height"] / 2
+    x = edge_x + (random.uniform(-4, 4) if SB_HUMAN else 0)
+    y = r["y"] + r["height"] / 2 + (random.uniform(-3, 3) if SB_HUMAN else 0)
+    _human_mouse(sb, (x, y))
+    _pause(0.25)
+    sb.cdp.gui_click_x_y(x, y, timeframe=_jitter(0.27))
+    _pause(2.5, 0.2)
     try:
         sb.cdp.save_screenshot(_CLICK_SHOT.name, folder=str(_CLICK_SHOT.parent))
     except Exception:
@@ -857,12 +930,12 @@ def _click_turnstile_box(sb) -> str:
 def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     t0 = time.monotonic()
     deadline = t0 + wait_sec
-    next_solve = t0 + 6.0
+    next_solve = t0 + _jitter(6.0, 0.2)
     solves = 0
     html = ""
     while True:
-        title = _first_ok(sb, ["cdp.get_title", "get_title"], "") or ""
-        html = _first_ok(sb, ["cdp.get_page_source", "get_page_source"], "") or ""
+        title = _cdp_only(sb, "get_title", "") or ""
+        html = _cdp_only(sb, "get_page_source", "") or ""
         # وجود حاوية القراءة دليل قاطع: عبارة مثل "just a moment" في تعليقات القرّاء كانت تُحسب تحديًا
         if html and "just a moment" not in title.lower() \
                 and (_READING_HTML_RE.search(html) or not _looks_like_challenge_html(html)):
@@ -870,22 +943,26 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
         now = time.monotonic()
         if now >= deadline:
             return False, html, round(now - t0, 2)
-        if now >= next_solve and solves < 4:
+        if now >= next_solve and solves < 1:   # محاولة واحدة: تكرار النقر يعيد التحدي من جديد
             solves += 1
             try:
                 if solves % 2 == 0:                 # المحاولتان 2 و4: نقر مباشر على المربع
                     note = _click_turnstile_box(sb)
                 elif solves == 1:
+                    _human_mouse(sb)
+                    _pause(0.5)
                     sb.solve_captcha()
                     note = "solve_captcha (CDP)"
                 else:
+                    _human_mouse(sb)
+                    _pause(0.5)
                     sb.cdp.gui_click_captcha()
                     note = "gui_click_captcha (SeleniumBase)"
             except Exception as e:
                 note = f"{type(e).__name__}: {e}"[:200]
             _CLICK_LOG.append(f"{solves}: {note}")
             print(f"  🖱️ [SB] محاولة الحل {solves}: {note}")
-            next_solve = now + 8.0
+            next_solve = time.monotonic() + _jitter(8.0, 0.2)   # من بعد انتهاء المحاولة لا قبلها
         try:
             sb.sleep(0.25)
         except Exception:
@@ -903,7 +980,11 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
     _CLICK_LOG.clear()
     _CLICK_SHOT.unlink(missing_ok=True)
     _t0 = time.monotonic()
-    unresolved = 0
+    host = urlparse(url).netloc
+    if _REFUSED_HOSTS.get(host, 0) >= SB_HOST_GIVEUP:
+        res["error"] = f"تُخطّي: الموقع {host} رفض التحقق الآلي {SB_HOST_GIVEUP} مرات متتالية بمتصفحات نظيفة"
+        res["fatal"] = True
+        return res, activated
     for attempt in range(1, retries + 2):
         try:
             if not activated:
@@ -926,17 +1007,17 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
             res["waited_sec"] = waited
             if not ok:
                 res["error"] = f"لم يُحَل التحدي خلال {wait_sec:.0f}ث"
-                res["restart"] = True
-                unresolved += 1
-                rejected = _clicked_box()      # وصل النقر ورُفض: إعادة المحاولة تكرر النتيجة
-                if rejected or unresolved >= SB_CHALLENGE_MAX_ATTEMPTS:
-                    res["fatal"] = True
-                    res["error"] += f" (بعد {unresolved} محاولة — " \
-                        + ("الموقع رفض التحقق" if rejected else "تحدٍّ غير قابل للحل آليًا") + "، فشل سريع)"
-                    break
-                time.sleep(3)
-                continue
+                res["restart"] = True    # قد تكون الجلسة نفسها قد كُشفت؛ لا فائدة من إعادة محاولة بها
+                res["fatal"] = True      # إعادة التحميل تبدأ التحدي من جديد، فلا إعادة محاولة بهذه الجلسة
+                _REFUSED_HOSTS[host] = _REFUSED_HOSTS.get(host, 0) + 1
+                left = SB_HOST_GIVEUP - _REFUSED_HOSTS[host]
+                res["error"] += (f" — سيُعاد تشغيل المتصفح والمحاولة ثانيةً ({left} محاولة متبقية)"
+                                 if left > 0 else " — الموقع لم يقبل التحقق الآلي بعد متصفحات نظيفة متكررة؛ أُوقفت محاولاته")
+                break
             res["ok"], res["html"] = True, html
+            _REFUSED_HOSTS.pop(host, None)
+            _pause(0.6, 0.5)
+            _human_mouse(sb)
             cur_url = _first_ok(sb, ["cdp.get_current_url", "get_current_url"], None)
             res["final_url"] = cur_url
             if not _landed_on_requested(url, cur_url):
@@ -981,7 +1062,7 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
                 if not diag.get("rc"):
                     res["fatal"] = True
                     break
-                time.sleep(3)
+                _pause(3)
                 continue
             _t1 = time.monotonic()
             dom_urls, infos = collect_dom_images_sb(sb, page_url)
@@ -1032,7 +1113,8 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
             res["ok"] = False
             res["error"] = f"{type(e).__name__}: {e}"[:300]
             res["restart"] = True      # استثناء غير متوقع ← المتصفح مشتبه به
-        time.sleep(3)
+        if attempt <= retries:
+            _pause(3 * attempt)
     if res.get("ok") and not res.get("images"):
         res["ok"] = False
     if res.get("ok"):
@@ -1055,9 +1137,12 @@ def fetch_pages_via_seleniumbase(urls: list[str], *, wait_sec: float = DEFAULT_W
     """متصفح واحد لكل الروابط تسلسليًا (cf_clearance تبقى صالحة فيُحَل التحدي مرة واحدة غالبًا)."""
     from seleniumbase import SB
     results: dict = {}
+    _REFUSED_HOSTS.clear()
     with SB(**_sb_kwargs(proxy)) as sb:
         activated = False
-        for url in urls:
+        for i, url in enumerate(urls):
+            if i:
+                _pause(SB_PAGE_DELAY, 0.6)
             res, activated = _fetch_one(sb, url, activated=activated, wait_sec=wait_sec,
                                         retries=retries, download_images=download_images,
                                         no_referer=no_referer)
@@ -1084,6 +1169,7 @@ class SBSession:
 
     def _start(self):
         from seleniumbase import SB
+        _REFUSED_HOSTS.clear()
         self._cm = SB(**_sb_kwargs(self._proxy))
         self._sb = self._cm.__enter__()
         self._activated, self._count = False, 0
@@ -1101,6 +1187,8 @@ class SBSession:
             self._stop()
         if self._sb is None:
             self._start()
+        elif self._count:
+            _pause(SB_PAGE_DELAY, 0.6)
         res, self._activated = _fetch_one(self._sb, url, activated=self._activated, wait_sec=wait_sec,
                                           retries=retries, download_images=download_images,
                                           no_referer=no_referer)
