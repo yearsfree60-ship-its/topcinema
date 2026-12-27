@@ -906,7 +906,9 @@ def _click_turnstile_box(sb) -> str:
 
 
 _RAY_RE = re.compile(r"Ray ID:\s*(?:<code>)?\s*([0-9a-f]{16})")
-SB_REJECT_GRACE = max(5.0, float(os.environ.get("SB_REJECT_GRACE", "12") or 12))
+SB_AFTER_WAIT = max(20.0, float(os.environ.get("SB_AFTER_WAIT", "90") or 90))   # مهلة بعد كل نقرة/إعادة تحميل
+SB_BOX_SETTLE = max(2.0, float(os.environ.get("SB_BOX_SETTLE", "6") or 6))       # ثبات المربع الجديد قبل نقره
+SB_MAX_CLICKS = max(1, int(os.environ.get("SB_MAX_CLICKS", "3") or 3))
 SB_QUIET_AFTER_CLICK = max(0.0, float(os.environ.get("SB_QUIET_AFTER_CLICK", "10") or 10))
 SB_POLL_SEC = max(0.25, float(os.environ.get("SB_POLL_SEC", "1.5") or 1.5))
 SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "true").strip().lower() == "true"
@@ -936,7 +938,7 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     deadline = t0 + wait_sec
     next_solve = t0 + _jitter(6.0, 0.2)
     solves, html, last_state = 0, "", None
-    ray0, reject_at, reloads = "", None, 0
+    ray0, seen_ray, box_at, reloaded = "", "", None, False
     _LAST["rejected"], _LAST["ray_at_click"] = False, ""
     _TIMELINE.clear()
     _note_state(0.0, "start", "", "", _has_clearance(sb))
@@ -954,28 +956,34 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
             _note_state(now - t0, "state", title, ray)
         if now >= deadline:
             return False, html, round(now - t0, 2)
-        # Ray جديد بعد النقر: إن صدر cf_clearance نعيد تحميل الصفحة مرة، وإلا نمهل ثم نتوقف
+        # Ray جديد بعد النقر: ننتظر حتى تُفتح الصفحة أو يظهر مربع جديد (ثم ننقره)
         if ray0 and ray and ray != ray0:
-            if reloads < 2:
-                reloads += 1
-                clearance = _has_clearance(sb)
-                _note_state(now - t0, "new_ray", title, ray, clearance)
-                if clearance and SB_RELOAD_ON_CLEARANCE:
-                    _pause(3.0, 0.2)
-                    try:
-                        sb.cdp.get(sb.cdp.get_current_url() if hasattr(sb.cdp, "get_current_url") else "")
-                        _note_state(time.monotonic() - t0, "reload", title, ray, True)
-                        ray0 = ""      # ننتظر Ray جديدًا بعد إعادة التحميل، لا نعيد النقر
-                        deadline = max(deadline, time.monotonic() + SB_QUIET_AFTER_CLICK + 15)   # مهلة كافية للحكم على النتيجة
-                        _pause(SB_QUIET_AFTER_CLICK, 0.1)
-                        continue
-                    except Exception as e:
-                        _CLICK_LOG.append(f"reload: {type(e).__name__}: {e}"[:200])
-            reject_at = reject_at or now + SB_REJECT_GRACE
-            if now >= reject_at:
-                _LAST["rejected"] = True
-                return False, html, round(now - t0, 2)
-        if now >= next_solve and solves < 1:   # نقرة واحدة: تكرارها يعيد التحدي من جديد
+            if ray != seen_ray:
+                seen_ray, box_at = ray, None
+                _note_state(now - t0, "new_ray", title, ray, _has_clearance(sb))
+            if not reloaded and SB_RELOAD_ON_CLEARANCE and _has_clearance(sb):
+                reloaded = True
+                _pause(3.0, 0.2)
+                try:
+                    sb.cdp.get(sb.cdp.get_current_url())
+                    _note_state(time.monotonic() - t0, "reload", title, ray, True)
+                    deadline = max(deadline, time.monotonic() + SB_AFTER_WAIT)
+                    _pause(SB_QUIET_AFTER_CLICK, 0.1)
+                    continue
+                except Exception as e:
+                    _CLICK_LOG.append(f"reload: {type(e).__name__}: {e}"[:200])
+            if _sb_eval(sb, _MARK_TURNSTILE_JS):
+                if box_at is None:       # مهلة استقرار: قد يختفي المربع ويُحَل وحده
+                    box_at = now + SB_BOX_SETTLE
+                    _note_state(now - t0, "new_box", title, ray)
+                elif now >= box_at:
+                    if solves >= SB_MAX_CLICKS:
+                        _LAST["rejected"] = True
+                        return False, html, round(now - t0, 2)
+                    ray0, next_solve = "", now          # انقر المربع الجديد الآن
+            else:
+                box_at = None
+        if not ray0 and now >= next_solve and solves < SB_MAX_CLICKS:   # لا نقرة ثانية على التحدي نفسه
             clicked, had_clearance = True, _has_clearance(sb)   # قبل النقر
             try:                                    # فأرة حقيقية لا أحداث CDP
                 note = _click_turnstile_box(sb)
@@ -991,6 +999,8 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
             _CLICK_LOG.append(f"{solves}: {note}")
             print(f"  🖱️ [SB] محاولة الحل: {note}")
             next_solve = time.monotonic() + _jitter(3.0, 0.2)
+            if clicked:
+                deadline = max(deadline, time.monotonic() + SB_AFTER_WAIT)
             if clicked:     # صمت تام بعد النقر: لا أوامر CDP أثناء تقييم Cloudflare
                 _note_state(time.monotonic() - t0, "click", title, ray, had_clearance)
                 _pause(SB_QUIET_AFTER_CLICK, 0.1)
