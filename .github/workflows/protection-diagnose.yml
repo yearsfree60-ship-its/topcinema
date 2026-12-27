@@ -1,0 +1,48 @@
+name: تشخيص حماية موقع
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "رابط صفحة الفصل"
+        required: true
+        type: string
+      try_solve:
+        description: "تجربة حل التحدي مع خط زمني"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [direct, warp]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: المتطلبات
+        run: |
+          pip install -q seleniumbase curl_cffi "requests[socks]" playwright playwright-stealth pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb
+      - name: التشخيص
+        env:
+          TARGET_URL: ${{ inputs.url }}
+          TRY_SOLVE: ${{ inputs.try_solve }}
+          NET_MODE: ${{ matrix.mode }}
+          PYTHONUNBUFFERED: "1"
+        run: python protect_diag.py
+      - name: رفع النتائج
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: diag-${{ matrix.mode }}-run${{ github.run_number }}
+          path: diag_out
+          if-no-files-found: warn
