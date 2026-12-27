@@ -814,7 +814,8 @@ def _capture_failure(sb, url: str, res: dict) -> None:
             "waited_sec": res.get("waited_sec"),
             "user_agent": _first_ok(sb, ["cdp.get_user_agent"], None),
             "cookie_names": sorted({c["name"] for c in _cookies_dict(sb)}),   # الأسماء فقط، لا القيم
-            "runner_network": _runner_ip_info(),
+            "runner_network": _runner_ip_info(),   # شبكة الخادم نفسه لا البروكسي
+            "proxy_env": bool(os.environ.get("SB_PROXY", "").strip()),
             "visible_text": text,
             "solve_attempts": list(_CLICK_LOG),
             "timeline": list(_TIMELINE),
@@ -907,7 +908,7 @@ _RAY_RE = re.compile(r"Ray ID:\s*(?:<code>)?\s*([0-9a-f]{16})")
 SB_REJECT_GRACE = max(5.0, float(os.environ.get("SB_REJECT_GRACE", "12") or 12))
 SB_QUIET_AFTER_CLICK = max(0.0, float(os.environ.get("SB_QUIET_AFTER_CLICK", "10") or 10))
 SB_POLL_SEC = max(0.25, float(os.environ.get("SB_POLL_SEC", "1.5") or 1.5))
-SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "true").strip().lower() == "true"
+SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "false").strip().lower() == "true"
 _TIMELINE: list[dict] = []
 _LAST = {"rejected": False}   # Cloudflare بدّل التحدي بآخر جديد بعد النقر
 
@@ -937,6 +938,7 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     ray0, reject_at, reloaded = "", None, False
     _LAST["rejected"], _LAST["ray_at_click"] = False, ""
     _TIMELINE.clear()
+    _note_state(0.0, "start", "", "", _has_clearance(sb))
     while True:
         title = _cdp_only(sb, "get_title", "") or ""
         html = _cdp_only(sb, "get_page_source", "") or ""
@@ -971,7 +973,7 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
                 _LAST["rejected"] = True
                 return False, html, round(now - t0, 2)
         if now >= next_solve and solves < 1:   # نقرة واحدة: تكرارها يعيد التحدي من جديد
-            clicked = True
+            clicked, had_clearance = True, _has_clearance(sb)   # قبل النقر
             try:                                    # فأرة حقيقية لا أحداث CDP
                 note = _click_turnstile_box(sb)
                 if note.startswith("لم يُعثر"):
@@ -987,7 +989,7 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
             print(f"  🖱️ [SB] محاولة الحل: {note}")
             next_solve = time.monotonic() + _jitter(3.0, 0.2)
             if clicked:     # صمت تام بعد النقر: لا أوامر CDP أثناء تقييم Cloudflare
-                _note_state(time.monotonic() - t0, "click", title, ray)
+                _note_state(time.monotonic() - t0, "click", title, ray, had_clearance)
                 _pause(SB_QUIET_AFTER_CLICK, 0.1)
                 continue
         time.sleep(_jitter(SB_POLL_SEC, 0.2))
@@ -1151,6 +1153,7 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
 
 def _sb_kwargs(proxy: str | None) -> dict:
     kw = {"uc": True, "test": True, "locale": "en", "xvfb": True}
+    proxy = proxy or os.environ.get("SB_PROXY", "").strip() or None   # user:pass@host:port
     if proxy:
         kw["proxy"] = proxy
     return kw
