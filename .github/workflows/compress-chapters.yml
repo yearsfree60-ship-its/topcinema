@@ -367,12 +367,24 @@ jobs:
         timeout-minutes: 8
         run: |
           python - <<'PY'
-          import os, diagnostics
-          info = diagnostics._warp_setup_sync()
-          print("WARP ok:", info.get("ok"), "| state:", info.get("warp_state"),
-                "| ip:", info.get("egress_ip"), "| error:", info.get("error"))
-          if info.get("ok"):
-              with open(os.environ["GITHUB_ENV"], "a") as f:
+          import os
+          status, ok = "", False
+          try:
+              import diagnostics
+              info = diagnostics._warp_setup_sync()
+              ok = bool(info.get("ok"))
+              bad = [x for x in info.get("steps", []) if isinstance(x, dict) and not x.get("ok")]
+              status = (f"ok={ok} state={info.get('warp_state')} ip={info.get('egress_ip')} "
+                        f"error={info.get('error')} failed_steps={str(bad)[:600]}")
+          except Exception as e:
+              status = f"ok=False exception={type(e).__name__}: {e}"
+          status = " ".join(status.split())
+          print("WARP", status)
+          if not ok:
+              print("::warning::WARP لم يعمل: " + status[:300])
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as f:
+              f.write(f"WARP_STATUS={status}\n")
+              if ok:
                   f.write("WARP_PROXY=socks5://127.0.0.1:40000\n")
           PY
 
