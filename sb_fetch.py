@@ -764,26 +764,6 @@ def _clicked_box() -> bool:
     return any("نقر فأرة" in n for n in _CLICK_LOG)
 
 
-def _guess_reason(title: str, html: str, res: dict) -> str:
-    """تخمين سبب الفشل من محتوى الصفحة. الصورة هي المرجع النهائي."""
-    low, t = html.lower(), title.lower()
-    if "just a moment" in t and _clicked_box():
-        return "رفض Cloudflare: نُقر مربع التحقق ثم بقيت صفحة التحدي. ليس عطلًا في الكود"
-    if "sorry, you have been blocked" in low or "you have been blocked" in low:
-        return "حظر نهائي من الحماية (WAF/IP): لا يفيد الانتظار ولا النقر، المطلوب تغيير عنوان IP"
-    if "error 1015" in low or "you are being rate limited" in low:
-        return "تقييد معدل الطلبات (rate limit)"
-    if "just a moment" in t or "cf-chl" in low or "challenge-platform/h/" in low and "cf_chl_opt" in low:
-        if "challenges.cloudflare.com" in low or "cf-turnstile" in low:
-            return "تحدي Cloudflare مع Turnstile لم يُحَل (غالبًا بسبب سمعة IP لخادم التشغيل)"
-        return "صفحة تحدي Cloudflare عالقة دون ظهور مربع التحقق (غالبًا رفض بسبب سمعة IP)"
-    if res.get("final_url") and "أُعيد التوجيه" in (res.get("error") or ""):
-        return "تحويل إلى صفحة أخرى (الفصل غير موجود أو تغيّر رابطه)"
-    if not html:
-        return "تعذّرت قراءة الصفحة (المتصفح انهار أو لم يحمّل شيئًا)"
-    return "غير مصنَّف: راجع الصورة وملف HTML"
-
-
 def _runner_ip_info() -> dict:
     try:
         d = requests.get("https://ipinfo.io/json", timeout=6).json()
@@ -827,9 +807,9 @@ def _capture_failure(sb, url: str, res: dict) -> None:
             "url": url,
             "final_url": _first_ok(sb, ["cdp.get_current_url", "get_current_url"], None),
             "error": res.get("error"),
-            "reason_guess": _guess_reason(title, html, res),
             "title": title,
-            "classification": _classify_challenge_html(html) if html else None,
+            "ray_id_at_click": _LAST.get("ray_at_click") or None,
+            "ray_id_final": _ray(html) or None,
             "turnstile_in_html": "challenges.cloudflare.com" in html or "cf-turnstile" in html,
             "waited_sec": res.get("waited_sec"),
             "user_agent": _first_ok(sb, ["cdp.get_user_agent"], None),
@@ -837,6 +817,7 @@ def _capture_failure(sb, url: str, res: dict) -> None:
             "runner_network": _runner_ip_info(),
             "visible_text": text,
             "solve_attempts": list(_CLICK_LOG),
+            "timeline": list(_TIMELINE),
             "screenshot": shot.name if has_shot else None,
             "screenshot_errors": shot_err,
         }
@@ -854,14 +835,14 @@ def _capture_failure(sb, url: str, res: dict) -> None:
         if rel_zip not in _DIAG_FILES:
             _DIAG_FILES.append(rel_zip)
 
-        print(f"  🔎 [SB] سبب الفشل المرجَّح: {report['reason_guess']}")
+        print(f"  [SB] error={res.get('error')!r} waited={report['waited_sec']} ray_at_click={report['ray_id_at_click']} ray_final={report['ray_id_final']}")
         print(f"     العنوان: {title!r} | الشبكة: {report['runner_network'].get('org')}")
         print(f"     نص الصفحة: {' '.join(text.split())[:300]}")
         print(f"     📦 التقرير: {zip_path}" + ("" if has_shot else f" (تعذّرت الصورة: {shot_err})"))
         summary = os.environ.get("GITHUB_STEP_SUMMARY")
         if summary:
             with open(summary, "a", encoding="utf-8") as fh:
-                fh.write(f"\n### ❌ {url}\n- {report['reason_guess']}\n- `{res.get('error')}`\n")
+                fh.write(f"\n### ❌ {url}\n- `{res.get('error')}`\n")
                 repo = os.environ.get("GITHUB_REPOSITORY")
                 if repo and GIT_COMMIT_DIR:
                     rel = zip_path.relative_to(Path(GIT_COMMIT_DIR).resolve()).as_posix()
@@ -922,12 +903,40 @@ def _click_turnstile_box(sb) -> str:
     return f"نقر فأرة على الشاشة ({x:.0f},{y:.0f}) — الصندوق بالصفحة {box}"
 
 
+_RAY_RE = re.compile(r"Ray ID:\s*(?:<code>)?\s*([0-9a-f]{16})")
+SB_REJECT_GRACE = max(5.0, float(os.environ.get("SB_REJECT_GRACE", "12") or 12))
+SB_QUIET_AFTER_CLICK = max(0.0, float(os.environ.get("SB_QUIET_AFTER_CLICK", "10") or 10))
+SB_POLL_SEC = max(0.25, float(os.environ.get("SB_POLL_SEC", "1.5") or 1.5))
+SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "true").strip().lower() == "true"
+_TIMELINE: list[dict] = []
+_LAST = {"rejected": False}   # Cloudflare بدّل التحدي بآخر جديد بعد النقر
+
+
+def _ray(html: str) -> str:
+    m = _RAY_RE.search(html or "")
+    return m.group(1) if m else ""
+
+
+def _has_clearance(sb) -> bool:
+    try:
+        return any(c["name"] == "cf_clearance" for c in _cookies_dict(sb))
+    except Exception:
+        return False
+
+
+def _note_state(t: float, event: str, title: str, ray: str, clearance=None) -> None:
+    """خط زمني خام يُضاف لتقرير الفشل."""
+    _TIMELINE.append({"t": round(t, 1), "event": event, "title": title, "ray": ray, "cf_clearance": clearance})
+
+
 def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     t0 = time.monotonic()
     deadline = t0 + wait_sec
     next_solve = t0 + _jitter(6.0, 0.2)
-    solves = 0
-    html = ""
+    solves, html, last_state = 0, "", None
+    ray0, reject_at, reloaded = "", None, False
+    _LAST["rejected"], _LAST["ray_at_click"] = False, ""
+    _TIMELINE.clear()
     while True:
         title = _cdp_only(sb, "get_title", "") or ""
         html = _cdp_only(sb, "get_page_source", "") or ""
@@ -936,11 +945,34 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
                 and (_READING_HTML_RE.search(html) or not _looks_like_challenge_html(html)):
             return True, html, round(time.monotonic() - t0, 2)
         now = time.monotonic()
+        ray = _ray(html)
+        if (title, ray) != last_state:
+            last_state = (title, ray)
+            _note_state(now - t0, "state", title, ray)
         if now >= deadline:
             return False, html, round(now - t0, 2)
+        # Ray جديد بعد النقر: إن صدر cf_clearance نعيد تحميل الصفحة مرة، وإلا نمهل ثم نتوقف
+        if ray0 and ray and ray != ray0:
+            if not reloaded:
+                reloaded = True
+                clearance = _has_clearance(sb)
+                _note_state(now - t0, "new_ray", title, ray, clearance)
+                if clearance and SB_RELOAD_ON_CLEARANCE:
+                    _pause(3.0, 0.2)
+                    try:
+                        sb.cdp.reload()
+                        _note_state(time.monotonic() - t0, "reload", title, ray, True)
+                        _pause(SB_QUIET_AFTER_CLICK, 0.1)
+                        continue
+                    except Exception as e:
+                        _CLICK_LOG.append(f"reload: {type(e).__name__}: {e}"[:200])
+            reject_at = reject_at or now + SB_REJECT_GRACE
+            if now >= reject_at:
+                _LAST["rejected"] = True
+                return False, html, round(now - t0, 2)
         if now >= next_solve and solves < 1:   # نقرة واحدة: تكرارها يعيد التحدي من جديد
             clicked = True
-            try:                                    # فأرة حقيقية لا أحداث CDP (الأخيرة أسهل كشفًا)
+            try:                                    # فأرة حقيقية لا أحداث CDP
                 note = _click_turnstile_box(sb)
                 if note.startswith("لم يُعثر"):
                     _human_mouse(sb)
@@ -950,13 +982,15 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
                 clicked = False                     # لم تحدث نقرة: نعيد المحاولة لاحقًا
                 note = f"{type(e).__name__}: {e}"[:200]
             solves += int(clicked)
+            ray0 = _LAST["ray_at_click"] = ray if clicked else ""
             _CLICK_LOG.append(f"{solves}: {note}")
             print(f"  🖱️ [SB] محاولة الحل: {note}")
-            next_solve = time.monotonic() + _jitter(8.0 if clicked else 3.0, 0.2)
-        try:
-            sb.sleep(0.25)
-        except Exception:
-            time.sleep(0.25)
+            next_solve = time.monotonic() + _jitter(3.0, 0.2)
+            if clicked:     # صمت تام بعد النقر: لا أوامر CDP أثناء تقييم Cloudflare
+                _note_state(time.monotonic() - t0, "click", title, ray)
+                _pause(SB_QUIET_AFTER_CLICK, 0.1)
+                continue
+        time.sleep(_jitter(SB_POLL_SEC, 0.2))
 
 
 def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
@@ -972,7 +1006,7 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
     _t0 = time.monotonic()
     host = urlparse(url).netloc
     if _REFUSED_HOSTS.get(host, 0) >= SB_HOST_GIVEUP:
-        res["error"] = f"تُخطّي: الموقع {host} رفض التحقق الآلي {SB_HOST_GIVEUP} مرات متتالية"
+        res["error"] = f"تُخطّي: {host} (عداد الفشل {_REFUSED_HOSTS[host]}/{SB_HOST_GIVEUP})"
         res["fatal"] = True
         return res, activated
     for attempt in range(1, retries + 2):
@@ -996,13 +1030,14 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
             ok, html, waited = _wait_resolved(sb, wait_sec)
             res["waited_sec"] = waited
             if not ok:
-                res["error"] = f"لم يُحَل التحدي خلال {wait_sec:.0f}ث"
-                res["restart"] = True    # قد تكون الجلسة نفسها قد كُشفت؛ لا فائدة من إعادة محاولة بها
-                res["fatal"] = True      # إعادة التحميل تبدأ التحدي من جديد، فلا إعادة محاولة بهذه الجلسة
-                _REFUSED_HOSTS[host] = _REFUSED_HOSTS.get(host, 0) + 1
-                left = SB_HOST_GIVEUP - _REFUSED_HOSTS[host]
-                res["error"] += (f" (متبقٍّ {left} قبل تخطي الموقع)"
-                                 if left > 0 else " — الموقع لم يقبل التحقق الآلي بعد محاولات متتالية؛ أُوقفت محاولاته")
+                res["restart"] = True
+                res["fatal"] = True      # إعادة التحميل تبدأ التحدي من جديد
+                if _LAST["rejected"]:    # رفض صريح: لا فائدة من طرق الموقع ثانيةً في هذه التشغيلة
+                    _REFUSED_HOSTS[host] = SB_HOST_GIVEUP
+                    res["error"] = "تغيّر Ray ID بعد النقر وبقيت صفحة التحدي"
+                else:
+                    _REFUSED_HOSTS[host] = _REFUSED_HOSTS.get(host, 0) + 1
+                    res["error"] = f"لم يُحَل التحدي خلال {wait_sec:.0f}ث"
                 break
             res["ok"], res["html"] = True, html
             _REFUSED_HOSTS.pop(host, None)
