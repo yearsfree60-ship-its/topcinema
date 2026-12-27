@@ -359,10 +359,28 @@ jobs:
           mkdir -p output-worktree/output
           echo "OUTPUT_WORKTREE=$(pwd)/output-worktree" >> "$GITHUB_ENV"
 
+      # [اختبار مجاني] متصفح SeleniumBase فقط يخرج عبر Cloudflare WARP (وضع proxy محلي).
+      # لتعطيله: متغير مستودع SB_WARP=0. فشل الإعداد لا يوقف التشغيلة.
+      - name: تشغيل WARP لمتصفح SeleniumBase
+        if: vars.SB_WARP != '0' && contains(inputs.chapter_urls, 'starzmanga.org')
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          python - <<'PY'
+          import os, diagnostics
+          info = diagnostics._warp_setup_sync()
+          print("WARP ok:", info.get("ok"), "| state:", info.get("warp_state"),
+                "| ip:", info.get("egress_ip"), "| error:", info.get("error"))
+          if info.get("ok"):
+              with open(os.environ["GITHUB_ENV"], "a") as f:
+                  f.write("WARP_PROXY=socks5://127.0.0.1:40000\n")
+          PY
+
       - name: تشغيل الضغط
         timeout-minutes: 215   # أقل من timeout الـjob (240) ليبقى وقت للدفع الاحتياطي عند بلوغ الحد
         env:
           CHAPTER_URLS: ${{ inputs.chapter_urls }}
+          SB_PROXY: ${{ secrets.SB_PROXY || env.WARP_PROXY }}   # بروكسي خاص إن وُجد، وإلا WARP
           SITE_PROFILE: ${{ inputs.site }}
           WAYBACK_ACCESS_KEY: ${{ secrets.WAYBACK_ACCESS_KEY }}
           WAYBACK_SECRET_KEY: ${{ secrets.WAYBACK_SECRET_KEY }}
@@ -387,7 +405,7 @@ jobs:
           GEMINI_TRANSLATION_MODEL: ${{ inputs.translation_model }}
           WATERMARK_TEXTS: ${{ inputs.watermark_texts }}
           DEEP_DIAGNOSTIC: ${{ inputs.deep_diagnostic }}
-          BYPASS_LAB_WARP: ${{ inputs.bypass_lab_warp }}
+          BYPASS_LAB_WARP: ${{ env.WARP_PROXY == '' && inputs.bypass_lab_warp }}
           # [مُزال كمدخل] حدّ GitHub الأقصى 25 مدخلًا لـworkflow_dispatch؛ أُفرِغ مكانه لمدخل source_korean. القيمة الافتراضية السابقة (false = التوقف عند أول فائز) ثابتة هنا.
           BYPASS_LAB_TEST_ALL: 'false'
           OTX_API_KEY: ${{ secrets.OTX_API_KEY }}
