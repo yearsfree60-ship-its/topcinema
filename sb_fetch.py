@@ -909,7 +909,7 @@ _RAY_RE = re.compile(r"Ray ID:\s*(?:<code>)?\s*([0-9a-f]{16})")
 SB_REJECT_GRACE = max(5.0, float(os.environ.get("SB_REJECT_GRACE", "12") or 12))
 SB_QUIET_AFTER_CLICK = max(0.0, float(os.environ.get("SB_QUIET_AFTER_CLICK", "10") or 10))
 SB_POLL_SEC = max(0.25, float(os.environ.get("SB_POLL_SEC", "1.5") or 1.5))
-SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "false").strip().lower() == "true"
+SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "true").strip().lower() == "true"
 _TIMELINE: list[dict] = []
 _LAST = {"rejected": False}   # Cloudflare بدّل التحدي بآخر جديد بعد النقر
 
@@ -936,7 +936,7 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     deadline = t0 + wait_sec
     next_solve = t0 + _jitter(6.0, 0.2)
     solves, html, last_state = 0, "", None
-    ray0, reject_at, reloaded = "", None, False
+    ray0, reject_at, reloads = "", None, 0
     _LAST["rejected"], _LAST["ray_at_click"] = False, ""
     _TIMELINE.clear()
     _note_state(0.0, "start", "", "", _has_clearance(sb))
@@ -956,15 +956,17 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
             return False, html, round(now - t0, 2)
         # Ray جديد بعد النقر: إن صدر cf_clearance نعيد تحميل الصفحة مرة، وإلا نمهل ثم نتوقف
         if ray0 and ray and ray != ray0:
-            if not reloaded:
-                reloaded = True
+            if reloads < 2:
+                reloads += 1
                 clearance = _has_clearance(sb)
                 _note_state(now - t0, "new_ray", title, ray, clearance)
                 if clearance and SB_RELOAD_ON_CLEARANCE:
                     _pause(3.0, 0.2)
                     try:
-                        sb.cdp.reload()
+                        sb.cdp.get(sb.cdp.get_current_url() if hasattr(sb.cdp, "get_current_url") else "")
                         _note_state(time.monotonic() - t0, "reload", title, ray, True)
+                        ray0 = ""      # ننتظر Ray جديدًا بعد إعادة التحميل، لا نعيد النقر
+                        deadline = max(deadline, time.monotonic() + SB_QUIET_AFTER_CLICK + 15)   # مهلة كافية للحكم على النتيجة
                         _pause(SB_QUIET_AFTER_CLICK, 0.1)
                         continue
                     except Exception as e:
