@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """تشخيص حماية موقع: يجمع بيانات خام فقط في diag_out/ (دون استنتاجات ودون تنزيل محتوى)."""
-import json, os, re, socket, sys, time, traceback
+import json, os, platform, re, socket, ssl, subprocess, sys, time, traceback
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -79,6 +79,111 @@ def http_probes():
     return rows
 
 
+def public_api():
+    """ما يقدمه الموقع علنًا دون تحدٍّ: فهرس REST فقط (أسماء المسارات) وأنماط روابط الصور في الرئيسية."""
+    from curl_cffi import requests as curl
+    px = {"https": PROXY, "http": PROXY} if PROXY else None
+    get = lambda u: curl.get(u, impersonate="chrome", proxies=px, timeout=25)
+    out = {}
+    r = get(f"{BASE}/wp-json/")
+    out["wp_json_status"] = r.status_code
+    if r.status_code == 200:
+        d = r.json()
+        out["namespaces"], out["routes"] = d.get("namespaces"), sorted(d.get("routes", {}))[:300]
+    r = get(f"{BASE}/")
+    out["home_status"] = r.status_code
+    out["home_images"] = re.findall(r'(?:data-src|src)="(https?://[^"]+\.(?:jpe?g|png|webp))"', r.text)[:8]
+    return out
+
+
+def environment():
+    from importlib.metadata import version
+    def cmd(*a):
+        try:
+            return subprocess.run(a, capture_output=True, text=True, timeout=20).stdout.strip()[:300]
+        except Exception as e:
+            return type(e).__name__
+    pk = {}
+    for n in ("seleniumbase", "curl_cffi", "playwright", "requests", "PyAutoGUI"):
+        try:
+            pk[n] = version(n)
+        except Exception:
+            pk[n] = None
+    ctx = ssl.create_default_context()
+    with socket.create_connection((P.hostname, 443), timeout=15) as raw, ctx.wrap_socket(raw, server_hostname=P.hostname) as t:
+        cert = t.getpeercert()
+        tls = {"version": t.version(), "cipher": t.cipher()[0], "cert_issuer": str(cert.get("issuer")),
+               "cert_until": cert.get("notAfter")}
+    return {"python": platform.python_version(), "os": platform.platform(), "packages": pk,
+            "chrome": cmd("google-chrome", "--version"), "site_tls_from_runner": tls,
+            "tz_env": os.environ.get("TZ"), "sb_env": {k: v for k, v in os.environ.items()
+                                                      if k.startswith("SB_") and "PROXY" not in k}}
+
+
+def extra_probes():
+    """مسارات علنية إضافية + تنزيل صورة واحدة من الرئيسية (الترويسات والحالة فقط) + تكرار طلب الفصل."""
+    from curl_cffi import requests as curl
+    px = {"https": PROXY, "http": PROXY} if PROXY else None
+    parts = [x for x in P.path.split("/") if x]
+    manga = f"{BASE}/{'/'.join(parts[:-1])}/" if len(parts) > 1 else f"{BASE}/"
+    slug = parts[-2] if len(parts) > 1 else ""
+    urls = [("manga_page", manga), ("sitemap", f"{BASE}/sitemap_index.xml"),
+            ("admin_ajax_get", f"{BASE}/wp-admin/admin-ajax.php"),
+            ("search_api", f"{BASE}/wp-json/wp/v2/search?search={slug.replace('-', '+')}&per_page=5"),
+            ("types_api", f"{BASE}/wp-json/wp/v2/types"),
+            ("manga_api", f"{BASE}/wp-json/wp/v2/wp-manga?slug={slug}")]
+    urls += [(f"chapter_repeat_{i}", URL) for i in (1, 2, 3)]
+    for u in (REPORT.get("public_api", {}).get("home_images") or [])[:1]:
+        urls.append(("home_image", u))
+    rows = []
+    for name, u in urls:
+        row = {"name": name, "url": u}
+        try:
+            t0 = time.time()
+            r = curl.get(u, impersonate="chrome", proxies=px, timeout=25, headers={"Referer": f"{BASE}/"})
+            row.update(status=r.status_code, sec=round(time.time() - t0, 2), bytes=len(r.content),
+                       headers={k: r.headers[k][:200] for k in HEADERS if k in r.headers and k != "set-cookie"})
+            if "text" in r.headers.get("content-type", "") or "json" in r.headers.get("content-type", ""):
+                row.update(page_facts(r.text))
+                if r.status_code == 200 and "json" in r.headers.get("content-type", ""):
+                    row["body"] = r.text[:800]
+                if name == "manga_page" and r.status_code == 200:
+                    row["chapter_links"] = re.findall(r'href="([^"]*/manga/[^"]+/\d+[^"]*)"', r.text)[:6]
+        except Exception as e:
+            row["exception"] = f"{type(e).__name__}: {e}"[:200]
+        rows.append(row)
+        time.sleep(2)
+    return rows
+
+
+# يلتقط رسائل Turnstile (أحداث وأكواد الخطأ) ويحفظها في sessionStorage فتبقى بعد إعادة التحميل
+LISTEN_JS = """(() => { if (window.__tsl) return 1; window.__tsl = 1;
+  addEventListener('message', e => { try { if (!String(e.origin).includes('challenges.cloudflare.com')) return;
+    const d = typeof e.data === 'string' ? {raw: e.data} : (e.data || {}), o = {t: Date.now()};
+    for (const k in d) { const v = d[k]; o[k] = typeof v === 'string' && v.length > 40 ? '<len ' + v.length + '>'
+        : (v && typeof v === 'object') ? Object.keys(v).join(',').slice(0, 80) : v; }
+    const a = JSON.parse(sessionStorage.getItem('__ts') || '[]'); a.push(o);
+    sessionStorage.setItem('__ts', JSON.stringify(a.slice(-80))); } catch (x) {} }); return 1 })()"""
+
+DEEP_JS = """(async () => { const r = {}; const t = async (k, f) => { try { r[k] = await f() } catch (e) { r[k] = 'ERR ' + e.message } };
+  await t('uaHigh', () => navigator.userAgentData.getHighEntropyValues(['architecture','bitness','platformVersion','fullVersionList','model']));
+  await t('notifications', async () => [Notification.permission, (await navigator.permissions.query({name:'notifications'})).state]);
+  await t('mediaDevices', async () => (await navigator.mediaDevices.enumerateDevices()).map(d => d.kind));
+  await t('voices', () => speechSynthesis.getVoices().length);
+  await t('codecs', () => ({h264: document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E"'),
+     aac: document.createElement('audio').canPlayType('audio/mp4; codecs="mp4a.40.2"')}));
+  await t('fonts', () => ['Arial','Helvetica','Times New Roman','Segoe UI','Ubuntu','DejaVu Sans','Noto Color Emoji']
+     .filter(f => { const c = document.createElement('canvas').getContext('2d'); c.font = '72px monospace';
+       const w = c.measureText('mmmmmlli').width; c.font = '72px "' + f + '", monospace'; return c.measureText('mmmmmlli').width !== w }));
+  await t('connection', () => navigator.connection && [navigator.connection.effectiveType, navigator.connection.rtt]);
+  await t('media', () => ['(pointer: fine)','(hover: hover)','(prefers-color-scheme: dark)'].map(q => [q, matchMedia(q).matches]));
+  await t('webgpu', async () => navigator.gpu ? !!(await navigator.gpu.requestAdapter()) : null);
+  await t('worker', () => new Promise(ok => { const w = new Worker(URL.createObjectURL(new Blob(
+     ['postMessage([navigator.userAgent, navigator.webdriver, navigator.hardwareConcurrency, navigator.languages])'])));
+     w.onmessage = e => ok(e.data); setTimeout(() => ok('timeout'), 3000) }));
+  return JSON.stringify(r) })()"""
+
+
 FINGERPRINT_JS = """(() => {
   const g = (() => { try { const c = document.createElement('canvas').getContext('webgl');
     const d = c.getExtension('WEBGL_debug_renderer_info');
@@ -96,7 +201,9 @@ FINGERPRINT_JS = """(() => {
 PAGE_JS = """(() => JSON.stringify({
   title: document.title, iframes: [...document.querySelectorAll('iframe')].map(f => f.src.slice(0, 200)),
   turnstile_input: !!document.querySelector('[name="cf-turnstile-response"]'),
-  opts: window._cf_chl_opt ? Object.fromEntries(['cType','cZone','cRay','cvId','cH'].map(k => [k, String(window._cf_chl_opt[k]||'').slice(0,80)])) : null,
+  opts: window._cf_chl_opt ? Object.fromEntries(Object.entries(window._cf_chl_opt).map(([k, v]) => [k, typeof v === 'function' ? 'fn' : String(v).slice(0, 40)])) : null,
+  nav: performance.getEntriesByType('navigation').map(n => [n.responseStatus || 0, n.nextHopProtocol, Math.round(n.duration), n.type]),
+  widgets: [...document.querySelectorAll('[id^="cf-chl-widget"], [name="cf-turnstile-response"]')].map(e => { const p = e.parentElement.getBoundingClientRect(); return [e.id, (e.value || '').length, Math.round(p.x), Math.round(p.y), Math.round(p.width), Math.round(p.height)] }),
   resources: performance.getEntriesByType('resource').map(r => [r.name.slice(0, 180), r.responseStatus || 0, Math.round(r.duration)]).slice(0, 60),
   text: (document.body ? document.body.innerText : '').slice(0, 600)}))()"""
 
@@ -119,7 +226,23 @@ def browser():
             except Exception as e:
                 out[f"{name}_error"] = type(e).__name__
 
+        def cookies():   # بيانات وصفية فقط دون القيم
+            res = []
+            for c in sb.cdp.get_all_cookies():
+                g = lambda k: getattr(c, k, None) if not isinstance(c, dict) else c.get(k)
+                res.append({"name": g("name"), "domain": g("domain"), "expires": g("expires"),
+                            "same_site": str(g("same_site")), "partition": str(g("partition_key"))[:80],
+                            "value_len": len(g("value") or "")})
+            return res
+
+        def safe(name, fn):
+            try:
+                out[name] = fn()
+            except Exception as e:
+                out[name] = f"{type(e).__name__}: {e}"[:200]
+
         out["fingerprint"] = js(FINGERPRINT_JS)
+        safe("window_rect", lambda: sb.cdp.get_window_rect())
         try:   # بصمة TLS/HTTP2 للمتصفح نفسه
             sb.cdp.get("https://tls.browserleaks.com/json")
             time.sleep(4)
@@ -130,10 +253,24 @@ def browser():
         out["observe"] = []
         for sec in (3, 10, 25):     # مراقبة دون أي نقرة
             time.sleep(sec - (out["observe"][-1]["t"] if out["observe"] else 0))
+            if sec == 3:
+                safe("deep_fingerprint", lambda: json.loads(sb.cdp.loop.run_until_complete(
+                    sb.cdp.page.evaluate(DEEP_JS, await_promise=True))))
+                safe("html_head", lambda: re.sub(r"[A-Za-z0-9_\-.+/]{60,}", "…", sb.cdp.get_page_source())[:2500])
             out["observe"].append({"t": sec, **js(PAGE_JS), "cookies": [c["name"] for c in sb_fetch._cookies_dict(sb)]})
+            safe(f"cookies_{sec}s", cookies)
             shot(f"observe_{sec}s.png")
         if os.environ.get("TRY_SOLVE") == "true":
+            click = sb_fetch._click_turnstile_box
+
+            def traced(s_):
+                s_.cdp.evaluate(LISTEN_JS)
+                note = click(s_)
+                return note
+            sb_fetch._click_turnstile_box = traced
             ok, html, waited = sb_fetch._wait_resolved(sb, 45.0)
+            safe("turnstile_messages", lambda: js("sessionStorage.getItem('__ts') || '[]'"))
+            safe("cookies_after", cookies)
             out["solve"] = {"ok": ok, "waited": waited, "timeline": list(sb_fetch._TIMELINE),
                             "clicks": list(sb_fetch._CLICK_LOG), **page_facts(html)}
             out["after_solve"] = {**js(PAGE_JS), "cookies": [c["name"] for c in sb_fetch._cookies_dict(sb)]}
@@ -155,7 +292,10 @@ if __name__ == "__main__":
         section("warp_setup", warp)
         if not PROXY:
             sys.exit("WARP لم يعمل؛ التفاصيل في التقرير")
+    section("environment", environment)
     section("network", network)
     section("http_probes", http_probes)
+    section("public_api", public_api)
+    section("extra_probes", extra_probes)
     section("browser", browser)
     print("✅ انتهى التشخيص")
