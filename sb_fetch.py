@@ -815,7 +815,8 @@ def _capture_failure(sb, url: str, res: dict) -> None:
             "user_agent": _first_ok(sb, ["cdp.get_user_agent"], None),
             "cookie_names": sorted({c["name"] for c in _cookies_dict(sb)}),   # الأسماء فقط، لا القيم
             "runner_network": _runner_ip_info(),   # شبكة الخادم نفسه لا البروكسي
-            "proxy_env": bool(os.environ.get("SB_PROXY", "").strip()),
+            "browser_proxy": os.environ.get("SB_PROXY", "").strip().split("@")[-1] or None,   # دون بيانات الدخول
+            "warp_status": os.environ.get("WARP_STATUS") or "step_not_run",
             "visible_text": text,
             "solve_attempts": list(_CLICK_LOG),
             "timeline": list(_TIMELINE),
