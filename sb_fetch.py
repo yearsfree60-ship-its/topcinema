@@ -911,7 +911,7 @@ SB_BOX_SETTLE = max(2.0, float(os.environ.get("SB_BOX_SETTLE", "6") or 6))      
 SB_MAX_CLICKS = max(1, int(os.environ.get("SB_MAX_CLICKS", "3") or 3))
 SB_QUIET_AFTER_CLICK = max(0.0, float(os.environ.get("SB_QUIET_AFTER_CLICK", "10") or 10))
 SB_POLL_SEC = max(0.25, float(os.environ.get("SB_POLL_SEC", "1.5") or 1.5))
-SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "true").strip().lower() == "true"
+SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "false").strip().lower() == "true"
 _TIMELINE: list[dict] = []
 _LAST = {"rejected": False}   # Cloudflare بدّل التحدي بآخر جديد بعد النقر
 
@@ -1166,6 +1166,12 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
 
 def _sb_kwargs(proxy: str | None) -> dict:
     kw = {"uc": True, "test": True, "locale": "en", "xvfb": True}
+    # من التشخيص: WebGL معدوم على خادم بلا GPU، والمنطقة الزمنية UTC تخالف موقع عنوان الخروج
+    if os.environ.get("SB_SOFT_WEBGL", "true").strip().lower() == "true":
+        kw["chromium_arg"] = "--use-gl=angle,--use-angle=swiftshader,--enable-unsafe-swiftshader,--ignore-gpu-blocklist"
+    tz = os.environ.get("SB_TZ", "America/New_York").strip()
+    if tz:
+        os.environ["TZ"] = tz          # يرثها Chrome عند إطلاقه
     proxy = proxy or os.environ.get("SB_PROXY", "").strip() or None   # user:pass@host:port
     if proxy:
         kw["proxy"] = proxy
