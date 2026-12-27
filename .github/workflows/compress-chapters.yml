@@ -360,9 +360,9 @@ jobs:
           echo "OUTPUT_WORKTREE=$(pwd)/output-worktree" >> "$GITHUB_ENV"
 
       # [اختبار مجاني] متصفح SeleniumBase فقط يخرج عبر Cloudflare WARP (وضع proxy محلي).
-      # لتعطيله: متغير مستودع SB_WARP=0. فشل الإعداد لا يوقف التشغيلة.
+      # لتعطيله: متغير مستودع SB_WARP=off.  (لا تقارن بـ'0': المتغير غير المعرَّف يساوي 0 في تعابير Actions) فشل الإعداد لا يوقف التشغيلة.
       - name: تشغيل WARP لمتصفح SeleniumBase
-        if: vars.SB_WARP != '0' && contains(inputs.chapter_urls, 'starzmanga.org')
+        if: vars.SB_WARP != 'off' && contains(inputs.chapter_urls, 'starzmanga.org')
         continue-on-error: true
         timeout-minutes: 8
         run: |
