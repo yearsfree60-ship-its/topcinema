@@ -79,6 +79,128 @@ def http_probes():
     return rows
 
 
+def cdn_probe():
+    """اختبار صور الفصول على نطاق tempmanhwa: بلا تحدٍّ؟ وهل الترقيم مفتوح؟ (لا يحفظ محتوى الصور)."""
+    from curl_cffi import requests as curl
+    img = os.environ.get("IMG_URL", "").strip()
+    if not img:
+        return {"skipped": "IMG_URL غير مضبوط"}
+    img = img.split("#")[0].split("?")[0]
+    if urlsplit(img).scheme not in ("http", "https") or not urlsplit(img).netloc:
+        return {"skipped": "IMG_URL غير صالح"}
+    ip = urlsplit(img)
+    ibase = f"{ip.scheme}://{ip.netloc}"
+    folder = img.rsplit("/", 1)[0]
+    px = {"https": PROXY, "http": PROXY} if PROXY else None
+    out = {"image_url": img, "folder": folder}
+
+    def get(url, client="curl", referer=None, rng=True):
+        h = {}
+        if referer:
+            h["Referer"] = referer
+        if rng:
+            h["Range"] = "bytes=0-31"
+        kw = dict(timeout=25, proxies=px, allow_redirects=False, headers=h, stream=True)
+        r = requests.get(url, **kw) if client == "requests" else curl.get(url, impersonate="chrome", **kw)
+        head = {k: r.headers[k][:200] for k in HEADERS + ("content-length", "content-range", "access-control-allow-origin", "last-modified") if k in r.headers}
+        head.pop("set-cookie", None)
+        data = b""
+        try:   # لا ننزّل الملف كاملًا حتى لو تجاهل الخادم Range
+            for chunk in r.iter_content(chunk_size=32):
+                data += chunk
+                if len(data) >= 32:
+                    break
+        finally:
+            r.close()
+        data = data[:32]
+        magic = data[:4].hex()
+        kind = ("jpeg" if magic.startswith("ffd8") else "png" if magic.startswith("89504e47")
+                else "webp" if data[:4] == b"RIFF" and data[8:12] == b"WEBP" else "html" if data.lstrip().startswith(b"<") else magic)
+        return {"status": r.status_code, "kind": kind, "headers": head, "bytes_got": len(data)}
+
+    # 1) الصورة المعطاة: عملاء وReferer مختلفة
+    rows = []
+    for client in ("requests", "curl"):
+        for label, ref in (("none", None), ("site", BASE + "/"), ("chapter", URL), ("cdn_self", ibase + "/")):
+            row = {"client": client, "referer": label}
+            try:
+                row.update(get(img, client, ref))
+            except Exception as e:
+                row["exception"] = f"{type(e).__name__}: {e}"[:200]
+            rows.append(row)
+            time.sleep(1)
+    out["single"] = rows
+
+    def is_image(row):   # 200 بصفحة HTML (تحدٍّ أو soft-404) ليست صورة
+        return row.get("status") in (200, 206) and row.get("kind") in ("jpeg", "png", "webp")
+
+    # 2) الترقيم: image-1..image-60 حتى 3 غيابات متتالية بعد أول نجاح
+    seq, misses, errors, seen_ok = [], 0, 0, False
+    name = img.rsplit("/", 1)[1]
+    m = re.fullmatch(r"(.*?)(\d+)\.(\w+)", name)
+    prefix, digits, ext = m.groups() if m else ("image-", "1", name.rsplit(".", 1)[-1])
+    width = len(digits) if digits.startswith("0") else 0
+    last = max(60, int(digits) + 20)
+    out["stopped"] = "بلغ الحد الأقصى"
+    for n in range(1, last + 1):
+        row = {"n": n}
+        try:
+            res = get(f"{folder}/{prefix}{n:0{width}d}.{ext}")
+            row.update({k: res[k] for k in ("status", "kind", "bytes_got")})
+        except Exception as e:
+            row["exception"] = type(e).__name__
+        seq.append(row)
+        if is_image(row):
+            seen_ok, misses, errors = True, 0, 0
+        elif row.get("status") in (404, 410):
+            misses, errors = misses + 1, 0
+        else:   # حظر أو خطأ شبكة: لا يدل على غياب الصورة
+            errors += 1
+        if errors >= 5:
+            out["stopped"] = "5 أخطاء/حظر متتالية"
+            break
+        if misses >= (3 if seen_ok else max(10, int(digits))):
+            out["stopped"] = "صور غير موجودة متتالية"
+            break
+        time.sleep(0.4)
+    out["sequence"] = seq
+    out["found"] = [r["n"] for r in seq if is_image(r)]
+
+    # 3) ترقيم بصفر وصيغ أخرى للغائب الأول
+    alts = []
+    for name in ("image-0", "image-01", "image-001", "1", "01"):
+        for e in (ext, "png", "webp"):
+            u = f"{folder}/{name}.{e}"
+            try:
+                alts.append({"url": u.replace(ibase, ""), **{k: v for k, v in get(u).items() if k in ("status", "kind")}})
+            except Exception as ex:
+                alts.append({"url": u, "exception": type(ex).__name__})
+            time.sleep(0.3)
+    out["alt_names"] = [a for a in alts if is_image(a)] or "لا شيء"
+
+    # 4) مسارات أعلى + صفحة الفصل على نفس النطاق
+    parts = ip.path.split("/")          # ['', 'manga','arb1','data',manga,chap,file]
+    probes = [ibase + "/", ibase + "/robots.txt", folder + "/", "/".join([ibase] + parts[1:5]) + "/",
+              ibase + "/".join(parts[:3]) + "/"]
+    if len(parts) > 5:
+        probes.append(f"{ibase}/manga/{parts[4]}/")
+    ups = []
+    for u in dict.fromkeys(probes):
+        row = {"url": u.replace(ibase, "") or "/"}
+        try:
+            r = curl.get(u, impersonate="chrome", timeout=25, proxies=px, allow_redirects=False)
+            row.update(status=r.status_code, headers={k: r.headers[k][:200] for k in HEADERS
+                                                      if k in r.headers and k != "set-cookie"}, **page_facts(r.text))
+            if r.status_code == 200 and "text" in r.headers.get("content-type", ""):
+                row["body"] = r.text[:800]
+        except Exception as e:
+            row["exception"] = f"{type(e).__name__}: {e}"[:200]
+        ups.append(row)
+        time.sleep(1)
+    out["parents"] = ups
+    return out
+
+
 def public_api():
     """ما يقدمه الموقع علنًا دون تحدٍّ: فهرس REST فقط (أسماء المسارات) وأنماط روابط الصور في الرئيسية."""
     from curl_cffi import requests as curl
@@ -88,8 +210,11 @@ def public_api():
     r = get(f"{BASE}/wp-json/")
     out["wp_json_status"] = r.status_code
     if r.status_code == 200:
-        d = r.json()
-        out["namespaces"], out["routes"] = d.get("namespaces"), sorted(d.get("routes", {}))[:300]
+        try:
+            d = r.json()
+            out["namespaces"], out["routes"] = d.get("namespaces"), sorted(d.get("routes", {}))[:300]
+        except ValueError:
+            out["wp_json_error"] = "الرد ليس JSON"
     r = get(f"{BASE}/")
     out["home_status"] = r.status_code
     out["home_images"] = re.findall(r'(?:data-src|src)="(https?://[^"]+\.(?:jpe?g|png|webp))"', r.text)[:8]
@@ -313,7 +438,7 @@ def browser():
             except Exception as e:
                 out[name] = f"{type(e).__name__}: {e}"[:200]
 
-        out["fingerprint"] = js(FINGERPRINT_JS)
+        safe("fingerprint", lambda: js(FINGERPRINT_JS))
         safe("window_rect", lambda: sb.cdp.get_window_rect())
         try:   # بصمة TLS/HTTP2 للمتصفح نفسه
             sb.cdp.get("https://tls.browserleaks.com/json")
@@ -369,6 +494,7 @@ if __name__ == "__main__":
     section("http_probes", http_probes)
     section("public_api", public_api)
     section("extra_probes", extra_probes)
+    section("cdn_probe", cdn_probe)
     section("rest_probe", rest_probe)
     section("browser", browser)
     print("✅ انتهى التشخيص")
