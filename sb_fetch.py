@@ -27,7 +27,8 @@ import json
 import re
 
 from compress_chapters import (ENABLE_INCREMENTAL_PUSH, GIT_BRANCH, GIT_COMMIT_DIR, OUTPUT_DIR, RUN_ID,
-                               WIDGET_CONTEXT_PATTERN, _classify_challenge_html, _commit_and_push_sync,
+                               WIDGET_CONTEXT_PATTERN, _classify_challenge_html,  # noqa: F401 (يُعاد تصديره لمستوردين آخرين)
+                               _commit_and_push_sync,
                                _looks_like_challenge_html, extract_images_from_html)
 
 DEFAULT_WAIT_SEC = 45.0
@@ -60,8 +61,9 @@ def _first_ok(sb, getters, default=None):
 _DOM_IMAGES_JS = """(() => {
   const out = [];
   document.querySelectorAll('img').forEach(e => {
-    const src = e.currentSrc || e.getAttribute('data-src') || e.getAttribute('data-lazy-src') ||
-                e.getAttribute('data-original') || e.getAttribute('src') || '';
+    const src = [e.currentSrc, e.getAttribute('data-src'), e.getAttribute('data-lazy-src'),
+                 e.getAttribute('data-original'), e.getAttribute('src')]
+                .find(x => x && !x.startsWith('data:')) || '';
     let ctx = '', n = e, d = 0;
     while (n && d < 5) { ctx += ' ' + (n.className && n.className.toString ? n.className.toString() : '') + ' ' + (n.id || ''); n = n.parentElement; d++; }
     const r = e.getBoundingClientRect();
@@ -350,7 +352,6 @@ def _collect_reading_by_scroll(sb, base_url: str, max_sec: float | None = None) 
             _sb_eval(sb, _scroll_to_child_js(c))
             for _ in range(5):
                 time.sleep(0.2)
-                before = best.get(c)
                 absorb(_parse_collect(_sb_eval(sb, _COLLECT_READING_JS)))
                 cur = best.get(c)
                 if cur and cur[1] >= 300:
@@ -369,6 +370,9 @@ def _collect_reading_by_scroll(sb, base_url: str, max_sec: float | None = None) 
 
 
 def collect_dom_images_sb(sb, base_url: str, max_rounds: int = 60) -> tuple[list[str], list[dict]]:
+    """صور المحتوى الفعلية من DOM المُنفَّذ (بعد تمرير تدريجي لتحفيز lazy-load) بمعيار الحجم:
+    صور الفصل كبيرة (>=300px عرضًا وطولًا)، بخلاف الشعارات والمصغّرات (75x106...) والودجات.
+    يُعيد (روابط مرتّبة بترتيب DOM، كل معلومات <img> للتقرير)."""
     # مسار سريع: كل وسوم الفصل موجودة بروابطها الحقيقية أصلًا (Madara/lazy-load) ← لا حاجة لتمرير بطيء.
     # يُتحقَّق بقفزة واحدة لآخر الصفحة: لو ثبتت القائمة نفسها نعتمدها، وإلا نرجع للتمرير التدريجي الكامل.
     fast1 = _fast_reading_urls(sb, base_url)
@@ -385,9 +389,6 @@ def collect_dom_images_sb(sb, base_url: str, max_rounds: int = 60) -> tuple[list
         if got:
             print(f"  📜 [SB] تمرير تراكمي: {len(got)} صورة")
             return got, []
-    """صور المحتوى الفعلية من DOM المُنفَّذ (بعد تمرير تدريجي لتحفيز lazy-load) بمعيار الحجم:
-    صور الفصل كبيرة (>=300px عرضًا وطولًا)، بخلاف الشعارات والمصغّرات (75x106...) والودجات.
-    يُعيد (روابط مرتّبة بترتيب DOM، كل معلومات <img> للتقرير)."""
     from urllib.parse import urljoin
     last_count, stable, last_bottom = -1, 0, -1
     for _ in range(max_rounds):
@@ -554,14 +555,19 @@ def _in_page_fetch_many(sb, urls: list[str], conc: int = SB_IMG_CONCURRENCY,
         return out
     _sb_eval(sb, _fetch_many_js(no_referer) + "(" + json.dumps(urls) + "," + str(conc) + ")")
     deadline = time.monotonic() + timeout
+    t_start, bad = time.monotonic(), 0
     while time.monotonic() < deadline:
         time.sleep(0.15)
         raw = _sb_eval(sb, "(() => JSON.stringify([window.__sbn || 0, window.__sbtot || 0]))()")
         try:
-            n, tot = json.loads(raw) if isinstance(raw, str) else (0, 1)
+            n, tot = json.loads(raw) if isinstance(raw, str) else (0, 0)
         except Exception:
-            continue
+            n, tot = 0, 0
         if tot and n >= tot:
+            break
+        # الحالة اللحظية فُقدت (تنقّل/فشل بدء): لا جدوى من انتظار المهلة كاملة (90ث)
+        bad = bad + 1 if not tot else 0
+        if bad >= 20 and time.monotonic() - t_start > 3:
             break
     for u in urls:
         raw = _sb_eval(sb, "(() => (window.__sbm && window.__sbm[" + json.dumps(u) + "]) || '')()")
@@ -579,6 +585,7 @@ def _in_page_fetch_many(sb, urls: list[str], conc: int = SB_IMG_CONCURRENCY,
             continue
         if len(b) >= 500:
             out[u] = b
+    _sb_eval(sb, "(() => { try { delete window.__sbm; delete window.__sbn; delete window.__sbtot; } catch (e) {} return 1; })()")
     return out
 
 
@@ -594,6 +601,8 @@ def _probe_http_download(urls: list[str], cookies: list, ua: str | None, referer
         from curl_cffi import requests as cr
     except Exception:
         return False
+    if not urls:
+        return False
     sample = list(dict.fromkeys([urls[0], urls[len(urls) // 2], urls[-1]]))
     for u in sample:
         try:
@@ -608,8 +617,9 @@ def _probe_http_download(urls: list[str], cookies: list, ua: str | None, referer
             # بالمتصفح (~9ث). الآن بوضع no_referer يُسمح بلا كوكيز؛ فشل الفحص الفعلي يرجع للمتصفح كالسابق.
             if not pairs and not no_referer:
                 return False
-            hdrs = {"User-Agent": ua or "",
-                    "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8"}
+            hdrs = {"Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8"}
+            if ua:      # ترويسة UA فارغة كانت تُلغي بصمة impersonate وتُسقط الفحص دومًا
+                hdrs["User-Agent"] = ua
             if pairs:
                 hdrs["Cookie"] = "; ".join(pairs)
             if not no_referer:      # comix.to: أي Referer ← 403 (تُحذَف الترويسة كليًا)
@@ -651,7 +661,7 @@ def download_images_in_browser(sb, image_urls: list[str], page_url: str,
             got.update(_in_page_fetch_many(sb, same, no_referer=no_referer))
         except Exception:
             pass
-    for u in image_urls:
+    for u in uniq:
         if u in got:
             continue
         host = urlparse(u).netloc
@@ -716,11 +726,12 @@ _READING_PROBE_JS = ("""(() => {
   const sel = '""" + _READING_IMG_SEL + """';
   let n = 0;
   document.querySelectorAll(sel).forEach(e => {
-    const src = e.currentSrc || e.getAttribute('data-src') || e.getAttribute('data-lazy-src') ||
-                e.getAttribute('data-original') || e.getAttribute('src') || '';
+    const src = [e.currentSrc, e.getAttribute('data-src'), e.getAttribute('data-lazy-src'),
+                 e.getAttribute('data-original'), e.getAttribute('src')]
+                .find(x => x && !x.startsWith('data:')) || '';
     if (src && !src.startsWith('data:') && !/-\\d{2,4}x\\d{2,4}\\.(jpe?g|png|webp|gif)/i.test(src)) n++;
   });
-  window.scrollBy(0, Math.round(window.innerHeight * 0.6));
+  if (n === 0) window.scrollBy(0, Math.round(window.innerHeight * 0.6));
   return JSON.stringify({n: n, imgs: document.images.length, title: document.title.slice(0, 80),
     url: location.href, rc: !!document.querySelector('""" + _READING_RC_SEL + """'),
     ready: document.readyState});
@@ -847,8 +858,11 @@ def _capture_failure(sb, url: str, res: dict) -> None:
                 fh.write(f"\n### ❌ {url}\n- `{res.get('error')}`\n")
                 repo = os.environ.get("GITHUB_REPOSITORY")
                 if repo and GIT_COMMIT_DIR:
-                    rel = zip_path.relative_to(Path(GIT_COMMIT_DIR).resolve()).as_posix()
-                    fh.write(f"- [تنزيل التقرير (zip)](https://github.com/{repo}/raw/{GIT_BRANCH}/{rel})\n")
+                    try:
+                        rel = zip_path.relative_to(Path(GIT_COMMIT_DIR).resolve()).as_posix()
+                        fh.write(f"- [تنزيل التقرير (zip)](https://github.com/{repo}/raw/{GIT_BRANCH}/{rel})\n")
+                    except ValueError:
+                        pass
     except Exception as e:
         print(f"  ⚠️ [SB] تعذّر توثيق الفشل: {type(e).__name__}: {e}")
 
@@ -1145,7 +1159,6 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
                 except Exception as e:
                     res["image_errors"] = {"*": f"{type(e).__name__}: {e}"[:200]}
             if res["images"]:
-                res.pop("error", None)
                 res["error"] = None
                 break
             res["ok"], res["error"] = False, "صفحة بلا صور بعد حل التحدي"
