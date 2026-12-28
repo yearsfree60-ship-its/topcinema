@@ -131,6 +131,70 @@ def harvest(text, base, found):
         found.setdefault(int(m.group(1)), url)
 
 
+def _links_sig(page):
+    """بصمة روابط الفصول الظاهرة، لمعرفة هل تغيّرت القائمة بعد النقر."""
+    try:
+        return page.evaluate("() => [...document.querySelectorAll(\"a[href*='chapter']\")].map(a => a.href).join('|')")
+    except Exception:
+        return None
+
+
+def _wait_changed(page, sig, timeout=20.0):
+    end = time.time() + timeout
+    while time.time() < end:
+        page.wait_for_timeout(400)
+        try:
+            page.wait_for_load_state("domcontentloaded", timeout=2000)
+        except Exception:
+            pass
+        cur = _links_sig(page)
+        if cur and cur != sig:
+            return True
+    return False
+
+
+def _click_more(page):
+    """زر «عرض المزيد» (تُضاف الفصول إلى نفس القائمة)."""
+    more = page.get_by_text(re.compile(r"^\s*(show|load|view) more\s*$", re.I)).first
+    if more.count() and more.is_visible():
+        more.click()
+        return True
+    return False
+
+
+RANGE_RE = re.compile(r"C\.?\s*(\d+)\s*[-–]\s*C?\.?\s*(\d+)", re.I)
+
+
+def _jump_range(page, target, seen):
+    """قائمة منسدلة بنطاقات مثل «C.1 - C.40»: نختار النطاق الذي يحوي أول رقم ناقص."""
+    for sel in page.locator("select").all():
+        try:
+            opts = sel.evaluate("e => [...e.options].map(o => [o.value, o.textContent.trim(), o.selected])")
+        except Exception:
+            continue
+        for idx, (val, label, selected) in enumerate(opts):
+            m = RANGE_RE.search(label)
+            if m and int(m.group(1)) <= target <= int(m.group(2)):
+                key = (label, val)
+                if selected and key in seen or key in seen:
+                    return False         # سبق اختياره ولم يفِد: ننتقل إلى «التالي»
+                seen.add(key)
+                sel.select_option(index=idx)
+                return True
+    return False
+
+
+def _click_next(page):
+    nxt = page.locator("a, button, li").filter(has_text=re.compile(r"^\s*(next|›|»|التالي)\s*$", re.I)).first
+    if not nxt.count() or not nxt.is_visible():
+        return False
+    cls = (nxt.get_attribute("class") or "") + " " + (nxt.get_attribute("aria-disabled") or "")
+    if re.search(r"disabled|true", cls, re.I) or nxt.get_attribute("disabled") is not None:
+        return False
+    nxt.click()
+    return True
+
+
 def discover(f, novel, wanted):
     found = {}
     try:  # صفحة فصل واحدة تكفي: قائمتها المنسدلة تحوي جميع الفصول
@@ -146,20 +210,18 @@ def discover(f, novel, wanted):
         page.wait_for_selector("a[href*='chapter-']", timeout=30000)
     except Exception:
         log("⚠️ لم تظهر قائمة الفصول")
-    for _ in range(500):  # لا نتوقف إلا بعد اكتمال كل أرقام النطاق
+    seen_pages = set()
+    for _ in range(600):  # لا نتوقف إلا بعد اكتمال كل أرقام النطاق
         harvest(page.content(), novel, found)
         if wanted <= found.keys():
             break
-        more = page.get_by_text(re.compile(r"^\s*(show|load) more\s*$", re.I)).first
-        if not more.count() or not more.is_visible():
+        sig = _links_sig(page)
+        if not (_click_more(page) or _jump_range(page, min(wanted - found.keys()), seen_pages)
+                or _click_next(page)):
+            log("⚠️ لا زر تالٍ: انتهت صفحات القائمة")
             break
-        before = page.locator("a[href*='chapter-']").count()
-        more.click()
-        try:
-            page.wait_for_function(
-                "n => document.querySelectorAll(\"a[href*='chapter-']\").length > n",
-                arg=before, timeout=15000)
-        except Exception:
+        if not _wait_changed(page, sig):
+            log("⚠️ لم تتغير القائمة بعد النقر")
             break
     harvest(page.content(), novel, found)
     f.shot("02_novel_list", "browser")
