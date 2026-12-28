@@ -7,6 +7,11 @@ on:
         description: "رابط صفحة الفصل"
         required: true
         type: string
+      image_url:
+        description: "رابط صورة فصل حقيقية (من أدوات المطوّر)"
+        required: false
+        type: string
+        default: "https://tempmanhwa.starzmanga.org/manga/arb1/data/manga_66d6b69de9241/c27135af37a58609925b2b1285986a4c/image-12.jpg"
       try_solve:
         description: "تجربة حل التحدي مع خط زمني"
         type: boolean
@@ -35,6 +40,7 @@ jobs:
       - name: التشخيص
         env:
           TARGET_URL: ${{ inputs.url }}
+          IMG_URL: ${{ inputs.image_url }}
           TRY_SOLVE: ${{ inputs.try_solve }}
           NET_MODE: ${{ matrix.mode }}
           PYTHONUNBUFFERED: "1"
