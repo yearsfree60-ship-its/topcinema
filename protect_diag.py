@@ -156,6 +156,78 @@ def extra_probes():
     return rows
 
 
+def rest_probe():
+    """هل تمر واجهة REST والصور دون تحدٍّ؟ حقائق خام فقط (حالات وأحجام وأنماط روابط، دون حفظ محتوى)."""
+    from curl_cffi import requests as curl
+    px = {"https": PROXY, "http": PROXY} if PROXY else None
+    parts = [x for x in P.path.split("/") if x]
+    slug = parts[-2] if len(parts) > 1 else ""
+    chap = parts[-1] if parts else ""
+    ref = {"Referer": f"{BASE}/"}
+    get = lambda u, **kw: curl.get(u, impersonate="chrome", proxies=px, timeout=25, headers=ref, **kw)
+    out = {"types": [], "queries": [], "images": []}
+    r = get(f"{BASE}/wp-json/wp/v2/types")
+    out["types_status"] = r.status_code
+    bases = []
+    if r.status_code == 200:
+        for k, v in r.json().items():
+            out["types"].append({"slug": k, "rest_base": v.get("rest_base"), "name": v.get("name")})
+            if k not in ("attachment", "nav_menu_item", "wp_block", "wp_template", "wp_template_part",
+                         "wp_navigation", "wp_font_family", "wp_font_face", "wp_global_styles"):
+                bases.append(v.get("rest_base"))
+    qs = []
+    for b in [x for x in bases if x]:
+        qs.append((b, "latest", f"{BASE}/wp-json/wp/v2/{b}?per_page=1&_fields=id,slug,link,type"))
+        if slug:
+            qs.append((b, "slug", f"{BASE}/wp-json/wp/v2/{b}?slug={slug}&_fields=id,slug,link,type"))
+            qs.append((b, "slug-chap", f"{BASE}/wp-json/wp/v2/{b}?slug={slug}-{chap}&_fields=id,slug,link,type"))
+            qs.append((b, "search", f"{BASE}/wp-json/wp/v2/{b}?search={slug.replace('-', '+')}&per_page=3&_fields=id,slug,link,type"))
+    found_img = []
+    for b, kind, u in qs[:40]:
+        row = {"base": b, "kind": kind, "url": u}
+        try:
+            r = get(u)
+            row.update(status=r.status_code, bytes=len(r.content), **page_facts(r.text) if r.status_code != 200 else {})
+            if r.status_code == 200:
+                d = r.json()
+                row["items"] = len(d) if isinstance(d, list) else None
+                row["sample"] = d[:2] if isinstance(d, list) else str(d)[:200]
+        except Exception as e:
+            row["exception"] = f"{type(e).__name__}: {e}"[:200]
+        out["queries"].append(row)
+        time.sleep(1)
+    # أبسط حالة: أول عنصر حقيقي من كل نوع -> هل content.rendered فيه صور؟
+    for b in [x for x in bases if x][:6]:
+        u = f"{BASE}/wp-json/wp/v2/{b}?per_page=1&_fields=id,link,content"
+        row = {"base": b}
+        try:
+            r = get(u)
+            row["status"] = r.status_code
+            if r.status_code == 200 and isinstance(r.json(), list) and r.json():
+                html = (r.json()[0].get("content") or {}).get("rendered") or ""
+                imgs = re.findall(r'(?:data-src|src)="(https?://[^"]+\.(?:jpe?g|png|webp|avif))"', html)
+                row.update(content_len=len(html), img_count=len(imgs), img_samples=imgs[:3], link=r.json()[0].get("link"))
+                found_img += imgs[:1]
+        except Exception as e:
+            row["exception"] = f"{type(e).__name__}: {e}"[:200]
+        out.setdefault("content_check", []).append(row)
+        time.sleep(1)
+    # الصور: عيّنات من الرئيسية + ما وُجد في المحتوى؛ بمرجع وبدونه (ترويسات وحجم فقط)
+    cand = list(dict.fromkeys((REPORT.get("public_api", {}).get("home_images") or [])[:6] + found_img))
+    for u in cand[:8]:
+        for with_ref in (True, False):
+            row = {"url": u, "referer": with_ref}
+            try:
+                r = curl.get(u, impersonate="chrome", proxies=px, timeout=25, headers=ref if with_ref else {})
+                row.update(status=r.status_code, bytes=len(r.content),
+                           ctype=r.headers.get("content-type"), mitigated=r.headers.get("cf-mitigated"))
+            except Exception as e:
+                row["exception"] = f"{type(e).__name__}: {e}"[:200]
+            out["images"].append(row)
+            time.sleep(1)
+    return out
+
+
 # يلتقط رسائل Turnstile (أحداث وأكواد الخطأ) ويحفظها في sessionStorage فتبقى بعد إعادة التحميل
 LISTEN_JS = """(() => { if (window.__tsl) return 1; window.__tsl = 1;
   addEventListener('message', e => { try { if (!String(e.origin).includes('challenges.cloudflare.com')) return;
@@ -297,5 +369,6 @@ if __name__ == "__main__":
     section("http_probes", http_probes)
     section("public_api", public_api)
     section("extra_probes", extra_probes)
+    section("rest_probe", rest_probe)
     section("browser", browser)
     print("✅ انتهى التشخيص")
