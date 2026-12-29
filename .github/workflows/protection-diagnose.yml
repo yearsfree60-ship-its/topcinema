@@ -22,33 +22,50 @@ permissions:
 
 jobs:
   diagnose:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 25
+    continue-on-error: ${{ matrix.os != 'ubuntu-latest' || matrix.mode == 'phone' }}
     strategy:
       fail-fast: false
       matrix:
-        mode: [direct, warp]
+        include:
+          # Linux: خط الأساس الحالي (بصمة SwiftShader + xvfb)
+          - {os: ubuntu-latest, mode: direct}
+          - {os: ubuntu-latest, mode: warp}
+          # Windows/macOS: بصمة أقرب لمتصفح حقيقي (منصة ومنافذ عرض وخطوط حقيقية، بلا xvfb) — عناوينها مركز بيانات أيضًا
+          - {os: windows-latest, mode: direct}
+          - {os: macos-latest, mode: direct}
+          # phone (اختياري ومُعطَّل افتراضيًا لأنه يستهلك بيانات الهاتف): أضف  - {os: ubuntu-latest, mode: phone}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: المتطلبات
+        shell: bash
         run: |
           pip install -q seleniumbase curl_cffi "requests[socks]" playwright playwright-stealth pillow
-          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb
+          if [ "$RUNNER_OS" = "Linux" ]; then sudo apt-get update -qq && sudo apt-get install -y -qq xvfb; fi
+      - name: هاتفك كمخرج (Tailscale)
+        if: matrix.mode == 'phone'
+        env:
+          TS_AUTHKEY: ${{ secrets.TS_AUTHKEY }}
+          TS_EXIT_NODE: ${{ vars.TS_EXIT_NODE }}
+        run: bash tailscale_proxy.sh
       - name: التشخيص
+        shell: bash
         env:
           TARGET_URL: ${{ inputs.url }}
           IMG_URL: ${{ inputs.image_url }}
           TRY_SOLVE: ${{ inputs.try_solve }}
           NET_MODE: ${{ matrix.mode }}
+          TS_CONTROL_URL: ${{ vars.TS_CONTROL_URL }}
           PYTHONUNBUFFERED: "1"
         run: python protect_diag.py
       - name: رفع النتائج
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: diag-${{ matrix.mode }}-run${{ github.run_number }}
+          name: diag-${{ matrix.mode }}-${{ runner.os }}-run${{ github.run_number }}
           path: diag_out
           if-no-files-found: warn
