@@ -1,0 +1,585 @@
+{
+  "manga_id": "mangadass.com__a-theme-for-every-building-raw",
+  "chapter_num": "71",
+  "manga_title": "A Theme For Every Building Raw",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": []
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "MANGA18FX.C0M",
+          "confidence": 0.97,
+          "text_ar": ""
+        },
+        {
+          "text": "Read Manga Online in English Free!",
+          "confidence": 0.966,
+          "text_ar": ""
+        },
+        {
+          "text": "newxtoon5.com",
+          "confidence": 0.996,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": []
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": []
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": []
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": []
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": []
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": []
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": []
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "Bus Statior",
+          "confidence": 0.946,
+          "text_ar": "محطة الحافلات"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": []
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": []
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "My",
+          "confidence": 0.358,
+          "text_ar": "خاصتي"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "OIC - MO 2",
+          "confidence": 0.128,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": []
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": []
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": []
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": []
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "OOF?",
+          "confidence": 0.434,
+          "text_ar": "أووف؟"
+        },
+        {
+          "text": "###店# CULRS #自#租",
+          "confidence": 0.243,
+          "text_ar": ""
+        },
+        {
+          "text": "MIGUNT",
+          "confidence": 0.616,
+          "text_ar": ""
+        },
+        {
+          "text": "Coleu Anas of Nuat ModicalPhnysiokogy",
+          "confidence": 0.688,
+          "text_ar": "أطلس الألوان لعلم وظائف الأعضاء الطبي"
+        },
+        {
+          "text": "PRATNOLOTICBASIS OFDISE",
+          "confidence": 0.722,
+          "text_ar": "الأساس المرضي للأمراض"
+        },
+        {
+          "text": "FIUMAN HISTOIOGY",
+          "confidence": 0.81,
+          "text_ar": "علم الأنسجة البشري"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "STEPI REVIEW PBOOCALXA2HAI9 PRINCIPLES OF CLINICALMEDICINE REVIEWOF MEDICAL BASIC AND CLINICAL PHARMACOLO LANGE CLINICAL NEUROANATOM MEDICALSCHENCES Ine Ueveloping Human CURIGAULYCD 3930LO1 Color Atlas of Anatomy ANAIOMICALATLAS Medical Physiology TEXTBOOKOFPHYSIOLOGY PATHOLOGIC BASIS OF DISEASE ROBBINS&COTRAN HUMAN HISTO MEDICALTEXTBOOK OGY NEWXTO",
+          "confidence": 0.364,
+          "text_ar": "كتب طبية أساسية وعلم الأدوية السريري"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": []
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "TOON 粥",
+          "confidence": 0.033,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "TOON 区 丛音..",
+          "confidence": 0.241,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "ALPHA UNIVERSTY",
+          "confidence": 0.859,
+          "text_ar": "جامعة ألفا"
+        },
+        {
+          "text": "TOO 人是",
+          "confidence": 0.604,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "TOON 大",
+          "confidence": 0.191,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 26,
+      "sentences": []
+    },
+    {
+      "page": 27,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "ALPHA CNIVERSITY",
+          "confidence": 0.82,
+          "text_ar": "جامعة ألفا"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "香 TOON X LHLF... Kkas 。0",
+          "confidence": 0.158,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 29,
+      "sentences": []
+    },
+    {
+      "page": 30,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "PHV KSITY",
+          "confidence": 0.616,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "#TOO 山 W",
+          "confidence": 0.263,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "TOON 人是",
+          "confidence": 0.429,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.98,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "KOREAN RED GINSENG STICK",
+          "confidence": 0.962,
+          "text_ar": "عصارة الجينسنغ الأحمر الكوري"
+        },
+        {
+          "text": "KOREAN RED GINSENG SIICK",
+          "confidence": 0.706,
+          "text_ar": "عصارة الجينسنغ الأحمر الكوري"
+        },
+        {
+          "text": "SIICK",
+          "confidence": 0.813,
+          "text_ar": "عصارة"
+        },
+        {
+          "text": "62 10mL(32kcal) 62 10mL（32kcal）",
+          "confidence": 0.589,
+          "text_ar": "10 مل (32 سعرة حرارية)"
+        },
+        {
+          "text": "NEWXT 子？ - S",
+          "confidence": 0.252,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_id": 35,
+      "sentences": [
+        {
+          "text": "TOON x",
+          "confidence": 0.138,
+          "text_ar": ""
+        },
+        {
+          "text": "皇童王 到公 '",
+          "confidence": 0.142,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "TOON OHOrOr",
+          "confidence": 0.328,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "TOON 生 人是",
+          "confidence": 0.124,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "O? 不化 产",
+          "confidence": 0.128,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "ON 是",
+          "confidence": 0.182,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 40,
+      "sentences": []
+    },
+    {
+      "page": 41,
+      "image_id": 41,
+      "sentences": [
+        {
+          "text": "ストフ?",
+          "confidence": 0.582,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 42,
+      "sentences": []
+    },
+    {
+      "page": 43,
+      "image_id": 43,
+      "sentences": []
+    },
+    {
+      "page": 44,
+      "image_id": 44,
+      "sentences": []
+    },
+    {
+      "page": 45,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.979,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 46,
+      "sentences": []
+    },
+    {
+      "page": 47,
+      "image_id": 47,
+      "sentences": []
+    },
+    {
+      "page": 48,
+      "image_id": 48,
+      "sentences": [
+        {
+          "text": "TOO",
+          "confidence": 0.852,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 49,
+      "sentences": []
+    },
+    {
+      "page": 50,
+      "image_id": 50,
+      "sentences": []
+    },
+    {
+      "page": 51,
+      "image_id": 51,
+      "sentences": []
+    },
+    {
+      "page": 52,
+      "image_id": 52,
+      "sentences": []
+    },
+    {
+      "page": 53,
+      "image_id": 53,
+      "sentences": []
+    },
+    {
+      "page": 54,
+      "image_id": 54,
+      "sentences": []
+    },
+    {
+      "page": 55,
+      "image_id": 55,
+      "sentences": []
+    },
+    {
+      "page": 56,
+      "image_id": 56,
+      "sentences": []
+    },
+    {
+      "page": 57,
+      "image_id": 57,
+      "sentences": []
+    },
+    {
+      "page": 58,
+      "image_id": 58,
+      "sentences": []
+    },
+    {
+      "page": 59,
+      "image_id": 59,
+      "sentences": []
+    },
+    {
+      "page": 60,
+      "image_id": 60,
+      "sentences": []
+    },
+    {
+      "page": 61,
+      "image_id": 61,
+      "sentences": []
+    },
+    {
+      "page": 62,
+      "image_id": 62,
+      "sentences": []
+    },
+    {
+      "page": 63,
+      "image_id": 63,
+      "sentences": [
+        {
+          "text": "H,HO2H;",
+          "confidence": 0.744,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "image_id": 64,
+      "sentences": [
+        {
+          "text": "\\ UMAIJO",
+          "confidence": 0.103,
+          "text_ar": ""
+        },
+        {
+          "text": "TOON",
+          "confidence": 0.988,
+          "text_ar": ""
+        },
+        {
+          "text": "THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.C0M",
+          "confidence": 0.934,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "image_id": 65,
+      "sentences": []
+    },
+    {
+      "page": 66,
+      "image_id": 66,
+      "sentences": []
+    },
+    {
+      "page": 67,
+      "image_id": 67,
+      "sentences": []
+    },
+    {
+      "page": 68,
+      "image_id": 68,
+      "sentences": []
+    }
+  ]
+}
