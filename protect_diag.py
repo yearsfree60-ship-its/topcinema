@@ -405,6 +405,54 @@ PAGE_JS = """(() => JSON.stringify({
   text: (document.body ? document.body.innerText : '').slice(0, 600)}))()"""
 
 
+CONTROL_PAGES = (   # (اسم، رابط، انتظار ث) — صفحات ضابطة خارج حماية الموقع المستهدف
+    ("cf_compat", "https://debug.challenges.cloudflare.com/", 20),    # أداة Cloudflare الرسمية لفحص توافق المتصفح
+    ("sannysoft", "https://bot.sannysoft.com/", 8),                   # اختبارات بصمة/أتمتة كلاسيكية
+    ("deviceinfo_bot", "https://deviceandbrowserinfo.com/are_you_a_bot", 10),
+)
+_SANNY_JS = """JSON.stringify([...document.querySelectorAll('tr')].map(tr => ({k:(tr.cells[0]||{}).innerText||'',
+  v:((tr.cells[1]||{}).innerText||'').slice(0,80), c:((tr.cells[1]||{}).className||'')})).filter(r => /fail/i.test(r.c)))"""
+
+
+def env_controls():
+    """تجارب ضابطة: أي إشارة بيئية تفشل هنا تفشل أمام Cloudflare أيضًا (بلا حماية الموقع المستهدف).
+    + اختياري TS_CONTROL_URL: صفحة تحوي ودجت Turnstile بمفتاحك المجاني — نجاحها مع فشل الهدف = السبب قواعد الموقع/سمعة الشبكة
+    لا بصمة المتصفح؛ فشلها = السبب بصمة البيئة."""
+    from seleniumbase import SB
+    import sb_fetch
+    out = {}
+    OUT.mkdir(parents=True, exist_ok=True)
+    pages = list(CONTROL_PAGES)
+    ctrl = os.environ.get("TS_CONTROL_URL", "").strip()
+    if ctrl.startswith("https://"):
+        pages.append(("own_turnstile", ctrl, 35))
+    with SB(**sb_fetch._sb_kwargs(PROXY)) as sb:
+        sb.activate_cdp_mode("about:blank")
+        for name, url, wait in pages:
+            try:
+                sb.cdp.get(url)
+                time.sleep(wait)
+                if name == "own_turnstile":      # نقرة فأرة حقيقية بنفس أداة الإنتاج ثم انتظار
+                    try:
+                        out["own_turnstile_click"] = sb_fetch._click_turnstile_box(sb)
+                    except Exception as e:
+                        out["own_turnstile_click"] = f"{type(e).__name__}: {e}"[:160]
+                    time.sleep(12)
+                rec = {"url": url, "title": sb.cdp.get_title(),
+                       "text": (sb.cdp.evaluate("document.body.innerText") or "")[:2500]}
+                if name == "sannysoft":
+                    v = sb.cdp.evaluate(_SANNY_JS)
+                    rec["failed_rows"] = json.loads(v) if isinstance(v, str) else v
+                out[name] = rec
+                try:
+                    sb.cdp.save_screenshot(str(OUT / f"control_{name}.png"))
+                except Exception:
+                    pass
+            except Exception as e:
+                out[name] = {"url": url, "exception": f"{type(e).__name__}: {e}"[:200]}
+    return out
+
+
 def browser():
     from seleniumbase import SB
     import sb_fetch
@@ -489,6 +537,13 @@ if __name__ == "__main__":
         section("warp_setup", warp)
         if not PROXY:
             sys.exit("WARP لم يعمل؛ التفاصيل في التقرير")
+    if MODE == "phone":      # هاتفك كمخرج عبر Tailscale (يُهيّئه tailscale_proxy.sh في الـworkflow)
+        PROXY = os.environ.get("PHONE_PROXY", "").strip() or None
+        REPORT["phone_setup"] = {"status": os.environ.get("PHONE_STATUS", "")[:400]}
+        if not PROXY:
+            section("phone_setup", lambda: REPORT["phone_setup"])
+            print("⚠️ وضع الهاتف غير مُعَدّ:", REPORT["phone_setup"]["status"])
+            sys.exit(0)
     section("environment", environment)
     section("network", network)
     section("http_probes", http_probes)
@@ -496,5 +551,6 @@ if __name__ == "__main__":
     section("extra_probes", extra_probes)
     section("cdn_probe", cdn_probe)
     section("rest_probe", rest_probe)
+    section("env_controls", env_controls)
     section("browser", browser)
     print("✅ انتهى التشخيص")
