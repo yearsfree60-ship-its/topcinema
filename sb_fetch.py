@@ -1177,15 +1177,34 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
     return res, activated
 
 
+def _egress_tz(proxy: str | None) -> str | None:
+    """المنطقة الزمنية الحقيقية لعنوان الخروج (مباشر أو عبر البروكسي) من ipinfo. None عند أي فشل.
+    [من run4] المنطقة New_York كانت تخالف عنوانًا في شيكاغو/تكساس — تناقض IP↔TZ إشارة بوت معروفة."""
+    import subprocess
+    cmd = ["curl", "-s", "-m", "8"]
+    if proxy:
+        px = proxy if "://" in proxy else "http://" + proxy
+        cmd += ["-x", px.replace("socks5://", "socks5h://", 1)]
+    try:
+        out = subprocess.run(cmd + ["https://ipinfo.io/json"], capture_output=True, text=True, timeout=12).stdout
+        tz = (json.loads(out).get("timezone") or "").strip()
+        return tz if re.fullmatch(r"[A-Za-z_]+/[A-Za-z_+\-0-9/]+", tz) else None
+    except Exception:
+        return None
+
+
 def _sb_kwargs(proxy: str | None) -> dict:
     kw = {"uc": True, "test": True, "locale": "en", "xvfb": True}
     # من التشخيص: WebGL معدوم على خادم بلا GPU، والمنطقة الزمنية UTC تخالف موقع عنوان الخروج
     if os.environ.get("SB_SOFT_WEBGL", "true").strip().lower() == "true":
         kw["chromium_arg"] = "--use-gl=angle,--use-angle=swiftshader,--enable-unsafe-swiftshader,--ignore-gpu-blocklist"
-    tz = os.environ.get("SB_TZ", "America/New_York").strip()
+    proxy = proxy or os.environ.get("SB_PROXY", "").strip() or None   # user:pass@host:port
+    tz = os.environ.get("SB_TZ", "auto").strip()      # auto = من عنوان الخروج؛ قيمة صريحة تتغلّب؛ فارغ = بلا ضبط
+    if tz == "auto":
+        tz = _egress_tz(proxy) or "America/New_York"
+        print(f"  🕒 [SB] المنطقة الزمنية من عنوان الخروج: {tz}")
     if tz:
         os.environ["TZ"] = tz          # يرثها Chrome عند إطلاقه
-    proxy = proxy or os.environ.get("SB_PROXY", "").strip() or None   # user:pass@host:port
     if proxy:
         kw["proxy"] = proxy
     return kw
