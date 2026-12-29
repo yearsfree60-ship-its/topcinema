@@ -925,6 +925,11 @@ SB_BOX_SETTLE = max(2.0, float(os.environ.get("SB_BOX_SETTLE", "6") or 6))      
 SB_MAX_CLICKS = max(1, int(os.environ.get("SB_MAX_CLICKS", "3") or 3))
 SB_QUIET_AFTER_CLICK = max(0.0, float(os.environ.get("SB_QUIET_AFTER_CLICK", "10") or 10))
 SB_POLL_SEC = max(0.25, float(os.environ.get("SB_POLL_SEC", "1.5") or 1.5))
+SB_PASSIVE_WAIT = max(0.0, float(os.environ.get("SB_PASSIVE_WAIT", "25") or 25))   # مراقبة صامتة قبل أي نقر (كما نجح التشخيص)
+SB_PASSIVE_POLL = max(1.0, float(os.environ.get("SB_PASSIVE_POLL", "2.5") or 2.5))  # فاصل الفحص الخفيف أثناء الصمت
+SB_WARMUP = os.environ.get("SB_WARMUP", "true").strip().lower() == "true"          # about:blank ثم cdp.get بدل فتح الرابط مباشرة
+SB_FRESH_RETRIES = max(0, int(os.environ.get("SB_FRESH_RETRIES", "2") or 2))      # متصفح جديد كليًا عند رفض/تعليق التحدي
+SB_FRESH_COOLDOWN = max(0.0, float(os.environ.get("SB_FRESH_COOLDOWN", "12") or 12))
 SB_RELOAD_ON_CLEARANCE = os.environ.get("SB_RELOAD_ON_CLEARANCE", "false").strip().lower() == "true"
 _TIMELINE: list[dict] = []
 _LAST = {"rejected": False}   # Cloudflare بدّل التحدي بآخر جديد بعد النقر
@@ -950,7 +955,7 @@ def _note_state(t: float, event: str, title: str, ray: str, clearance=None) -> N
 def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     t0 = time.monotonic()
     deadline = t0 + wait_sec
-    next_solve = t0 + _jitter(6.0, 0.2)
+    next_solve = t0 + max(_jitter(6.0, 0.2), SB_PASSIVE_WAIT)
     solves, html, last_state = 0, "", None
     ray0, seen_ray, box_at, reloaded = "", "", None, False
     _LAST["rejected"], _LAST["ray_at_click"] = False, ""
@@ -958,6 +963,14 @@ def _wait_resolved(sb, wait_sec: float) -> tuple[bool, str, float]:
     _note_state(0.0, "start", "", "", _has_clearance(sb))
     while True:
         title = _cdp_only(sb, "get_title", "") or ""
+        # مرحلة صمت: التشخيص الناجح لم ينقر ولم يستطلع المصدر؛ التحدي الصامت يمر وحده في ثوانٍ.
+        # الاستطلاع المتكرر + النقر المبكر هما ما يُفشله. نفحص العنوان فقط ولا ننقر قبل انقضاء المهلة.
+        if SB_PASSIVE_WAIT and not ray0 and time.monotonic() - t0 < SB_PASSIVE_WAIT \
+                and (not title or "just a moment" in title.lower()):
+            if time.monotonic() >= deadline:
+                return False, "", round(time.monotonic() - t0, 2)
+            time.sleep(_jitter(SB_PASSIVE_POLL, 0.15))
+            continue
         html = _cdp_only(sb, "get_page_source", "") or ""
         # وجود حاوية القراءة دليل قاطع: عبارة مثل "just a moment" في تعليقات القرّاء كانت تُحسب تحديًا
         if html and "just a moment" not in title.lower() \
@@ -1041,7 +1054,15 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
     for attempt in range(1, retries + 2):
         try:
             if not activated:
-                sb.activate_cdp_mode(url)
+                if SB_WARMUP:                       # نفس مسار التشخيص الناجح: about:blank ثم تنقّل CDP
+                    try:
+                        sb.activate_cdp_mode("about:blank")
+                        _pause(1.5, 0.3)
+                        sb.cdp.get(url)
+                    except Exception:
+                        sb.activate_cdp_mode(url)
+                else:
+                    sb.activate_cdp_mode(url)
                 activated = True
             else:
                 try:
@@ -1061,8 +1082,8 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
             if not ok:
                 res["restart"] = True
                 res["fatal"] = True      # إعادة التحميل تبدأ التحدي من جديد
-                if _LAST["rejected"]:    # رفض صريح: لا فائدة من طرق الموقع ثانيةً في هذه التشغيلة
-                    _REFUSED_HOSTS[host] = SB_HOST_GIVEUP
+                if _LAST["rejected"]:    # رفض/حلقة تحدٍّ: الجلسة محروقة، لكن متصفحًا جديدًا قد يمر (قرار كلاودفلير احتمالي)
+                    _REFUSED_HOSTS[host] = _REFUSED_HOSTS.get(host, 0) + 1
                     res["error"] = "تغيّر Ray ID بعد النقر وبقيت صفحة التحدي"
                 else:
                     _REFUSED_HOSTS[host] = _REFUSED_HOSTS.get(host, 0) + 1
@@ -1283,6 +1304,13 @@ class SBSession:
                     "waited_sec": 0,
                     "error": f"تخطٍّ فوري: {host} فشل تحدّيه {SB_UNSOLVABLE_LIMIT} فصولًا متتالية بهذه التشغيلة"}
         res = self._run(self._job, url, wait_sec, retries, download_images, no_referer)
+        for k in range(1, SB_FRESH_RETRIES + 1):
+            if res.get("ok") or not res.get("restart"):
+                break
+            print(f"  🔄 [SB] تحدٍّ غير محلول — متصفح جديد بملف نظيف ({k}/{SB_FRESH_RETRIES}) بعد تبريد {SB_FRESH_COOLDOWN:.0f}ث")
+            time.sleep(_jitter(SB_FRESH_COOLDOWN, 0.3))
+            _REFUSED_HOSTS.pop(host, None)
+            res = self._run(self._job, url, wait_sec, retries, download_images, no_referer)
         if res.get("ok"):
             _UNSOLVABLE_COUNT.pop(host, None)
         elif "لم يُحَل التحدي" in (res.get("error") or ""):
