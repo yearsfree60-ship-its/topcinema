@@ -16,6 +16,8 @@ import hashlib
 import os
 import random
 import tempfile
+import sys
+import threading
 import time
 import zipfile
 from pathlib import Path
@@ -39,7 +41,7 @@ SB_CHALLENGE_MAX_ATTEMPTS = max(1, int(os.environ.get("SB_CHALLENGE_MAX_ATTEMPTS
 SB_UNSOLVABLE_LIMIT = max(1, int(os.environ.get("SB_UNSOLVABLE_LIMIT", "2") or 2))
 _UNSOLVABLE_COUNT: dict[str, int] = {}
 # [تسريع] عدد الفصول قبل إعادة تشغيل المتصفح الدائم (تفادي تسرّب الذاكرة)، وتوازي تنزيل صور الفصل داخل الصفحة.
-SB_RECYCLE_EVERY = max(1, int(os.environ.get("SB_RECYCLE_EVERY", "20") or 20))
+SB_RECYCLE_EVERY = max(1, int(os.environ.get("SB_RECYCLE_EVERY", "40") or 40))   # كان 20: كل إعادة تشغيل تكلّف 15-35ث (سجل #569)
 SB_IMG_CONCURRENCY = max(1, min(12, int(os.environ.get("SB_IMG_CONCURRENCY", "8") or 8)))
 
 
@@ -91,9 +93,12 @@ _READING_HTML_RE = re.compile(
 
 # ---------- سلوك بشري: توقيت عشوائي وحركة فأرة منحنية ----------
 SB_HUMAN = os.environ.get("SB_HUMAN", "true").strip().lower() == "true"
-SB_PAGE_DELAY = max(0.0, float(os.environ.get("SB_PAGE_DELAY", "3") or 3))   # متوسط الفاصل بين الفصول
+SB_PAGE_DELAY = max(0.0, float(os.environ.get("SB_PAGE_DELAY", "1") or 1))   # متوسط الفاصل بين الفصول
 _MOUSE = {"pos": None, "fails": 0}
 _REFUSED_HOSTS: dict[str, int] = {}   # فشل متتالٍ لكل موقع؛ يُصفَّر بالنجاح
+SB_PARALLEL = max(1, min(3, int(os.environ.get("SB_PARALLEL", "2") or 2)))   # متصفحات متوازية (كل فصل يبقى متسلسلًا داخل متصفحه)
+PUSH_BATCH = max(1, int(os.environ.get("PUSH_BATCH", "4") or 4))             # فصول لكل دفعة git (1 = دفع كل فصل كالسابق)
+PUSH_MAX_AGE = max(10.0, float(os.environ.get("PUSH_MAX_AGE", "120") or 120))  # أقصى تأخير للدفع بالثواني
 SB_HOST_GIVEUP = max(1, int(os.environ.get("SB_HOST_GIVEUP", "3") or 3))  # فشل متتالٍ قبل تخطي الموقع
 
 
@@ -1091,8 +1096,9 @@ def _fetch_one(sb, url: str, *, activated: bool, wait_sec: float, retries: int,
                 break
             res["ok"], res["html"] = True, html
             _REFUSED_HOSTS.pop(host, None)
-            _pause(0.6, 0.5)
-            _human_mouse(sb)
+            if waited > 2.5:                 # حركة الفأرة لها معنى بعد تحدٍّ فعلي فقط؛ الصفحة المُخلَّصة لا تحتاجها
+                _pause(0.6, 0.5)
+                _human_mouse(sb)
             cur_url = _first_ok(sb, ["cdp.get_current_url", "get_current_url"], None)
             res["final_url"] = cur_url
             if not _landed_on_requested(url, cur_url):
@@ -1250,7 +1256,7 @@ def fetch_pages_via_seleniumbase(urls: list[str], *, wait_sec: float = DEFAULT_W
     return results
 
 
-class SBSession:
+class _SBSingle:
     """متصفح SeleniumBase دائم عبر فصول التشغيلة كلها (يُحَل التحدي مرة واحدة بدل كل فصل).
     كل العمليات تُنفَّذ على خيط واحد مخصَّص (واجهة CDP المتزامنة لا تُستعمل من خيوط متعددة).
     يُعاد تشغيل المتصفح تلقائيًا: كل SB_RECYCLE_EVERY فصل، أو بعد فشل يُشتبه فيه المتصفح نفسه."""
@@ -1336,6 +1342,48 @@ class SBSession:
             self._ex = None
 
 
+
+class SBSession:
+    """مجمّع متصفحات: SB_PARALLEL جلسة مستقلة. كل جلسة تعمل على خيطها وتُعاد تدويرها وحدها.
+    الجلسة الأولى تعمل منفردة حتى أول نتيجة (لا حلّان متزامنان للتحدي من نفس العنوان)، ثم تنضم البقية."""
+
+    def __init__(self, proxy: str | None = None, recycle_every: int = SB_RECYCLE_EVERY):
+        import queue
+        self._all = [_SBSingle(proxy, recycle_every) for _ in range(SB_PARALLEL)]
+        self._pool = queue.Queue()
+        for s_ in self._all:
+            self._pool.put(s_)
+        self._tl = threading.local()
+        self._warm = threading.Event()
+        self._first = threading.Lock()
+        self._first_taken = False
+
+    def fetch(self, url: str, **kw) -> dict:
+        with self._first:
+            leader = not self._first_taken
+            self._first_taken = True
+        if not leader and not self._warm.is_set():
+            self._warm.wait(150)          # انتظار نتيجة أول فصل قبل فتح متصفح ثانٍ
+        s_ = self._pool.get()
+        self._tl.last = s_
+        try:
+            return s_.fetch(url, **kw)
+        finally:
+            self._pool.put(s_)
+            if leader:
+                self._warm.set()
+
+    def fetch_bytes(self, urls: list[str], no_referer: bool = False) -> dict:
+        s_ = getattr(self._tl, "last", None) or self._all[0]
+        return s_.fetch_bytes(urls, no_referer=no_referer)
+
+    def close(self):
+        for s_ in self._all:
+            try:
+                s_.close()
+            except Exception:
+                pass
+
 def build_requests_session(page_result: dict) -> requests.Session:
     """جلسة requests بنفس كوكيز/UA المتصفح (لتحميل الصور لو CDN الصور خلف التحدي أيضًا)."""
     s = requests.Session()
@@ -1344,3 +1392,48 @@ def build_requests_session(page_result: dict) -> requests.Session:
     for c in page_result.get("cookies") or []:
         s.cookies.set(c["name"], c["value"], domain=c.get("domain") or "", path=c.get("path") or "/")
     return s
+
+
+# ───────── تجميع دفعات git (سجل #569: دفع منفصل لكل فصل ≈ 58 عملية fetch/commit/push متسلسلة) ─────────
+# الدفع النهائي ("دفع نهائي …") وتشخيص الفشل لا يُؤجَّلان أبدًا؛ والفصول المؤجَّلة تبقى في manifest المحلي
+# وتُدفَع مع أول دفعة تالية أو الدفع النهائي أو الدفع الاحتياطي بالـworkflow.
+import compress_chapters as _cc
+
+_PUSH = {"pending": 0, "t": time.monotonic(), "remote": None}
+_orig_push = _cc._commit_and_push_sync
+_orig_read_remote = _cc._read_remote_manifest_sync
+
+
+def _will_defer() -> bool:
+    return (PUSH_BATCH > 1 and _PUSH["pending"] + 1 < PUSH_BATCH
+            and time.monotonic() - _PUSH["t"] < PUSH_MAX_AGE)
+
+
+def _batched_push(commit_dir, branch, message, allowed_paths, max_attempts=5):
+    if PUSH_BATCH <= 1 or not str(message).startswith("إضافة"):
+        res = _orig_push(commit_dir, branch, message, allowed_paths, max_attempts)
+        if res[0]:
+            _PUSH.update(pending=0, t=time.monotonic())
+        return res
+    if _will_defer():
+        _PUSH["pending"] += 1
+        return True, f"تأجيل الدفع ({_PUSH['pending']}/{PUSH_BATCH - 1} بالدفعة)"
+    res = _orig_push(commit_dir, branch, message, allowed_paths, max_attempts)
+    if res[0]:
+        _PUSH.update(pending=0, t=time.monotonic())
+    return res
+
+
+def _cached_read_remote(commit_dir, branch):
+    if _will_defer() and _PUSH["remote"] is not None:
+        return _PUSH["remote"]            # لا fetch عند التأجيل
+    r = _orig_read_remote(commit_dir, branch)
+    if r is not None:
+        _PUSH["remote"] = r
+    return r
+
+
+# عند التشغيل كسكربت (python compress_chapters.py) تكون وحدة التنفيذ الفعلية هي __main__ لا نسخة مستورَدة ثانية
+for _mod in {id(m): m for m in (_cc, sys.modules.get("__main__")) if m is not None and hasattr(m, "_commit_and_push_sync")}.values():
+    _mod._commit_and_push_sync = _batched_push
+    _mod._read_remote_manifest_sync = _cached_read_remote
