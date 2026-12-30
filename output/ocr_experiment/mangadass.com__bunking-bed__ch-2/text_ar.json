@@ -1,0 +1,846 @@
+{
+  "manga_id": "mangadass.com__bunking-bed",
+  "chapter_num": "2",
+  "manga_title": "Bunking Bed",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": []
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "THE BLANK W KNU NO DEFAT",
+          "confidence": 0.668,
+          "text_ar": "الفراغ"
+        },
+        {
+          "text": "...FLORAL ...LORAL PANTIES..? OATICO",
+          "confidence": 0.676,
+          "text_ar": "...سراويل داخلية... مزخرفة بالزهور..؟"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "WHAT...??",
+          "confidence": 0.902,
+          "text_ar": "ماذا...؟!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "A WOMAN?!!",
+          "confidence": 0.971,
+          "text_ar": "امرأة؟!!"
+        },
+        {
+          "text": "W-WHOARE YOU? I AM THE ONE THAT'S TAM THEONETHAT'S SUPPOSED TO LIVE HERE...",
+          "confidence": 0.922,
+          "text_ar": "من... من أنتِ؟ المفترض أنني... المفترض أنني الشخص الذي يعيش هنا..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "A MAN...?",
+          "confidence": 0.84,
+          "text_ar": "رجل...؟"
+        },
+        {
+          "text": "Bunk BEDS 享 Chapter 2 My roommate's bare skin",
+          "confidence": 0.162,
+          "text_ar": "سريران طابقان - الفصل الثاني: بشرة رفيقي العارية"
+        },
+        {
+          "text": "Note This is a fan translation and isn't intended to replace the offi cial translation. Please support the creators at TOPTOONPLUS",
+          "confidence": 0.974,
+          "text_ar": "ملاحظة: هذه ترجمة جماعية وليست بديلًا للترجمة الرسمية. يرجى دعم المؤلفين على موقع TOPTOONPLUS"
+        },
+        {
+          "text": "WAS HYE-JUNG'S NEPHEW A GIRL? OH-MY...",
+          "confidence": 0.894,
+          "text_ar": "أكان ابن أخت هاي-جونغ فتاة؟ يا إلهي..."
+        },
+        {
+          "text": "MOM DIDN'T ASK ABOUT SPECIFICS. SORRY~ HAHA...",
+          "confidence": 0.936,
+          "text_ar": "لم تسأل أمي عن التفاصيل. عذرًا~ هاهي..."
+        },
+        {
+          "text": "IT'S NO LAUGHING MATTER, WHAT SHOULD IDO??",
+          "confidence": 0.876,
+          "text_ar": "الأمر ليس مضحكًا، ماذا أفعل إذن؟؟"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "WHAT SHOULD YOU DO? YOU SHOULD ASK THE BOY.",
+          "confidence": 0.909,
+          "text_ar": "ماذا تفعل؟ يجب أن تسأل الصبي."
+        },
+        {
+          "text": "OF COURSE I THOUGHT IT WAS A WOMAN, AUNTIE.",
+          "confidence": 0.946,
+          "text_ar": "بالطبع ظننتها امرأة يا خالتتي."
+        },
+        {
+          "text": "AUNTIE MUST HAVE BEEN MISTAKEN BECAUSE MY FIRST CHILDISA GIRL!",
+          "confidence": 0.959,
+          "text_ar": "لا بد أن خالتتي التبس عليها الأمر لأن طفلي الأول فتاة!"
+        },
+        {
+          "text": "I'M SO SORRY. I'M SURE HE'S ALSO EXCITED TO BE A 2O YR OLD LIVING LIFE.",
+          "confidence": 0.926,
+          "text_ar": "أنا آسفة حقًا. أنا متأكدة أنه متحمس أيضًا لكونه في العشرين من عمره ويعيش حياته."
+        },
+        {
+          "text": "IDON'T MINDIF HE LIVES HERE.",
+          "confidence": 0.956,
+          "text_ar": "لا مانع لدي إن كان سيعيش هنا."
+        },
+        {
+          "text": "HUH? WOULDN'T IT BE UNCOMFORTABLE LIVING WITH A BOY?",
+          "confidence": 0.937,
+          "text_ar": "هاه؟ ألن يكون العيش مع صبي أمرًا مزعجًا؟"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "I'M TRYING,SO IT'S OKAY",
+          "confidence": 0.956,
+          "text_ar": "أنا أحاول، لذا لا بأس"
+        },
+        {
+          "text": "WHAT DO YOU WANT TO DO?",
+          "confidence": 0.931,
+          "text_ar": "ماذا تريد أن تفعل؟"
+        },
+        {
+          "text": "AS LONG AS YOU'RE COOL WITHIT...",
+          "confidence": 0.927,
+          "text_ar": "طالما أنك راضٍ بالأمر..."
+        },
+        {
+          "text": "FORTUNATELY, SHE DIDN'T TELL ME THAT LIVING WITH ME WOULDBE TROUBLESOME.",
+          "confidence": 0.947,
+          "text_ar": "لحسن الحظ، لم تخبرني أن العيش معي سيكون مزعجًا."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "WITHTHE CONSENT OF THE GUARDIANS OF BOTH SIDES, WE CAMETO LIVE TOGETHER.",
+          "confidence": 0.924,
+          "text_ar": " بموافقة أولياء أمور الطرفين، أتينا لنعيش معًا."
+        },
+        {
+          "text": "HOO...",
+          "confidence": 0.926,
+          "text_ar": "هو..."
+        },
+        {
+          "text": "IT'S TIME TO LEAVE FOR WORK. YOU CAN RELAX NOW.",
+          "confidence": 0.92,
+          "text_ar": "حان وقت الذهاب إلى العمل. يمكنك الاسترخاء الآن."
+        },
+        {
+          "text": "YES!",
+          "confidence": 0.983,
+          "text_ar": "حاضر!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "YOUR PHONE IS IN THERE.",
+          "confidence": 0.968,
+          "text_ar": "هاتفك هناك."
+        },
+        {
+          "text": "THANKS. WHAT WAS YOUR NAME?",
+          "confidence": 0.925,
+          "text_ar": "شكرًا لك. ما هو اسمك؟"
+        },
+        {
+          "text": "ME? I AMNAM SEUNGBIN.",
+          "confidence": 0.963,
+          "text_ar": "أنا؟ أنا نام سيونغ بين."
+        },
+        {
+          "text": "SEUNGBIN. I SEE.",
+          "confidence": 0.921,
+          "text_ar": "سيونغ بين. فهمت."
+        },
+        {
+          "text": "IAMHONG DANBI.",
+          "confidence": 0.993,
+          "text_ar": "أنا هونغ دانبي."
+        },
+        {
+          "text": "I'LL LEAVE THEN, SOIF YOU'RE HUNGRY, TAKE SOME- THING FROM THE FRIDGE.",
+          "confidence": 0.939,
+          "text_ar": "سأذهب إذن، وإذا كنت جائعًا، فخذ شيئًا من الثلاجة."
+        },
+        {
+          "text": "YEP,BE CAREFUL!",
+          "confidence": 0.987,
+          "text_ar": "حسناً، انتبهي لنفسك!"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "YOU SAID IT WASOKAY, BUT LIVING WITHA MAN MUSTBEALITTLE UNCOMFORTABLE.",
+          "confidence": 0.95,
+          "text_ar": "قلت إن الأمر لا بأس به، لكن العيش مع رجل لابد أنه مزعج بعض الشيء."
+        },
+        {
+          "text": "HMM..",
+          "confidence": 0.765,
+          "text_ar": "همم.."
+        },
+        {
+          "text": "IFIWANT TOBE AWELCOMEROOMMATE, I'LL HAVE TO WORKON MY PRESENTATIONFOR THE FUTURE.",
+          "confidence": 0.958,
+          "text_ar": "إذا كنت أريد أن أكون رفيق سكن مرحباً به، عليّ تحسين انطباعي للمستقبل."
+        },
+        {
+          "text": "LET'S CHECK THE FRIDGE...",
+          "confidence": 0.943,
+          "text_ar": "دعونا نتفقد الثلاجة..."
+        },
+        {
+          "text": "NXO E!",
+          "confidence": 0.37,
+          "text_ar": "فارغة!"
+        },
+        {
+          "text": "NO.",
+          "confidence": 0.996,
+          "text_ar": "لا."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "SEUNGBIN, H1~",
+          "confidence": 0.741,
+          "text_ar": "سيونغ بين، مرحباً~"
+        },
+        {
+          "text": "IT'S YOU.",
+          "confidence": 0.919,
+          "text_ar": "أنتِ."
+        },
+        {
+          "text": "I HOPE I AREN'T LATE. I ALMOST MISSED THE SUBWAY ON THE WAY HERE.",
+          "confidence": 0.931,
+          "text_ar": "أتمنى ألا أكون متأخرة. كدت أن أفتوت قطار الأنفاق في طريقه إلى هنا."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "WHAT WERE YOU DOING?",
+          "confidence": 0.923,
+          "text_ar": "ماذا كنتِ تفعلين؟"
+        },
+        {
+          "text": "工 OVERSLEPT,",
+          "confidence": 0.593,
+          "text_ar": "لقد استغرقت في النوم،"
+        },
+        {
+          "text": "I WAS WATCHING A DRAMA.",
+          "confidence": 0.94,
+          "text_ar": "كنت أتابع مسلسلاً."
+        },
+        {
+          "text": "HMM?",
+          "confidence": 0.979,
+          "text_ar": "همم؟"
+        },
+        {
+          "text": "YOU SMELL PRETTY GOOD TODAY.",
+          "confidence": 0.914,
+          "text_ar": "رائحتك طيبة جداً اليوم."
+        },
+        {
+          "text": "WHAT? M-MY SMELL?",
+          "confidence": 0.922,
+          "text_ar": "ماذا؟ رائحتي؟"
+        },
+        {
+          "text": "DIDYOU CHANGE YOUR SHAMPOO?",
+          "confidence": 0.971,
+          "text_ar": "هل غيّرت شامبو الشعر الخاص بك؟"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "AH...I BORROWED THE SHAMPOO FROM MY ROOMMATE...",
+          "confidence": 0.936,
+          "text_ar": "آه... لقد استعرت الشامبو من رفيق سكني..."
+        },
+        {
+          "text": "A ROOMMATE, REALLY?",
+          "confidence": 0.925,
+          "text_ar": "رفيق سكن، حقاً؟"
+        },
+        {
+          "text": "YOU USED A VERY FEMININE SHAMPOO.",
+          "confidence": 0.89,
+          "text_ar": "لقد استخدمت شامبو نسائياً للغاية."
+        },
+        {
+          "text": "2 9 nnn",
+          "confidence": 0.13,
+          "text_ar": "أنفاس متسارعة"
+        },
+        {
+          "text": "I-IS THAT SO?",
+          "confidence": 0.818,
+          "text_ar": "أ-أحقاً ذلك؟"
+        },
+        {
+          "text": "ITIS TIGHTENING...!!",
+          "confidence": 0.916,
+          "text_ar": "الأمر يزداد ضيقاً...!!"
+        },
+        {
+          "text": "WHO IS YOUR WHOIS YOUR ROOMMATE?",
+          "confidence": 0.959,
+          "text_ar": "من هو رفيق سكنك؟ من هو؟"
+        },
+        {
+          "text": "MY ROOMMATE??",
+          "confidence": 0.844,
+          "text_ar": "رفيق سكني؟؟"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "BEING AN OFFICE WORKER, HE IS OLDER THAN US. BYALOT.",
+          "confidence": 0.961,
+          "text_ar": "بما أنه موظف مكتب، فهو أكبر منا. بكثير."
+        },
+        {
+          "text": "WHEN CAN I COME HANG OUT?",
+          "confidence": 0.957,
+          "text_ar": "متى يمكنني القدوم والتمضيّة معك؟"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "YOU CAMEIN LATE TONIGHT...",
+          "confidence": 0.955,
+          "text_ar": "لقد عدتِ متأخرة الليلة..."
+        },
+        {
+          "text": "I HAVE TO ASK IFI CAN CALL MY FRIENDSOVER...",
+          "confidence": 0.922,
+          "text_ar": "عليّ أن أستأذنه إن كان بإمكان أصدقائي الحضور..."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "PHEW...",
+          "confidence": 0.973,
+          "text_ar": "فاه..."
+        },
+        {
+          "text": "胡福. 000 号",
+          "confidence": 0.344,
+          "text_ar": "تنهد."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": []
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": ".. FORGOT WE LIVE TOGETHER. HE IS SLEEPING, RIGHT?",
+          "confidence": 0.849,
+          "text_ar": ".. نسيت أننا نعيش معاً. إنه نائم، أليس كذلك؟"
+        },
+        {
+          "text": "I GOT USED TO BEING ALONE...",
+          "confidence": 0.886,
+          "text_ar": "لقد اعتدت على العيش وحدي..."
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "THE NEXT DAY",
+          "confidence": 0.979,
+          "text_ar": "اليوم التالي"
+        },
+        {
+          "text": "ARE YOU LEAVING FOR WORK EARLY?",
+          "confidence": 0.905,
+          "text_ar": "هل تغادر إلى العمل مبكراً؟"
+        },
+        {
+          "text": "Gran",
+          "confidence": 0.997,
+          "text_ar": "صوت حركة"
+        },
+        {
+          "text": "OH,YES.I HAVEAMEETING SOON.",
+          "confidence": 0.956,
+          "text_ar": "أه، نعم. لدي اجتماع قريبًا."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "ISEE~HAVEA SAFE TRIP!!!",
+          "confidence": 0.944,
+          "text_ar": "أهلاً~ رحلة موفقة!!!"
+        },
+        {
+          "text": "YESTERDAYI CAME IN LATE AND MADEALOT OF NOISE,RIGHT?",
+          "confidence": 0.936,
+          "text_ar": "بالأمس عدت متأخراً وأحدثت الكثير من الضجة، أليس كذلك؟"
+        },
+        {
+          "text": "IDON'T KNOW? I COULDN'T HEAR BECAUSE I WAS SLEEPING.",
+          "confidence": 0.924,
+          "text_ar": "لا أعلم؟ لم أسمع شيئاً لأني كنت نائماً."
+        },
+        {
+          "text": "HMM...I SEE... OKAY...",
+          "confidence": 0.934,
+          "text_ar": "همم... فهمت... حسناً..."
+        },
+        {
+          "text": ".WHATIF SHE DRANK A LOT YESTERDAY, SO SHE TOOKOFF HER CLOTHES...",
+          "confidence": 0.919,
+          "text_ar": "... ماذا لو كانت قد شربت الكثير بالأمس، فخلعت ملابسها..."
+        },
+        {
+          "text": "THE FIRST TIME I SAW A WOMAN'S BREASTS IN REAL LIFE,",
+          "confidence": 0.927,
+          "text_ar": "المرة الأولى التي أرى فيها ثديي امرأة في الواقع الحقيقي،"
+        },
+        {
+          "text": "IT WAS MUCH MORE INTENSE THAN A NUDE PHOTO OR VIDEO.",
+          "confidence": 0.947,
+          "text_ar": "كان الأمر أكثر إثارة بكثير من الصور العارية أو مقاطع الفيديو."
+        },
+        {
+          "text": "AAH..",
+          "confidence": 0.856,
+          "text_ar": "آه.."
+        },
+        {
+          "text": "HAAo",
+          "confidence": 0.748,
+          "text_ar": "هاه.."
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "Aanhv 正 Gran",
+          "confidence": 0.514,
+          "text_ar": "أهات متقطعة"
+        },
+        {
+          "text": "Aah\" T0",
+          "confidence": 0.255,
+          "text_ar": "أه.."
+        },
+        {
+          "text": "Hnnav",
+          "confidence": 0.596,
+          "text_ar": "آه.."
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "HAA AA",
+          "confidence": 0.973,
+          "text_ar": "آه آه"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "HAA",
+          "confidence": 0.995,
+          "text_ar": "آه"
+        },
+        {
+          "text": "IT WASA WHILE AGO BUT...",
+          "confidence": 0.925,
+          "text_ar": "لقد مرّ وقت طويل ولكن..."
+        },
+        {
+          "text": "HER BARE BREASTS WERE REALLY BIG...",
+          "confidence": 0.931,
+          "text_ar": "كان ثدياها العاريان كبيرين حقاً..."
+        },
+        {
+          "text": "IAM CUMMING.",
+          "confidence": 0.942,
+          "text_ar": "أنا على وشك القذف."
+        },
+        {
+          "text": "THAT'S A LOT OF LAUNDRY.",
+          "confidence": 0.94,
+          "text_ar": "هذا كثير من الغسيل."
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "OH, MY WASHING MACHINE IS BROKEN.",
+          "confidence": 0.916,
+          "text_ar": "أه، غسالتي معطلة."
+        },
+        {
+          "text": "YEAHZ",
+          "confidence": 0.939,
+          "text_ar": "حقاًّ"
+        },
+        {
+          "text": "THEN HOW DOYOUDO LAUNDRY?",
+          "confidence": 0.953,
+          "text_ar": "إذن كيف تغسل ملابسك؟"
+        },
+        {
+          "text": "...THINKI SHOULD FIXIT, RIGHT?",
+          "confidence": 0.843,
+          "text_ar": "... أعتقد أنه يجب علي إصلاحها، أليس كذلك؟"
+        },
+        {
+          "text": "HOO, IN TIMES LIKE THIS- I HAVE TO ACT AS A ROOMMATE.",
+          "confidence": 0.92,
+          "text_ar": "فوّه، في أوقات كهذه- يجب أن أتصرف كرفيق سكن."
+        },
+        {
+          "text": "INSTEAD OF THINKING ABOUT HER...",
+          "confidence": 0.896,
+          "text_ar": "بدلًا من التفكير بها..."
+        },
+        {
+          "text": "WOW...THESE ARE THE PANTIES THAT ADULT LADIES WEAR.",
+          "confidence": 0.889,
+          "text_ar": "واو... هذه هي الملابس الداخلية التي ترتديها النساء الناضجات."
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "SHOULDI MIX THEMIN WITHMY UNDERWEAR?WOULD IT BE STRANGE?",
+          "confidence": 0.961,
+          "text_ar": "هل أخلطها مع ملابسي الداخلية؟ ألن يكون ذلك غريباً؟"
+        },
+        {
+          "text": "IF ILEAVE IT OUT, I WOULD BE CONSCIOUS ABOUT IT FOR SOME REASON.",
+          "confidence": 0.926,
+          "text_ar": "إذا تركتها خارجاً، فسأشعر بالتوتر بشأنها لسبب ما."
+        },
+        {
+          "text": "SHOULD I ADD IT TO THE SPIN? ASIFITDOESN'T MATTER...",
+          "confidence": 0.935,
+          "text_ar": "هل أضعها في دورة التجفيف؟ وكأن الأمر لا يهم..."
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "HELLO, SEUNGBIN!",
+          "confidence": 0.971,
+          "text_ar": "مرحباً، سيونغ بين!"
+        },
+        {
+          "text": "日 三 155 百",
+          "confidence": 0.374,
+          "text_ar": "أصوات غير واضحة"
+        },
+        {
+          "text": "OH...",
+          "confidence": 0.975,
+          "text_ar": "أه..."
+        },
+        {
+          "text": "HELLO!WHAT ARE YOUDOING HERE? UH...UH...",
+          "confidence": 0.897,
+          "text_ar": "مرحباً! ماذا تفعل هنا؟ أه... أه..."
+        },
+        {
+          "text": "SHIN ISEUL.YOU DIDN'TREMEMBER THE NAME, DID YOU? HAHAHA..O",
+          "confidence": 0.894,
+          "text_ar": "شين إي سول. لم تتذكر الاسم، أليس كذلك؟ هاهاتها.."
+        },
+        {
+          "text": "I SPILLED COFFEE ON MY WHITES,SO I CAME TO WASH IT.",
+          "confidence": 0.907,
+          "text_ar": "لقد سكبت القهوة على ملابسي البيضاء، لذا جئت لأغسلها."
+        },
+        {
+          "text": "SHUCKS, WHAT A MESS. BEEF",
+          "confidence": 0.819,
+          "text_ar": "تباً، يا لها من فوضى."
+        },
+        {
+          "text": "ITHINK YOUR WASH IS DONE.",
+          "confidence": 0.855,
+          "text_ar": "أعتقد أن غسيلك قد انتهى."
+        },
+        {
+          "text": "OH,RIGHT. IAI A",
+          "confidence": 0.541,
+          "text_ar": "أه، صحيح."
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "HANGON..",
+          "confidence": 0.908,
+          "text_ar": "انتظر لحظة.."
+        },
+        {
+          "text": "HMM~ DOESN'T HE KNOW MY NAME??",
+          "confidence": 0.948,
+          "text_ar": "همم~ ألا يعرف اسمي؟؟"
+        },
+        {
+          "text": "SEUNGBIN~",
+          "confidence": 0.983,
+          "text_ar": "سيونغ بين~"
+        },
+        {
+          "text": "YES!!",
+          "confidence": 0.989,
+          "text_ar": "نعم!!"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 28,
+      "sentences": []
+    },
+    {
+      "page": 29,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "TO BE CONTINUED...",
+          "confidence": 0.928,
+          "text_ar": "يتبع..."
+        },
+        {
+          "text": "Translator-Kazo Editor-Xecs",
+          "confidence": 0.972,
+          "text_ar": "المترجم: كازو - المُحرر: إكسيكس"
+        },
+        {
+          "text": "Story-Haron Art-Grid17",
+          "confidence": 0.973,
+          "text_ar": "القصة: هارون - الرسوم: غريد17"
+        },
+        {
+          "text": "Assistant-",
+          "confidence": 0.989,
+          "text_ar": "المساعد:"
+        },
+        {
+          "text": "Assistant-Rin",
+          "confidence": 0.975,
+          "text_ar": "المساعد: رين"
+        },
+        {
+          "text": "MESSAGEBOARD（4THWEEKOCT,2022)",
+          "confidence": 0.937,
+          "text_ar": "لوحة الرسائل (الأسبوع الرابع من أكتوبر، 2022)"
+        },
+        {
+          "text": "We are having a popularity poll event down in the server! You all are invited to join the server and take part in the popularity poll and await resultts!",
+          "confidence": 0.954,
+          "text_ar": "نحن نقيم فعالية استطلاع شعبية في الخادم! أنتم جميعاً مدعوون للانضمام إلى الخادم والمشاركة في استطلاع الشعبية وانتظار النتائج!"
+        },
+        {
+          "text": "The team has 2 spots vacant for the following:",
+          "confidence": 0.967,
+          "text_ar": "يحتوي الفريق على مقعدين شاغرين لما يلي:"
+        },
+        {
+          "text": "Translator-1 Typesetter-1",
+          "confidence": 0.949,
+          "text_ar": "مترجم - 1 مصفف نصوص - 1"
+        },
+        {
+          "text": "Must have PhotoShop as a prerequisite! Must be able to help regularly!",
+          "confidence": 0.951,
+          "text_ar": "يجب أن تمتلك برنامج فوتوشوب كشرط أساسي! يجب أن تكون قادراً على المساعدة بانتظام!"
+        },
+        {
+          "text": "Due to limited spots being available, head to the Discord Server and contact any of the Mods/Admins for recruitment. These are non-paid role positions.",
+          "confidence": 0.966,
+          "text_ar": " نظراً لمحدودية المقاعد المتاحة، توجه إلى خادم الديسكورد وتواصل مع أي من المشرفين/المديرين للتوظيف. هذه الأدوار تطوعية غير مدفوعة."
+        },
+        {
+          "text": "Scan QR code to joín or",
+          "confidence": 0.926,
+          "text_ar": "امسح رمز الاستجابة السريعة للانضمام أو"
+        },
+        {
+          "text": "https://discord.gg/fzTYyNTem",
+          "confidence": 0.969,
+          "text_ar": "https://discord.gg/fzTYyNTem"
+        },
+        {
+          "text": "SUPPORTUS D ON PATREON www.patreon.com/theblank",
+          "confidence": 0.545,
+          "text_ar": "ادعمنا على باتريون www.patreon.com/theblank"
+        },
+        {
+          "text": "Follow us at BATO.TO MangaDex Bato and Hgh ovltymoges Mangadex nood",
+          "confidence": 0.572,
+          "text_ar": "تابعنا على BATO.TO ومانغا ديكس"
+        },
+        {
+          "text": "Search 'THE BLANK' https://bato.to/ group/19858 in group search.",
+          "confidence": 0.885,
+          "text_ar": "ابحث عن 'THE BLANK' على https://bato.to/group/19858 في بحث المجموعات."
+        },
+        {
+          "text": "MANGA &MANHWA &MANHUA INENGLISHFREE AT",
+          "confidence": 0.957,
+          "text_ar": "المانجا والمانهوا والمانهوا باللغة الإنجليزية مجاناً على"
+        },
+        {
+          "text": "MANGADASS.COM",
+          "confidence": 0.988,
+          "text_ar": "MANGADASS.COM"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "菊的的葡 THE WORLDIs MONEYAND POWER",
+          "confidence": 0.132,
+          "text_ar": "العالم هو المال والقوة"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "度目の人 。 生 異世界8",
+          "confidence": 0.466,
+          "text_ar": "شخص في عالم آخر"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 32,
+      "sentences": []
+    },
+    {
+      "page": 33,
+      "image_id": 33,
+      "sentences": []
+    }
+  ]
+}
