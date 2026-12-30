@@ -1,0 +1,1169 @@
+{
+  "manga_id": "mangadass.com__bunking-bed",
+  "chapter_num": "7",
+  "manga_title": "Bunking Bed",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": []
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "THE BLANK W KNU NO DEFAT",
+          "confidence": 0.695,
+          "text_ar": "لا هزيمة"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": []
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": []
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "RULE #2",
+          "confidence": 0.955,
+          "text_ar": "القاعدة رقم 2"
+        },
+        {
+          "text": "DON'T LOOK AT EACH OTHER WHILE SLEEPING...",
+          "confidence": 0.954,
+          "text_ar": "لا ينظر أحدكم إلى الآخر أثناء النوم..."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "WELL, IT DIDN'T SPECIFY WHICHPARTTO NOT PEEK AT.",
+          "confidence": 0.947,
+          "text_ar": "حسنًا، لم يحددوا أي جزء يُمنع النظر إليه."
+        },
+        {
+          "text": "WONDERFUL REALIZATION",
+          "confidence": 0.998,
+          "text_ar": "يا لها من إدراك رائع"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "THIS DOESN'TCOUNT ASPEEPING.",
+          "confidence": 0.971,
+          "text_ar": "هذا لا يُعد خلسة."
+        },
+        {
+          "text": "！!！ 中 中 中",
+          "confidence": 0.106,
+          "text_ar": "اهتزاز!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "HE MUST BE COLD.",
+          "confidence": 0.937,
+          "text_ar": "لا بد أنه يشعر بالبرد."
+        },
+        {
+          "text": "I SHOULD COVER IT.",
+          "confidence": 0.957,
+          "text_ar": "يجب أن أغطيه."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "NOONA...",
+          "confidence": 0.96,
+          "text_ar": "نونا..."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 11,
+      "sentences": []
+    },
+    {
+      "page": 11,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "SHE'S PRETTY...",
+          "confidence": 0.983,
+          "text_ar": "إنها جميلة..."
+        },
+        {
+          "text": "ME?!",
+          "confidence": 0.953,
+          "text_ar": "أنا؟!"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "WAIT...",
+          "confidence": 0.974,
+          "text_ar": "مهلاً..."
+        },
+        {
+          "text": "TALKINGIN YOUR SLEEP...",
+          "confidence": 0.86,
+          "text_ar": "تتحدثين أثناء نومك..."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "WHAI'S GOING ON IN YOUR HEAD..?",
+          "confidence": 0.888,
+          "text_ar": "ما الذي يدور في رأسكِ بحق الجحيم..؟"
+        },
+        {
+          "text": "GOOD NIGHT.",
+          "confidence": 0.943,
+          "text_ar": "تصبحين على خير."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "Bunk BEDS Chapter1 The Assistant's Lewd Service",
+          "confidence": 0.846,
+          "text_ar": "أسرة بطابقين - الفصل الأول: خدمة المساعد الفاضحة"
+        },
+        {
+          "text": "Note This is a fan translation and isn't intended to replace the offi  cial translation. Please support the creators at TOPTOONPLUS",
+          "confidence": 0.95,
+          "text_ar": "ملاحظة: هذه ترجمة جماعية وليست بديلاً للترجمة الرسمية. يرجى دعم الصناع على TOPTOONPLUS"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 16,
+      "sentences": []
+    },
+    {
+      "page": 16,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "SEUNGBIN, ARE YOU AWAKE?",
+          "confidence": 0.934,
+          "text_ar": "سيونغ بين، هل أنت مستيقظ؟"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "YES NOONA, DIDYOU SLEEP WELL?",
+          "confidence": 0.957,
+          "text_ar": "نعم يا نونا، هل نمتِ جيداً؟"
+        },
+        {
+          "text": "I'MTHINKING OF ORDERING TAKEOUT, IS THERE ANYTHING YOU WANTTOEAT?",
+          "confidence": 0.958,
+          "text_ar": "كنت أفكّر في طلب طعام جاهز، هل هناك ما ترغب في أكله؟"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "TAKEOUT? DO YOU ALWAYS IT? DO",
+          "confidence": 0.559,
+          "text_ar": "طعام جاهز؟ أهذا ما تفعليناه دائماً؟"
+        },
+        {
+          "text": "YES,I ALWAYS DO.",
+          "confidence": 0.934,
+          "text_ar": "نعم، أفعل ذلك طوال الوقت."
+        },
+        {
+          "text": "UMM...BUT, WOULDN'T ITBE TOO MUCH OF AN EXPENSE?",
+          "confidence": 0.929,
+          "text_ar": "ممم... لكن، أليس هذا مكلفاً للغاية؟"
+        },
+        {
+          "text": "SINCE WE'RE LIVING TOGETHER, CAN'TI COOK FOR YOU?",
+          "confidence": 0.939,
+          "text_ar": "بما أننا نعيش معاً، ألا يمكنني الطهي لأجلكِ؟"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "ARGH!",
+          "confidence": 0.994,
+          "text_ar": "آرغ!"
+        },
+        {
+          "text": "DO YOU KNOW HOW TO",
+          "confidence": 0.892,
+          "text_ar": "هل تقن/ين..."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "COOK?",
+          "confidence": 0.966,
+          "text_ar": "تعرف الطهي؟"
+        },
+        {
+          "text": "..IT'S THE FIRSTTIMEI HAVE COME HERE TO SHOP.",
+          "confidence": 0.894,
+          "text_ar": "..هذه المرة الأولى التي أتي فيها للتسوق هنا."
+        },
+        {
+          "text": "SALE A火 0,000W",
+          "confidence": 0.232,
+          "text_ar": "تخفيض: 10,000 وون"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "BUT DIDN'T YOU SAY YOU FREQUENTLY COME TO THE SUPER- MARKET?",
+          "confidence": 0.883,
+          "text_ar": "ألم تقلِ إنكِ تأتين إلى السوبرماركت باستمرار؟"
+        },
+        {
+          "text": "IAM CONFUSED...",
+          "confidence": 0.961,
+          "text_ar": "أنا مرتبكة..."
+        },
+        {
+          "text": ".BUTIONLY COME HERE TO BUY DRINKS.",
+          "confidence": 0.942,
+          "text_ar": "..لكنني أتي إلى هنا لشراء المشروبات فقط."
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 23,
+      "sentences": [
+        {
+          "text": "…NOONA LIKES TO DRINK.",
+          "confidence": 0.957,
+          "text_ar": "...نونا تحب الشرب."
+        },
+        {
+          "text": "HMM... DO YOU THINK SO?I USUALLY DRINK ALONE AFTER WORK.",
+          "confidence": 0.897,
+          "text_ar": "همم... أترين ذلك؟ عادة ما أشرب وحدي بعد العمل."
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "DO YOU USUALLY SPEND A LOTOF TIME ALONE?",
+          "confidence": 0.942,
+          "text_ar": "هل تقضين وقتاً طويلاً بمفردكِ عادة؟"
+        },
+        {
+          "text": "NOONA~YOU CAN DRINK WITH ME LATER.",
+          "confidence": 0.959,
+          "text_ar": "نونا~ يمكنكِ الشرب معي لاحقاً."
+        },
+        {
+          "text": "AAV",
+          "confidence": 0.734,
+          "text_ar": "اهتزاز"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_id": 25,
+      "sentences": [
+        {
+          "text": "ORA9.",
+          "confidence": 0.849,
+          "text_ar": "أه."
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 26,
+      "sentences": [
+        {
+          "text": "NOONA,I THINK YOUR HAIR TIE IS COMING LOOSE...",
+          "confidence": 0.932,
+          "text_ar": "نونا، أعتقد أن ربطة شعركِ على وشك السقوط..."
+        },
+        {
+          "text": "..OH? MY HAIR TIE? REALLY???",
+          "confidence": 0.817,
+          "text_ar": "..أه؟ ربطة شعري؟ حقاً؟؟"
+        },
+        {
+          "text": "I JUST TIED A LITTLE LOOSE KNOT...",
+          "confidence": 0.924,
+          "text_ar": "ربطتها بربطة خفيفة ومسترخية فقط..."
+        },
+        {
+          "text": "CAN I FIXIT?",
+          "confidence": 0.896,
+          "text_ar": "هل يمكنني إصلاحها؟"
+        },
+        {
+          "text": "UH? OH, YEAH...",
+          "confidence": 0.895,
+          "text_ar": "هاه؟ أه، حسناً..."
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_id": 27,
+      "sentences": [
+        {
+          "text": "IT FEELS WEIRD...",
+          "confidence": 0.976,
+          "text_ar": "إنه شعور غريب..."
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_id": 28,
+      "sentences": [
+        {
+          "text": "THERE, I'MDONE.",
+          "confidence": 0.983,
+          "text_ar": "هنا، انتهيت."
+        },
+        {
+          "text": "THANKS, WHERE DIDYOU IFARN HOWTO",
+          "confidence": 0.806,
+          "text_ar": "شكراً، أين تعلمتَ"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_id": 29,
+      "sentences": [
+        {
+          "text": "TIE BOWS?",
+          "confidence": 0.967,
+          "text_ar": "ربط العقد؟"
+        },
+        {
+          "text": "I HAVEAN ELDER SISTER, HAHA.",
+          "confidence": 0.975,
+          "text_ar": " لدي أخت كبرى، هاها."
+        },
+        {
+          "text": "OH, YOU HAVEA SISTER, SEUNGBIN?",
+          "confidence": 0.898,
+          "text_ar": "أه، لديك أخت يا سيونغ بين؟"
+        },
+        {
+          "text": "I'DLIKETO HAVE AYOUNGER BROTHER TOO.",
+          "confidence": 0.95,
+          "text_ar": "وددت لو أن لدي أخ أصغر أيضاً."
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "SHE'S OUT HERE WITHOUT A BRA~!!!",
+          "confidence": 0.943,
+          "text_ar": "إنها هنا بالخارج بدون حمالة صدر~!!"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_id": 31,
+      "sentences": [
+        {
+          "text": "I-I T-THINK YOU HAVE AYOUNGER BROTHERNOW!",
+          "confidence": 0.937,
+          "text_ar": "أ-أظن أن لديكِ أخاً أصغر الآن!"
+        },
+        {
+          "text": "BECAUSE I'MHERE... HAHAO",
+          "confidence": 0.867,
+          "text_ar": "لأنني هنا... هاهاها"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "YES, I WILL.",
+          "confidence": 0.964,
+          "text_ar": "نعم، سأفعل."
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_id": 33,
+      "sentences": [
+        {
+          "text": "DANBI NOONA...",
+          "confidence": 0.939,
+          "text_ar": "دانبي نونا..."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_id": 34,
+      "sentences": [
+        {
+          "text": "IT'S THE FIRSTTIMEI HAVE SEEN YOU SMILE.",
+          "confidence": 0.914,
+          "text_ar": "هذه هي المرة الأولى التي أراكي فيها تبتسمين."
+        },
+        {
+          "text": "OH, TISSUES. SHOULDI BUY SOME?",
+          "confidence": 0.945,
+          "text_ar": "أه، مناديل ورقية. هل يجب أن أشتري بعضاً منها؟"
+        },
+        {
+          "text": "TELONE",
+          "confidence": 0.779,
+          "text_ar": "هاتف"
+        },
+        {
+          "text": "ITEL",
+          "confidence": 0.696,
+          "text_ar": "هاتف"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_id": 35,
+      "sentences": []
+    },
+    {
+      "page": 35,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "SEUNGBIN, WHATAREYOU DOING? DOYOU WANT TO BUY CANDY?",
+          "confidence": 0.938,
+          "text_ar": "سيونغ بين، ماذا تفعل؟ أتريد شراء الحلوى؟"
+        },
+        {
+          "text": "OH!",
+          "confidence": 0.981,
+          "text_ar": "أه!"
+        },
+        {
+          "text": "Y mi",
+          "confidence": 0.246,
+          "text_ar": "صوت"
+        },
+        {
+          "text": "DOYOU?! AH...NO!",
+          "confidence": 0.948,
+          "text_ar": "أتريدها؟! آه... لا!"
+        },
+        {
+          "text": "LET'S GO!!!!",
+          "confidence": 0.955,
+          "text_ar": "لنذهب!!!!"
+        },
+        {
+          "text": "中台高/合",
+          "confidence": 0.6,
+          "text_ar": "صوت حركة"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_id": 37,
+      "sentences": []
+    },
+    {
+      "page": 37,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "Danbi Noona",
+          "confidence": 0.982,
+          "text_ar": "دانبي نونا"
+        },
+        {
+          "text": "Danbi Noona",
+          "confidence": 0.991,
+          "text_ar": "دانبي نونا"
+        },
+        {
+          "text": "The picture I took yesterday~",
+          "confidence": 0.981,
+          "text_ar": "الصورة التي التقطتها بالأمس~"
+        },
+        {
+          "text": "Danbi Noona",
+          "confidence": 0.985,
+          "text_ar": "دانبي نونا"
+        },
+        {
+          "text": "It was delicious, Seungbin, study hard~",
+          "confidence": 0.976,
+          "text_ar": "كان طعاماً لذيذاً، يا سيونغ بين، ادرس بجد~"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image_id": 39,
+      "sentences": []
+    },
+    {
+      "page": 39,
+      "image_id": 40,
+      "sentences": [
+        {
+          "text": "Nam Seungbin If there's something you want to eat next time,\"l prepare it for you.",
+          "confidence": 0.874,
+          "text_ar": "نام سيونغ بين إذا كان هناك ما تريد أكله في المرة القادمة، فسأعده لك."
+        },
+        {
+          "text": "Do your best at work!!!",
+          "confidence": 0.964,
+          "text_ar": "ابذل قصارى جهدك في العمل!!!"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 41,
+      "sentences": []
+    },
+    {
+      "page": 41,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "I SHOULD COOKFOR HER MORE OFTENFROM NOW ON.",
+          "confidence": 0.909,
+          "text_ar": "ينبغي لي أن أطبوخ لها بشكل متكرر أكثر من الآن فصاعداً."
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "Nana Hyun Seungbin, what are you doing now?",
+          "confidence": 0.966,
+          "text_ar": "نانا هيون، ماذا تفعلين الآن؟"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "WHAT'S WRONG? NANA, ARE YOU ALRIGHT?!",
+          "confidence": 0.97,
+          "text_ar": "ما الخطب؟ نانا، هل أنت بخير؟!"
+        },
+        {
+          "text": "WHAT'S THIS?",
+          "confidence": 0.966,
+          "text_ar": "ما هذا؟"
+        },
+        {
+          "text": "I TOLD YOUTO CALL A FIRST YEAR BOY WITHGOOD LOOKS.",
+          "confidence": 0.933,
+          "text_ar": "أخبرتك أن تتصلي بطالب سنة أولى وسيم."
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 45,
+      "sentences": [
+        {
+          "text": "YOU AGAIN?",
+          "confidence": 0.959,
+          "text_ar": "أنت مجدداً؟"
+        },
+        {
+          "text": "H-HELLO...",
+          "confidence": 0.944,
+          "text_ar": "م-مرحباً..."
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "COME~ COME CLOSER~",
+          "confidence": 0.965,
+          "text_ar": "تعال~ تعال إلى هنا~"
+        },
+        {
+          "text": ".W-WHAT THE HELL IS GOING ON HERE???",
+          "confidence": 0.932,
+          "text_ar": "م-ما الذي يجري بحق الجحيم هنا؟"
+        },
+        {
+          "text": "WHATIS KIM MISO SUNBAE DOING HERE?",
+          "confidence": 0.878,
+          "text_ar": "ماذا تفعل كيم ميسو سنباي هنا؟"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "image_id": 47,
+      "sentences": []
+    },
+    {
+      "page": 47,
+      "image_id": 48,
+      "sentences": [
+        {
+          "text": "WHY IS SHE PINCHING NANA'S CHEEKS?",
+          "confidence": 0.915,
+          "text_ar": "لماذا تقرص وجنتي نانا؟"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "image_id": 49,
+      "sentences": []
+    },
+    {
+      "page": 49,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "DIDYOU KNOWTHAT HER CHEEKS ARE VERY SOFT? MOSTLY BECAUSE SHE IS YOUNG.",
+          "confidence": 0.926,
+          "text_ar": "ألم تعلم أن وجنتيها ناعمتان جداً؟ ويرجع ذلك أساساً لصغر سنها."
+        },
+        {
+          "text": "YOU DIDN'T HAVE TOBESO SPECIFIC!",
+          "confidence": 0.954,
+          "text_ar": "لم تكن بحاجة لتكون محخداً لهذه الدرجة!"
+        },
+        {
+          "text": "WOULDYOU LIKE TOCHECK IT OUT TOO, SEUNGBIN?",
+          "confidence": 0.939,
+          "text_ar": "هل ترغب في التحقق من ذلك بنفسك أيضاً، سيونغ بين؟"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "image_id": 51,
+      "sentences": [
+        {
+          "text": "I DON'T THINK SHE WANTS ME TO DO IT.",
+          "confidence": 0.946,
+          "text_ar": "لا أعتقد أنها ترغب في أن أفعل ذلك."
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "LOOK, YOU NEED TO GO WITH YOUR GUT FEELING, WHEN WITH HER. WHY DON'T YOU TOUCH HER?",
+          "confidence": 0.899,
+          "text_ar": "انظر، عليك أن تتبع حدسك عندما تكون معها. لماذا لا تلمسها؟"
+        },
+        {
+          "text": "GUESS WHO'S A PERVERT, NANA. HE TOUCHED MY BODY LAST TIME...",
+          "confidence": 0.913,
+          "text_ar": "حزري من هو المنحرف يا نانا. لقد لمس جسدي في المرة السابقة..."
+        },
+        {
+          "text": "NANA, YOU HAVE TO STAY AWAY FROM HIM.",
+          "confidence": 0.921,
+          "text_ar": "نانا، يجب أن تبتعدي عنه."
+        },
+        {
+          "text": "WHO WAS IT,",
+          "confidence": 0.933,
+          "text_ar": "من كان ذاك الذي..."
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "ASKING FOR A MASSAGE!",
+          "confidence": 0.955,
+          "text_ar": "يطلب جلسة تدليك!"
+        },
+        {
+          "text": "SO YOU DO ADMIT IT. AHEM.",
+          "confidence": 0.914,
+          "text_ar": "إذن أنت تعترف بذلك. أحمم."
+        },
+        {
+          "text": "ANYWAY, AS A TEACHING ASSISTANT, I HAVE TO TEACH YOUA LESSON!",
+          "confidence": 0.927,
+          "text_ar": "على أي حال، بصفتي معيدة، يجب أن ألقنك درساً!"
+        },
+        {
+          "text": "YOU WERE ALSO AN ASSISTANT?",
+          "confidence": 0.961,
+          "text_ar": "كنت معيدة أيضاً؟"
+        },
+        {
+          "text": ".SUNBAE, AREN'TYOUALSO ASTUDENT?",
+          "confidence": 0.927,
+          "text_ar": "سنباي، ألست طالبة أيضاً؟"
+        },
+        {
+          "text": "KEEP YOUR MOUTH SHUT, JUNIOR. RESPECT YOUR SUPERIORS.",
+          "confidence": 0.929,
+          "text_ar": "أبقِ فمك مغلقاً ايها الصغير. احترم من هم أقدم منك."
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "image_id": 54,
+      "sentences": [
+        {
+          "text": "IDON'TKNOW WHATKINDOF LESSON YOU'VE GOT IN MIND, I DON'TWANT TO LISTEN...",
+          "confidence": 0.902,
+          "text_ar": "لا أعرف أي نوع من الدروس تدور في ذهنك، لكني لا أريد الاستماع..."
+        },
+        {
+          "text": ".WHAT DO I HAVE TODO?",
+          "confidence": 0.869,
+          "text_ar": "ما الذي يفترض بي فعله؟"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 55,
+      "sentences": [
+        {
+          "text": "REALLY?",
+          "confidence": 0.963,
+          "text_ar": "حقاً؟"
+        },
+        {
+          "text": "I DON'T HAVE A CHOICE.",
+          "confidence": 0.953,
+          "text_ar": "ليس لدي خيار."
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "IT'SA LITTLE INTIMIDATING",
+          "confidence": 0.964,
+          "text_ar": "الأمر مخيف بعض الشيء"
+        },
+        {
+          "text": "ABOUT PROFESSOR CHO HYUN-ILSLECTURE ON PHILOSOPHY...",
+          "confidence": 0.96,
+          "text_ar": "بخصوص محاضرة البروفيسور تشو هيون-إيل في الفلسفة..."
+        },
+        {
+          "text": "SHOULD WE JUSTPUTUPTHESE POSTERS ONALL THE BULLETINBOARDSIN THE UNIVERSITY?",
+          "confidence": 0.946,
+          "text_ar": "هل يجب أن نعلق هذه الملصقات على جميع لوحات الإعلانات في الجامعة فحسب؟"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "SEUNGBIN, I'M SORRY I SHOULDN'T HAVE CALLEDYOU LIKE THAT.",
+          "confidence": 0.899,
+          "text_ar": "سيونغ بين، أنا آسفة، ما كان ينبغي لي أن أتصل بك بهذه الطريقة."
+        },
+        {
+          "text": "NO, NO!IF YOU HAVE TO CALL SOMEONEURGENTLY, YOu CAN CONTACT ME AT ANYTIME!",
+          "confidence": 0.899,
+          "text_ar": "لا، لا! إذا كنت بحاجة إلى الاتصال بشخص بشكل عاجل، يمكنك التواصل معي في أي وقت!"
+        },
+        {
+          "text": "IN RETURN, I WILL TREAT YOU TO DINNER WHEN I'M DONE.",
+          "confidence": 0.93,
+          "text_ar": "في المقابل، سأعزمك على العشاء عندما أنتهي."
+        },
+        {
+          "text": "DINNER WITH NANA? OH, YES, I'M GLAD I CAME.",
+          "confidence": 0.935,
+          "text_ar": "عشاء مع نانا؟ أه، نعم، أنا سعيد لأنني جئت."
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "image_id": 58,
+      "sentences": [
+        {
+          "text": "THEN, LET'S SPLIT UP AND QUICKLY! FINISH",
+          "confidence": 0.939,
+          "text_ar": "إذن، لننفصل وننتهي بسرعة!"
+        },
+        {
+          "text": "IWILL COVER FROM AROUNDTHE LEFT OFTHE STUDENT CENTER!!",
+          "confidence": 0.943,
+          "text_ar": "سأغطي المنطقة المحيطة بيسار مركز الطلاب!!"
+        },
+        {
+          "text": "ANDNANA,IF YOU WALK AROUND TO THE BUILDINGS ONTHE RIGHT, IT'LL BE OVER SOON, RIGHT?!",
+          "confidence": 0.91,
+          "text_ar": "وأنت يا نانا، إن تجولت في المباني على اليمين، سينتهي الأمر قريباً، أليس كذلك؟!"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "OH? YEAH... OKAY",
+          "confidence": 0.72,
+          "text_ar": "أه؟ أجل... حسناً."
+        },
+        {
+          "text": "WHY...",
+          "confidence": 0.889,
+          "text_ar": "لماذا..."
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "image_id": 60,
+      "sentences": [
+        {
+          "text": "AM I REALLY SO STUPID?",
+          "confidence": 0.938,
+          "text_ar": "هل أنا غبي إلى هذا الحد حقاً؟"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "image_id": 61,
+      "sentences": [
+        {
+          "text": "THIS COULD'VE BEEN A DATE...",
+          "confidence": 0.922,
+          "text_ar": "كان يمكن أن يكون هذا موعداً..."
+        },
+        {
+          "text": "GUH...GUHK... GUH...",
+          "confidence": 0.898,
+          "text_ar": "غو... غوهك... غوه..."
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "WHAT, ARE YOUDONE? AND NANA?",
+          "confidence": 0.94,
+          "text_ar": "ما بها، ألم تنتهي بعد؟ وماذا عن نانا؟"
+        },
+        {
+          "text": "SHE'S COMING BY LATER...",
+          "confidence": 0.934,
+          "text_ar": "ستأتي لاحقاً..."
+        },
+        {
+          "text": "YOU BOTH PROBABLY DID IT EFFICIENTLY",
+          "confidence": 0.923,
+          "text_ar": "من المرجح أن كلاكما قد أنجزا الأمر بكفاءة"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "image_id": 63,
+      "sentences": [
+        {
+          "text": "AND SPLIT UP.",
+          "confidence": 0.862,
+          "text_ar": "وانفصلتما."
+        },
+        {
+          "text": "I'M DELIBE- RATELY PAIRING UP BOYS AND GIRLS SO THEY CAN DO IT EFFICIENTLY.",
+          "confidence": 0.939,
+          "text_ar": "أنا أجمع الفتيان والفتيات عمداً في أزواج لكي ينجزوا الأمر بكفاءة."
+        },
+        {
+          "text": "GLOOM. ooo",
+          "confidence": 0.533,
+          "text_ar": "كآبة."
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "image_id": 65,
+      "sentences": [
+        {
+          "text": "HEY...",
+          "confidence": 0.951,
+          "text_ar": "مهلاً..."
+        },
+        {
+          "text": "SINCE YOU WORKED HARD,I",
+          "confidence": 0.928,
+          "text_ar": "بما أنك عملت بجد، سأقوم..."
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "MASSAGE THIS TIME.",
+          "confidence": 0.967,
+          "text_ar": "بتدليكك هذه المرة."
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "image_id": 67,
+      "sentences": [
+        {
+          "text": "EH? I'M GOOD WITHOUT THAT...",
+          "confidence": 0.885,
+          "text_ar": "هاه؟ أنا بخير بدون ذلك..."
+        },
+        {
+          "text": "YOU STILL THINK I'M A BAD PERSON?",
+          "confidence": 0.918,
+          "text_ar": "هل ما زلت تظن أنني شخص سيء؟"
+        },
+        {
+          "text": "COME, SIT DOWN~",
+          "confidence": 0.94,
+          "text_ar": "تعال، اجلس~"
+        },
+        {
+          "text": "OKAY...",
+          "confidence": 0.98,
+          "text_ar": "حسناً..."
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "image_id": 68,
+      "sentences": [
+        {
+          "text": "IF POSSIBLE, FOCUS ON MY LEFT SHOULDER...",
+          "confidence": 0.918,
+          "text_ar": "إن أمكن، ركزي على كتفي الأيسر..."
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "image_id": 69,
+      "sentences": [
+        {
+          "text": "HEY...",
+          "confidence": 0.982,
+          "text_ar": "مهلاً..."
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "DO YOU WANT A BETTER MASSAGE SOMEWHERE ELSE?",
+          "confidence": 0.929,
+          "text_ar": "هل تريد تدليكاً أفضل في مكان آخر؟"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "image_id": 71,
+      "sentences": [
+        {
+          "text": "CULL",
+          "confidence": 0.703,
+          "text_ar": "ابتسم."
+        },
+        {
+          "text": "I'LL RETURN THE FAVOR.",
+          "confidence": 0.925,
+          "text_ar": "سأرد لك الجميل."
+        }
+      ]
+    },
+    {
+      "page": 70,
+      "image_id": 72,
+      "sentences": [
+        {
+          "text": "TO BE CONTINUED...",
+          "confidence": 0.896,
+          "text_ar": "يتبع..."
+        },
+        {
+          "text": "Translator-Kazo Editor-LAce",
+          "confidence": 0.95,
+          "text_ar": "ترجمة: كازو - تدقيق: لاسي"
+        },
+        {
+          "text": "Story-Haron Art-Gridl7",
+          "confidence": 0.948,
+          "text_ar": "القصة: هارون - الرسوم: غريد 17"
+        },
+        {
+          "text": "Assistant-",
+          "confidence": 0.992,
+          "text_ar": "مساعد-"
+        },
+        {
+          "text": "Assistant-Kazo",
+          "confidence": 0.961,
+          "text_ar": "مساعد: كازو"
+        },
+        {
+          "text": "BONUS! ARGH!",
+          "confidence": 0.986,
+          "text_ar": "مكافأة! أرغ!"
+        },
+        {
+          "text": "A panel of Danbi scaring Seungbin~",
+          "confidence": 0.92,
+          "text_ar": "مشهد لدانبي وهي تخيف سيونغ بين~"
+        },
+        {
+          "text": "MANGA & MANHWA & MANHUA INENGLISH FREE AT",
+          "confidence": 0.94,
+          "text_ar": "المانغا والمانهوا والمانهوا بالإنجليزية مجاناً على"
+        },
+        {
+          "text": "MANGADASS.COM",
+          "confidence": 0.98,
+          "text_ar": "MANGADASS.COM"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "image_id": 73,
+      "sentences": [
+        {
+          "text": "菊的的葡 THE WORLDIs MONEYAND POWER",
+          "confidence": 0.132,
+          "text_ar": "العالم يقوم على المال والقوة"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "image_id": 74,
+      "sentences": [
+        {
+          "text": "度目の人 。 生 異世界8",
+          "confidence": 0.466,
+          "text_ar": "شخص في زمن آخر. عالم آخر 8"
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "image_id": 75,
+      "sentences": []
+    },
+    {
+      "page": 74,
+      "image_id": 76,
+      "sentences": []
+    }
+  ]
+}
