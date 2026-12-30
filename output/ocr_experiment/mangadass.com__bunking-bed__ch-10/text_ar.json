@@ -1,0 +1,814 @@
+{
+  "manga_id": "mangadass.com__bunking-bed",
+  "chapter_num": "10",
+  "manga_title": "Bunking Bed",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": []
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "THE BLANK W KNU NO DEFAT",
+          "confidence": 0.74,
+          "text_ar": "لا هزيمة ولا تراجع"
+        },
+        {
+          "text": "TANG",
+          "confidence": 0.634,
+          "text_ar": "طاخ"
+        },
+        {
+          "text": "DANBINOONA HAS ARRIVED?!",
+          "confidence": 0.958,
+          "text_ar": "لقد وصلت الآنا دانبي؟!"
+        },
+        {
+          "text": "LOOKSLIKE YOURROOMMATE IS HERE.",
+          "confidence": 0.935,
+          "text_ar": "يبدو أن رفيقة سكنك قد وصلت."
+        },
+        {
+          "text": "TRI-RING CLICK",
+          "confidence": 0.936,
+          "text_ar": "رنين"
+        },
+        {
+          "text": "TOP CHICK",
+          "confidence": 0.826,
+          "text_ar": "الفتاة الرائعة"
+        },
+        {
+          "text": "SEUNGBIN~ I BROUGHT DINNER...",
+          "confidence": 0.945,
+          "text_ar": "سيونغ بين~ لقد أحضرت العشاء..."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "I'M SO DEAD!!!",
+          "confidence": 0.926,
+          "text_ar": "لقد انتهيت تماماً!!!"
+        },
+        {
+          "text": "…WHO ARE YOU?",
+          "confidence": 0.937,
+          "text_ar": "...من أنتِ؟"
+        },
+        {
+          "text": "NOONA DOESN'T KNOW WHAT'S GOING ON...",
+          "confidence": 0.842,
+          "text_ar": "الآنا لا تفهم ما يحدث..."
+        },
+        {
+          "text": "HI~ I'M SEUNGBIN'S ROOMMATE. MY NAME IS HONG DANBI.",
+          "confidence": 0.944,
+          "text_ar": "مرحباً~ أنا رفيقة سكن سيونغ بين. اسمي هونغ دانبي."
+        },
+        {
+          "text": "OH~",
+          "confidence": 0.982,
+          "text_ar": "أوه~"
+        },
+        {
+          "text": "HELLO!I'M NANA HYUN,I'M SEUNGBIN'S FRIEND.",
+          "confidence": 0.95,
+          "text_ar": "أهلاً! أنا نانا هيون، صديقة سيونغ بين."
+        },
+        {
+          "text": "I BROUGHT CHICKEN FOR DINNER FROM THE COMPANY. WOULD YOU BE INTERESTED?",
+          "confidence": 0.948,
+          "text_ar": "لقد أحضرت الدجاج للعشاء من الشركة. هل ترغبين في مشاركتنا؟"
+        },
+        {
+          "text": "WE ALREADY BROUGHT SOME OF OUROWN HERE. LET'S SHARE!",
+          "confidence": 0.919,
+          "text_ar": "لقد أحضرنا طعامنا معنا بالفعل. دعونا نتشاركه!"
+        },
+        {
+          "text": "I'LL TAKE IT FOR YOU~",
+          "confidence": 0.929,
+          "text_ar": "سأحمله عنكِ~"
+        },
+        {
+          "text": "GLIMPSE.",
+          "confidence": 0.85,
+          "text_ar": "نظرة خاطفة."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "RESPOND NATURALLY AND DON'T PANIC... NOONA TO THE RESCUE!!",
+          "confidence": 0.885,
+          "text_ar": "تصرفي بشكل طبيعي ولا تلتبس الأمور... الآنا للإنقاذ!!"
+        },
+        {
+          "text": "AMI ALREADY DRUNK??",
+          "confidence": 0.954,
+          "text_ar": "هل سكرت بالفعل؟؟"
+        },
+        {
+          "text": "ITHOUGHT SHE NINKED ATME...",
+          "confidence": 0.828,
+          "text_ar": "ظننت أنها غمزت لي..."
+        },
+        {
+          "text": "I WAS SHOCKED.",
+          "confidence": 0.897,
+          "text_ar": "لقد صدمت."
+        },
+        {
+          "text": "IT WAS SO SUDDEN TO SEE A PRETTY WOMAN COMING IN.",
+          "confidence": 0.93,
+          "text_ar": "كان دخول امرأة جميلة أمراً مفاجئاً للغاية."
+        },
+        {
+          "text": "OH... THANK YOU~",
+          "confidence": 0.872,
+          "text_ar": "أوه... شكراً لكِ~"
+        },
+        {
+          "text": "HAHAHA...",
+          "confidence": 0.976,
+          "text_ar": "هاهاها..."
+        },
+        {
+          "text": "SEUNGBIN'S ROOMMATE,WHY ARE YOUBACKSO LATE?",
+          "confidence": 0.958,
+          "text_ar": "رفيقة سكن سيونغ بين، لماذا عدتِ متأخرة هكذا؟"
+        },
+        {
+          "text": "THAT WAS PRETTY TO- THE-POINT.",
+          "confidence": 0.97,
+          "text_ar": "كانت مباشرة وفي الصميم."
+        },
+        {
+          "text": "AH THAT'S BECAUSE ...",
+          "confidence": 0.911,
+          "text_ar": "آه هذا لأن..."
+        },
+        {
+          "text": "I USUALLY WORKOVERTIME AT THE OFFICE.",
+          "confidence": 0.933,
+          "text_ar": "أعمل عادة لساعات إضافية في المكتب."
+        },
+        {
+          "text": "REALLY? IT MUST BE DIFFICULT.",
+          "confidence": 0.943,
+          "text_ar": "حقاً؟ لا بد أن هذا شاق."
+        },
+        {
+          "text": "ARE YOU DATING SEUNGBIN?",
+          "confidence": 0.943,
+          "text_ar": "هل أنتِ مواعدة لسيونغ بين؟"
+        },
+        {
+          "text": "NO, WE'RE IN THE SAME CLASS.",
+          "confidence": 0.937,
+          "text_ar": "لا، نحن في نفس الصف."
+        },
+        {
+          "text": "WE HAVE BEENLONG-TIME FRIENDS.",
+          "confidence": 0.99,
+          "text_ar": "نحن صديقان منذ فترة طويلة."
+        },
+        {
+          "text": "OH, REALLY?",
+          "confidence": 0.921,
+          "text_ar": "أه، حقاً؟"
+        },
+        {
+          "text": "THEN HE DOESN'T HAVE ANY SUCH KIND OF RELATIONSHIP.. 11",
+          "confidence": 0.929,
+          "text_ar": "إذن ليس بينكما أي علاقة من هذا النوع.."
+        },
+        {
+          "text": "WHAT IS YOUR TYPE THEN, NA-HYUN?",
+          "confidence": 0.933,
+          "text_ar": "إذن ما هو نوعك المفضل، ناهيون؟"
+        },
+        {
+          "text": "SOMETHING... CLASSY.?",
+          "confidence": 0.955,
+          "text_ar": "شيء... راقٍ؟"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "WELL, I'VE NEVER REALLY THOUGHT ABOUTIT.",
+          "confidence": 0.963,
+          "text_ar": "حسنل، لم أفكر في الأمر بجدية من قبل."
+        },
+        {
+          "text": "MAYBE A NICE GUY AND SOMEONE I CAN LIVE WITH?MAYBESOMEONE THAT ISAGOOD COOK...",
+          "confidence": 0.84,
+          "text_ar": "ربما شخص لطيف ويمكنني العيش معه؟ ربما شخص يبرع في الطبخ..."
+        },
+        {
+          "text": "ISIT ME? DO YOU MEAN ME?",
+          "confidence": 0.956,
+          "text_ar": "أأنا هو؟ هل تقصدينني؟"
+        },
+        {
+          "text": "WHAT ABOUTYOU, UNNIE?",
+          "confidence": 0.949,
+          "text_ar": "ماذا عنكِ، أوني؟"
+        },
+        {
+          "text": "OH...",
+          "confidence": 0.963,
+          "text_ar": "أوه..."
+        },
+        {
+          "text": "吾片 WELL,I...",
+          "confidence": 0.328,
+          "text_ar": "حسنًا، أنا..."
+        },
+        {
+          "text": "WITHABIT OF A BAD PERSONALITY... MAYBE AN OPPA WHO DOESN'T TALK MUCH ANDHASASENSE OF DISTANCE...?",
+          "confidence": 0.923,
+          "text_ar": "مع القليل من سوء الطباع... ربما أوبّا لا يتحدث كثيراً ولديه حس بالمسافة...؟"
+        },
+        {
+          "text": "THE OPPOSITE, THE OPPOSITE...",
+          "confidence": 0.917,
+          "text_ar": "العكس، العكس..."
+        },
+        {
+          "text": "NO WAIT. I MEAN, LIKE HE ISN'T MUCH OFACOOKANDIS A COMPLETE MACHO.",
+          "confidence": 0.904,
+          "text_ar": "لا انتظر. أعني، كأن لا علاقة له بالطبخ ورجل مفتول العضلات تماماً."
+        },
+        {
+          "text": "SO THAT IS YOUR TYPE~ YOU'RE THE COMPLETE OPPOSITE OF ME, AREN'T YOU?",
+          "confidence": 0.945,
+          "text_ar": "إذن هذا هو نوعك المفضّل~ أنتِ عكسي تماماً، أليس كذلك؟"
+        },
+        {
+          "text": "NOTHING ABOUT THATDESCRIPTION MATCHES ME.?",
+          "confidence": 0.932,
+          "text_ar": "لا شيء من هذا الوصف ينطبق عليّ؟"
+        },
+        {
+          "text": "HAHA..",
+          "confidence": 0.937,
+          "text_ar": "هاها.."
+        },
+        {
+          "text": "THEN YOUR PARTNER MUST MEET THOSE RE- QUIREMENTS.",
+          "confidence": 0.969,
+          "text_ar": "إذن لا بد أن شريكك يلبي تلك الشروط."
+        },
+        {
+          "text": "NO..NOT REALLY...",
+          "confidence": 0.903,
+          "text_ar": "لا.. ليس تماماً..."
+        },
+        {
+          "text": "COME TO THINK OF IT, SHE REALLYDOESN'THAVE A BOYFRIEND?",
+          "confidence": 0.958,
+          "text_ar": "عندما أفكر في الأمر، أليس لداتها حبيب حقاً؟"
+        },
+        {
+          "text": "SHE'S NEVER SAID THAT BEFORE",
+          "confidence": 0.97,
+          "text_ar": "لم تقل ذلك من قبل قط"
+        },
+        {
+          "text": "TAMK",
+          "confidence": 0.863,
+          "text_ar": "طوق"
+        },
+        {
+          "text": "MAYI KNOW, IN WHICH COMPANY DO YOU WORK?",
+          "confidence": 0.94,
+          "text_ar": "هل لي أن أعرف في أي شركة تعملين؟"
+        },
+        {
+          "text": "IWORK IN THE MARKETING TEAMOFH&G COMPANY.",
+          "confidence": 0.944,
+          "text_ar": "أعمل في فريق التسويق بشركة إتش آند جي."
+        },
+        {
+          "text": "WOW, THAT'S A GRAND COMPANY TO BE IN.",
+          "confidence": 0.955,
+          "text_ar": "واو، إنها شركة كبرى حقاً."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "I'M CURIOUS... AS TO IF YOU'VE HAD A PARTNER IN THE PAST.",
+          "confidence": 0.902,
+          "text_ar": "أنا فضولية... عما إذا كان لديك شريك في الماضي."
+        },
+        {
+          "text": "YEAH, MORE OR LESS.",
+          "confidence": 0.98,
+          "text_ar": "نعم، إلى حد ما."
+        },
+        {
+          "text": "THAT'S RIGHT...AH, NAM SEUNGBIN,WHYARE YOU DRINKING BY YOURSELF?!",
+          "confidence": 0.932,
+          "text_ar": "هذا صحيح... آه، نام سيونغ بين، لماذا تشرب وحدك؟!"
+        },
+        {
+          "text": "LET'S JOIN IN TOO!",
+          "confidence": 0.918,
+          "text_ar": "لننضم إليك نحن أيضاً!"
+        },
+        {
+          "text": "0 2 nnn OKAY...",
+          "confidence": 0.17,
+          "text_ar": "حسناً..."
+        },
+        {
+          "text": "BunkBEDS ank",
+          "confidence": 0.71,
+          "text_ar": "أسرة طابقية"
+        },
+        {
+          "text": "Chapter 10 Only an arm pillow but even her breasts..?",
+          "confidence": 0.928,
+          "text_ar": "الفصل 10 مجرد وسادة ذراع ولكن حتى ثدييها..؟"
+        },
+        {
+          "text": "Note This is a fan translation and isn't intended to replace the offi  cial translation. Please support the creators at TOPTOONPLUS",
+          "confidence": 0.942,
+          "text_ar": "ملاحظة: هذه ترجمة من محبين ولا تهدف إلى استبدال الترجمة الرسمية. يرجى دعم الصناع على TOPTOONPLUS"
+        },
+        {
+          "text": "HAHA...",
+          "confidence": 0.878,
+          "text_ar": "هاها..."
+        },
+        {
+          "text": "UNNIE~YOU ARE A REALLY NICE PERSON...GIVE ME YOURNUMBER...!",
+          "confidence": 0.932,
+          "text_ar": "أوني~ أنتِ شخص لطيف حقاً... أعطيني رقمكِ...!"
+        },
+        {
+          "text": "IS IT NOT GOOD FOR HER TO DRINK ALCOHOL?",
+          "confidence": 0.916,
+          "text_ar": "أليس من السيء لها أن تشرب الكحول؟"
+        },
+        {
+          "text": "IDON'T THINK SHE DRANK ALOT...",
+          "confidence": 0.977,
+          "text_ar": "لا أعتقد أنها شربت كثيراً..."
+        },
+        {
+          "text": "NANA,LET'S GET YOU ON THE BED.",
+          "confidence": 0.926,
+          "text_ar": "نانا، دعيني أخذكِ إلى السرير."
+        },
+        {
+          "text": "NO WAY~I HAVE TO WAIT FOR UNNIE'S BOYFRIEND.",
+          "confidence": 0.935,
+          "text_ar": "محال~ عليّ انتظار حبيب الأوني."
+        },
+        {
+          "text": "MY BOYFRIEND... HE WON'T COME BECAUSEIGOT HOME LATE TODAY.",
+          "confidence": 0.923,
+          "text_ar": "حبيبي... لن يأتي لأنني عدت متأخرة اليوم."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "REALLY? IT'S OKAY~",
+          "confidence": 0.935,
+          "text_ar": "حقاً؟ لا بأس~"
+        },
+        {
+          "text": "SEUNGBIN.",
+          "confidence": 0.981,
+          "text_ar": "سيونغ بين."
+        },
+        {
+          "text": "COULD YOU SPARE YOUR BED FOR NANA TONIGHT?",
+          "confidence": 0.93,
+          "text_ar": "هل يمكنك التخلي عن سريرك لنانا الليلة؟"
+        },
+        {
+          "text": "WAKE UP~ HEAVE-HO",
+          "confidence": 0.929,
+          "text_ar": "استيقظي~ هيساً"
+        },
+        {
+          "text": "OH,SURE.",
+          "confidence": 0.975,
+          "text_ar": "أوه، بالطبع."
+        },
+        {
+          "text": "THE SIGHT OF THEM MAKES ME REGRET BEING BORN A MAN.",
+          "confidence": 0.952,
+          "text_ar": "رؤيتهم تجعلني أندم على ولادتي كذكر."
+        },
+        {
+          "text": "SEUNGBIN, HELP ME.",
+          "confidence": 0.964,
+          "text_ar": "سيونغ بين، ساعدني."
+        },
+        {
+          "text": "THIS IS BAD",
+          "confidence": 0.966,
+          "text_ar": "هذا سيء"
+        },
+        {
+          "text": "HUH? OH...THEN, I'M COMING!",
+          "confidence": 0.936,
+          "text_ar": "هاه؟ أوه... إذن، أنا قادم!"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "AH AH AH... HANG ON...!!",
+          "confidence": 0.894,
+          "text_ar": "آه آه آه... انتظر...!!"
+        },
+        {
+          "text": "nn nnn",
+          "confidence": 0.507,
+          "text_ar": "همم همم"
+        },
+        {
+          "text": "SEUNGBIN, BE CAREFUL...! SUPPORT HER BY HER WAIST.",
+          "confidence": 0.947,
+          "text_ar": "سيونغ بين، كن حذراً...! ادعمها من خصرها."
+        },
+        {
+          "text": "nnn 2 WAIST? HER WAIST??",
+          "confidence": 0.499,
+          "text_ar": "الخصر؟ خصرها??"
+        },
+        {
+          "text": "SEUNGBIN,ARE YOU TRYING TO TAKE ADVANTAGE...",
+          "confidence": 0.924,
+          "text_ar": "سيونغ بين، هل تحاول استغلال..."
+        },
+        {
+          "text": "出 IT'S ON ACCIDENT!!",
+          "confidence": 0.324,
+          "text_ar": "لقد حدث ذلك عن طريق الخطأ!!"
+        },
+        {
+          "text": "ON",
+          "confidence": 0.318,
+          "text_ar": "تشغيل"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "SEUNGBIN, YOUR EYES...",
+          "confidence": 0.902,
+          "text_ar": "سيونغ بين، عيناك..."
+        },
+        {
+          "text": "ISEE NOTHING.",
+          "confidence": 0.991,
+          "text_ar": "لا أرى شيئاً."
+        },
+        {
+          "text": "JUST KIDDING.",
+          "confidence": 0.994,
+          "text_ar": "أمزح فقط."
+        },
+        {
+          "text": "DOES NOONA MAKE THESEJOKES WHEN SHE DRINKS?",
+          "confidence": 0.954,
+          "text_ar": "هل تطلق الآنا مثل هذه المزاح عندما تشرب؟"
+        },
+        {
+          "text": "OH,YEAH? HAHA...",
+          "confidence": 0.883,
+          "text_ar": "أوه، حقاً؟ هاها..."
+        },
+        {
+          "text": "HAHA, SO...",
+          "confidence": 0.863,
+          "text_ar": "هاها، إذن..."
+        },
+        {
+          "text": "I'MSORRY, NOONA.I BROUGHT HER OVERWITHOUT TELLING YOU. I DDN'TKNOW YOU WERE ON OVERTIME.",
+          "confidence": 0.885,
+          "text_ar": "أنا آسف، يا آنا. لقد أحضرتها دون أن أخبرك. لم أكن أعلم أنك تعملين بوقت إضافي."
+        },
+        {
+          "text": "NO,I SAID TO BRING YOU A GIRLFRIENDOVER IF YOUHAD ONE.",
+          "confidence": 0.897,
+          "text_ar": "لا، لقد قلت لك أن تحضر صديقتك إذا كان لديك واحدة."
+        },
+        {
+          "text": "SHE'S NOT MY GIRLFRIEND, BUT...",
+          "confidence": 0.892,
+          "text_ar": "هي ليست صديقتي، ولكن..."
+        },
+        {
+          "text": "HMM,DO YOU LIKE HER?",
+          "confidence": 0.884,
+          "text_ar": "ممم، هل تعجبك؟"
+        },
+        {
+          "text": "YOU'RE PRETTY NICE. GIVE IT YOUR BEST.",
+          "confidence": 0.956,
+          "text_ar": "أنت لطيف جداً. ابذل قصارى جهدك."
+        },
+        {
+          "text": "..YES. THANK YOU.",
+          "confidence": 0.84,
+          "text_ar": "..نعم. شكراً لكِ."
+        },
+        {
+          "text": "BY THE WAY, WHAT ARE YOU GOINNA DO ABOUT SLEEPING?",
+          "confidence": 0.934,
+          "text_ar": "بالمناسبة، ماذا ستفعلون بشأن النوم؟"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "HMM...",
+          "confidence": 0.961,
+          "text_ar": "ممم..."
+        },
+        {
+          "text": "HYPOTHETICALLY SPEAKING,WE ONLY HAVE TWO BEDS AND THERE ARE THREE OF US NOW...",
+          "confidence": 0.881,
+          "text_ar": "على سبيل الفرض، ليس لدينا سوى سريرين ونحن ثلاثة الآن..."
+        },
+        {
+          "text": "SINCE IT'S A GUESTIBROUGHT OVER, I THINK IT'S APPROPRIATE FORMY NOONA TO SLEEP COMFORTABLY...",
+          "confidence": 0.918,
+          "text_ar": "بما أنها ضيفة أحضرتها معي، أعتقد أنه من المناسب أن تنام الآنا براحة..."
+        },
+        {
+          "text": "OKAY,SO, OKAY, SO, SINCE NA-HYUN IS AGUEST...!",
+          "confidence": 0.899,
+          "text_ar": "حسناً، إذن، بما أن ناهيون ضيفة...!"
+        },
+        {
+          "text": "IS THIS THE RIGHT SOLUTIoN.?",
+          "confidence": 0.839,
+          "text_ar": "هل هذا هو الحل الصحيح؟"
+        },
+        {
+          "text": "u卜O",
+          "confidence": 0.611,
+          "text_ar": "أوها"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "I CAN'T BELIEVE WE'RE SLEEPINGTOGETHER.THIS ISTOTALLY NOT REMINISCENT OF WHENI SLEPT WITH ISEULNOONA,YEAH RIGHT.",
+          "confidence": 0.923,
+          "text_ar": "لا أصدق أننا سنام معاً. هذا لا يشبه أبداً عندما نمت مع إي سول أوني، بلى حقاً."
+        },
+        {
+          "text": "BUT THIS IS DIFFERENT SINCE DANBINOONADOESN'T SEE ME AS A MAN AT ALL?",
+          "confidence": 0.945,
+          "text_ar": "لكن هذا مختلف نظراً لأن دانبي أوني لا تراني كرجلاً على الإطلاق؟"
+        },
+        {
+          "text": "HOOO...",
+          "confidence": 0.955,
+          "text_ar": "هووو..."
+        },
+        {
+          "text": "IS SHE GOING TO THE BATHROOM?",
+          "confidence": 0.95,
+          "text_ar": "هل ذاهبة إلى الحمام؟"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "SIGH...I NEED TO SLEEP TOO, BUT WHY CAN'T I...",
+          "confidence": 0.857,
+          "text_ar": "تنهد... أحتاج إلى النوم أيضاً، لكن لماذا لا أستطيع..."
+        },
+        {
+          "text": "THE SOUND IS TOO DISTRACTING..",
+          "confidence": 0.85,
+          "text_ar": "الصوت مشتت للغاية.."
+        },
+        {
+          "text": "SEUNGBIN, CAN'T SLEEP?",
+          "confidence": 0.964,
+          "text_ar": "سيونغ بين، ألا تستطيع النوم؟"
+        },
+        {
+          "text": "YOU WERE AWAKE?",
+          "confidence": 0.933,
+          "text_ar": "كنت مستيقظة؟"
+        },
+        {
+          "text": "WELL….YOU HAVEN'T STOPPED FIDGETING.DOYOU FEEL UNCOMFORTABLE SLEEP- ING TOGETHER?",
+          "confidence": 0.891,
+          "text_ar": "حسنًا... لم تتوقف عن التقلب. هل تشعر عدم الراحة للنوم معاً؟"
+        },
+        {
+          "text": "I'MFINE.I THINK YOU'D BE MORE UNCOMFORTABLE THAN I.",
+          "confidence": 0.93,
+          "text_ar": "أنا بخير. أعتقد أنك غير مرتاحة أكثر مني."
+        },
+        {
+          "text": "DON'T MIND ME.I'LL SLEEP SOMEWHERE ELSE.",
+          "confidence": 0.973,
+          "text_ar": "لا تهتم بي. سأنام في مكان آخر."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "URGH..!!",
+          "confidence": 0.946,
+          "text_ar": "أرغ..!!"
+        },
+        {
+          "text": "NOONA...?",
+          "confidence": 0.946,
+          "text_ar": "أوني...؟"
+        },
+        {
+          "text": ".WHY...?",
+          "confidence": 0.869,
+          "text_ar": ".لماذا...؟"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "YOU CAN USE MY ARM AS APILLOW.",
+          "confidence": 0.866,
+          "text_ar": "يمكنك استخدام ذراعي وسادة."
+        },
+        {
+          "text": "ARM... PILLOW?",
+          "confidence": 0.904,
+          "text_ar": "وسادة... ذراع؟"
+        },
+        {
+          "text": ".HUH?",
+          "confidence": 0.799,
+          "text_ar": ".هاه؟"
+        },
+        {
+          "text": "SO YOU CAN GET A GOOD NIGHT'S SLEEP.",
+          "confidence": 0.887,
+          "text_ar": "لكي تحصل على نوم هادئ."
+        },
+        {
+          "text": "NOW,",
+          "confidence": 0.949,
+          "text_ar": "الآن،"
+        },
+        {
+          "text": "LIE DOWN...",
+          "confidence": 0.947,
+          "text_ar": "تمدد..."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "WHAT IF NA-HYUN SEES THIS ON THE WAYOUT? W 1",
+          "confidence": 0.273,
+          "text_ar": "ماذا لو رأت ناهيون هذا وهي مغادرة؟"
+        },
+        {
+          "text": "HMMM",
+          "confidence": 0.882,
+          "text_ar": "هممم"
+        },
+        {
+          "text": "IDIDN'T MEAN TO HUGLIKE THIS...",
+          "confidence": 0.912,
+          "text_ar": "لم أقصد العناق هكذا..."
+        },
+        {
+          "text": "OH, HER BREASTS...",
+          "confidence": 0.92,
+          "text_ar": "أوه، ثدياها..."
+        },
+        {
+          "text": "TO BE CONTINUED...",
+          "confidence": 0.936,
+          "text_ar": "يتبع..."
+        },
+        {
+          "text": "Translator-KaZO Editor-LAce",
+          "confidence": 0.941,
+          "text_ar": "ترجمة-كازو تدقيق-لاسي"
+        },
+        {
+          "text": "Story-Haron Art-Grid17",
+          "confidence": 0.981,
+          "text_ar": "قصة-هارون رسم-غريد 17"
+        },
+        {
+          "text": "Assistant-",
+          "confidence": 0.99,
+          "text_ar": "مساعد-"
+        },
+        {
+          "text": "Assistant -Kazo",
+          "confidence": 0.899,
+          "text_ar": "مساعد-كازو"
+        },
+        {
+          "text": "MANGA & MANHWA & MANHUA IN ENGLISH FREE AT",
+          "confidence": 0.935,
+          "text_ar": "مانجا ومانهوا ومانها بالإنجليزية مجاناً على"
+        },
+        {
+          "text": "MANGADASS.COM",
+          "confidence": 0.986,
+          "text_ar": "MANGADASS.COM"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "菊的的葡 THE WORLDIs MONEYAND POWER",
+          "confidence": 0.132,
+          "text_ar": "العالم هو المال والقوة"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "度目の人 。 生 異世界8",
+          "confidence": 0.466,
+          "text_ar": "عالم آخر"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": []
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": []
+    }
+  ]
+}
