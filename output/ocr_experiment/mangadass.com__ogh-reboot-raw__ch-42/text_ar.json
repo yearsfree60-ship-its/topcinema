@@ -2,47 +2,74 @@
   "manga_id": "mangadass.com__ogh-reboot-raw",
   "chapter_num": "42",
   "manga_title": "Ogh Reboot Raw",
-  "translation_model": "gemini-3.5-flash-lite",
+  "translation_model": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
   "pages": [
     {
       "page": 1,
       "image_id": 1,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "F",
+          "confidence": 0.179,
+          "text_ar": ""
+        },
+        {
+          "text": "BANGHBROS",
+          "confidence": 0.974,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 2,
       "image_id": 2,
       "sentences": [
         {
-          "text": "MANGA18FX.COM",
-          "confidence": 0.984,
+          "text": "MANGA18FX.C0M",
+          "confidence": 0.977,
           "text_ar": ""
         },
         {
           "text": "Read Manga Online in English Free!",
-          "confidence": 0.98,
+          "confidence": 0.966,
           "text_ar": ""
         },
         {
-          "text": "newxtoon5.com",
-          "confidence": 0.997,
+          "text": "최신화업데이트! 지금 바로여기서읽어보세요! newxtoon5.com",
+          "confidence": 0.971,
           "text_ar": ""
+        },
+        {
+          "text": "안 된다니까요~ 우리 집에는.",
+          "confidence": 0.917,
+          "text_ar": "قلت لك لا يمكن... ليس في منزلي."
         }
       ]
     },
     {
       "page": 3,
       "image_id": 3,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "그러면 덕배 씨가 나가주세요.",
+          "confidence": 0.931,
+          "text_ar": "إذًا، اخرج أنت يا دوك-باي."
+        }
+      ]
     },
     {
       "page": 4,
       "image_id": 4,
       "sentences": [
         {
-          "text": "OK",
-          "confidence": 0.61,
-          "text_ar": "حسناً"
+          "text": "네?",
+          "confidence": 0.999,
+          "text_ar": "نعم؟"
+        },
+        {
+          "text": "AOK",
+          "confidence": 0.769,
+          "text_ar": ""
         }
       ]
     },
@@ -51,8 +78,13 @@
       "image_id": 5,
       "sentences": [
         {
-          "text": "TOON '",
-          "confidence": 0.09,
+          "text": "오늘이 부부 방좀제가 빌릴 테니까,",
+          "confidence": 0.945,
+          "text_ar": "بما أنني سأستعير غرفة الزوجية اليوم،"
+        },
+        {
+          "text": "TOON – 뉴엑스트",
+          "confidence": 0.198,
           "text_ar": ""
         }
       ]
@@ -60,21 +92,32 @@
     {
       "page": 6,
       "image_id": 6,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "자리 좀 비켜달라고요.",
+          "confidence": 0.986,
+          "text_ar": "أرجو منك إخلاء المكان."
+        },
+        {
+          "text": "곡리부",
+          "confidence": 0.994,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 7,
       "image_id": 7,
       "sentences": [
         {
-          "text": "TOON 上",
-          "confidence": 0.212,
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.835,
           "text_ar": ""
         },
         {
-          "text": "ユ. 早会.！",
-          "confidence": 0.614,
-          "text_ar": ""
+          "text": "그게 무슨!",
+          "confidence": 0.946,
+          "text_ar": "ما هذا الذي تقوله!"
         }
       ]
     },
@@ -83,9 +126,14 @@
       "image_id": 8,
       "sentences": [
         {
-          "text": "TOON 天",
-          "confidence": 0.257,
+          "text": "TOON 뉴엑스문",
+          "confidence": 0.803,
           "text_ar": ""
+        },
+        {
+          "text": "협조 부탁드립니다.",
+          "confidence": 0.999,
+          "text_ar": "أرجو منك التعاون."
         }
       ]
     },
@@ -94,14 +142,19 @@
       "image_id": 9,
       "sentences": [
         {
-          "text": "爸 希蕾",
-          "confidence": 0.141,
-          "text_ar": "أبي، هيلي"
+          "text": "2 정 탱크 증한",
+          "confidence": 0.188,
+          "text_ar": ""
         },
         {
-          "text": "TOON 爱",
-          "confidence": 0.114,
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.902,
           "text_ar": ""
+        },
+        {
+          "text": "색스 면허. 나라에서 정식 발급된",
+          "confidence": 0.835,
+          "text_ar": "رخصة ممارسة الجنس. صادرة رسميًا من الدولة."
         }
       ]
     },
@@ -110,8 +163,23 @@
       "image_id": 10,
       "sentences": [
         {
-          "text": "？ N w。 m uo",
-          "confidence": 0.347,
+          "text": "중일",
+          "confidence": 0.95,
+          "text_ar": ""
+        },
+        {
+          "text": "알았으면 이제 제 방에 가주실래요? OWN W° M Wo",
+          "confidence": 0.251,
+          "text_ar": "هل فهمت؟ إذًا هل يمكنك الذهاب إلى غرفتي الآن؟"
+        },
+        {
+          "text": "w 2 DKN",
+          "confidence": 0.288,
+          "text_ar": ""
+        },
+        {
+          "text": "y",
+          "confidence": 0.464,
           "text_ar": ""
         }
       ]
@@ -119,15 +187,41 @@
     {
       "page": 11,
       "image_id": 11,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "차라리 보게 해주세요.",
+          "confidence": 0.932,
+          "text_ar": "بل دعني أشاهد، هذا أفضل."
+        },
+        {
+          "text": "Ro TOON 뉴엑스톤",
+          "confidence": 0.371,
+          "text_ar": ""
+        },
+        {
+          "text": "나가는 건 싫어요",
+          "confidence": 0.98,
+          "text_ar": "لا أريد الخروج."
+        }
+      ]
     },
     {
       "page": 12,
       "image_id": 12,
       "sentences": [
         {
+          "text": "그렇게까지 할생각은 없었는데",
+          "confidence": 0.989,
+          "text_ar": "لم أكن أنوي الوصول إلى هذا الحد..."
+        },
+        {
+          "text": "굳이거절할 이유는 없지.",
+          "confidence": 0.922,
+          "text_ar": "لكن لا يوجد سبب يدعوني للرفض."
+        },
+        {
           "text": "OON",
-          "confidence": 0.977,
+          "confidence": 0.909,
           "text_ar": ""
         }
       ]
@@ -135,16 +229,42 @@
     {
       "page": 13,
       "image_id": 13,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "다 뉴엑스톤",
+          "confidence": 0.252,
+          "text_ar": ""
+        },
+        {
+          "text": "저, 정말로?",
+          "confidence": 0.871,
+          "text_ar": "أ-أحقًا؟"
+        },
+        {
+          "text": "당신",
+          "confidence": 1.0,
+          "text_ar": "أنتِ..."
+        }
+      ]
     },
     {
       "page": 14,
       "image_id": 14,
       "sentences": [
         {
-          "text": "TOON 生",
-          "confidence": 0.439,
+          "text": "당신이 방해하지 않겠다면 괜찮대.",
+          "confidence": 0.919,
+          "text_ar": "تقول إنه لا بأس طالما أنك لن تتدخل."
+        },
+        {
+          "text": "STOON 뉴엑스톤",
+          "confidence": 0.923,
           "text_ar": ""
+        },
+        {
+          "text": "알았어요",
+          "confidence": 0.994,
+          "text_ar": "فهمت."
         }
       ]
     },
@@ -153,8 +273,8 @@
       "image_id": 15,
       "sentences": [
         {
-          "text": "24 TOON 文",
-          "confidence": 0.241,
+          "text": "29 TOON 뉴엑스문",
+          "confidence": 0.382,
           "text_ar": ""
         }
       ]
@@ -162,12 +282,34 @@
     {
       "page": 16,
       "image_id": 16,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "OR",
+          "confidence": 0.357,
+          "text_ar": ""
+        },
+        {
+          "text": "M",
+          "confidence": 0.972,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 17,
       "image_id": 17,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "XTOON",
+          "confidence": 0.961,
+          "text_ar": ""
+        },
+        {
+          "text": "H",
+          "confidence": 0.337,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 18,
@@ -177,86 +319,323 @@
     {
       "page": 19,
       "image_id": 19,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "싫으면 언제든 나가도 좋아요.",
+          "confidence": 0.932,
+          "text_ar": "إذا لم يعجبك الأمر، يمكنك الخروج في أي وقت."
+        },
+        {
+          "text": "TOON 뉴엑스톤",
+          "confidence": 0.878,
+          "text_ar": ""
+        },
+        {
+          "text": "O O",
+          "confidence": 0.803,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 20,
       "image_id": 20,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "O",
+          "confidence": 0.303,
+          "text_ar": ""
+        },
+        {
+          "text": "패배한 남자의 모습이 저런 건가.",
+          "confidence": 0.969,
+          "text_ar": "أهذا هو شكل الرجل المهزوم؟"
+        },
+        {
+          "text": "어머!",
+          "confidence": 0.994,
+          "text_ar": "يا إلهي!"
+        }
+      ]
     },
     {
       "page": 21,
       "image_id": 21,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "봐봐. 덕배 씨. 서방님의 자지",
+          "confidence": 0.898,
+          "text_ar": "انظر يا دوك-باي. عضو زوجي..."
+        },
+        {
+          "text": "굉장하지",
+          "confidence": 0.999,
+          "text_ar": "أليس مذهلاً؟"
+        },
+        {
+          "text": "oo",
+          "confidence": 0.443,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 22,
       "image_id": 22,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.835,
+          "text_ar": ""
+        },
+        {
+          "text": "딱딱해.단단하고, 냄새도굉장해.",
+          "confidence": 0.992,
+          "text_ar": "إنه صلب. قاسٍ جدًا، ورائحته مذهلة أيضًا."
+        },
+        {
+          "text": "국가에서 인정한 자지인 거니까.",
+          "confidence": 0.97,
+          "text_ar": "لأنه عضو معترف به من قبل الدولة."
+        }
+      ]
     },
     {
       "page": 23,
       "image_id": 23,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "중일 2",
+          "confidence": 0.159,
+          "text_ar": ""
+        },
+        {
+          "text": "S",
+          "confidence": 0.172,
+          "text_ar": ""
+        },
+        {
+          "text": "응? 뭐라고? 안들려.",
+          "confidence": 0.931,
+          "text_ar": "هاه؟ ماذا قلت؟ لم أسمعك."
+        },
+        {
+          "text": "A",
+          "confidence": 0.785,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 24,
       "image_id": 24,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "이제 헷갈리지 않아.",
+          "confidence": 0.919,
+          "text_ar": "لم أعد أشعر بالحيرة الآن."
+        },
+        {
+          "text": "이게내 진심이야",
+          "confidence": 0.997,
+          "text_ar": "هذه هي مشاعري الحقيقية."
+        }
+      ]
     },
     {
       "page": 25,
       "image_id": 25,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "오요",
+          "confidence": 0.43,
+          "text_ar": ""
+        },
+        {
+          "text": "N OET",
+          "confidence": 0.21,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 26,
       "image_id": 26,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "V",
+          "confidence": 0.404,
+          "text_ar": ""
+        },
+        {
+          "text": "평소보다더",
+          "confidence": 0.999,
+          "text_ar": "أكثر من المعتاد..."
+        },
+        {
+          "text": "Wo",
+          "confidence": 0.806,
+          "text_ar": ""
+        },
+        {
+          "text": "EN S",
+          "confidence": 0.267,
+          "text_ar": ""
+        },
+        {
+          "text": "K",
+          "confidence": 0.401,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 27,
       "image_id": 27,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "짬지가 자지 달라고 애원하고 있어.",
+          "confidence": 0.836,
+          "text_ar": "فرجِي يتوسل للحصول على قضيب."
+        },
+        {
+          "text": "아래가 너무 뜨거워",
+          "confidence": 0.92,
+          "text_ar": "أشعر بحرارة شديدة في الأسفل."
+        },
+        {
+          "text": "N",
+          "confidence": 0.272,
+          "text_ar": ""
+        },
+        {
+          "text": "이",
+          "confidence": 0.972,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 28,
       "image_id": 28,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "손이 제멋대로",
+          "confidence": 0.998,
+          "text_ar": "يداي تتحركان من تلقاء نفسيهما..."
+        },
+        {
+          "text": "O",
+          "confidence": 0.171,
+          "text_ar": ""
+        },
+        {
+          "text": "욱 음란한냄세 … ∞0",
+          "confidence": 0.362,
+          "text_ar": "آه، يا لها من رائحة بذيئة..."
+        }
+      ]
     },
     {
       "page": 29,
       "image_id": 29,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "서",
+          "confidence": 0.286,
+          "text_ar": ""
+        },
+        {
+          "text": "C",
+          "confidence": 0.179,
+          "text_ar": ""
+        },
+        {
+          "text": "M",
+          "confidence": 0.685,
+          "text_ar": ""
+        },
+        {
+          "text": "w",
+          "confidence": 0.451,
+          "text_ar": ""
+        },
+        {
+          "text": "L",
+          "confidence": 0.163,
+          "text_ar": ""
+        },
+        {
+          "text": "W",
+          "confidence": 0.471,
+          "text_ar": ""
+        },
+        {
+          "text": "√ 글",
+          "confidence": 0.156,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 30,
       "image_id": 30,
       "sentences": [
         {
-          "text": "Yoo w",
-          "confidence": 0.155,
-          "text_ar": "أهلاً"
+          "text": "Yod V",
+          "confidence": 0.348,
+          "text_ar": ""
         },
         {
-          "text": "yo",
-          "confidence": 0.43,
-          "text_ar": "مرحباً"
+          "text": "Ydo",
+          "confidence": 0.417,
+          "text_ar": ""
+        },
+        {
+          "text": "c",
+          "confidence": 0.403,
+          "text_ar": ""
         }
       ]
     },
     {
       "page": 31,
       "image_id": 31,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "천박해",
+          "confidence": 1.0,
+          "text_ar": "مبتذلة."
+        },
+        {
+          "text": "천박하다고 생각하는구나.",
+          "confidence": 0.999,
+          "text_ar": "أوه، تظن أنني مبتذلة؟"
+        },
+        {
+          "text": "서방님은 이런나를 좋아해 주는데",
+          "confidence": 0.929,
+          "text_ar": "لكن زوجي يحبني هكذا."
+        }
+      ]
     },
     {
       "page": 32,
       "image_id": 32,
       "sentences": [
         {
-          "text": "do",
-          "confidence": 0.373,
+          "text": "Bot",
+          "confidence": 0.644,
+          "text_ar": ""
+        },
+        {
+          "text": "천박한 건 팩트잖아.하린아.",
+          "confidence": 0.913,
+          "text_ar": "كونك مبتذلة هي حقيقة يا هارين."
+        },
+        {
+          "text": "Yoot-",
+          "confidence": 0.538,
           "text_ar": ""
         }
       ]
@@ -269,21 +648,53 @@
     {
       "page": 34,
       "image_id": 34,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "새",
+          "confidence": 0.131,
+          "text_ar": "جديد"
+        }
+      ]
     },
     {
       "page": 35,
       "image_id": 35,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "보지에 넣는다!",
+          "confidence": 1.0,
+          "text_ar": "أضعها في فرجي!"
+        }
+      ]
     },
     {
       "page": 36,
       "image_id": 36,
       "sentences": [
         {
-          "text": "OH",
-          "confidence": 0.709,
-          "text_ar": "أوه"
+          "text": "D",
+          "confidence": 0.163,
+          "text_ar": ""
+        },
+        {
+          "text": "7m",
+          "confidence": 0.711,
+          "text_ar": ""
+        },
+        {
+          "text": "M MA 2",
+          "confidence": 0.439,
+          "text_ar": ""
+        },
+        {
+          "text": "O",
+          "confidence": 0.562,
+          "text_ar": ""
+        },
+        {
+          "text": "O",
+          "confidence": 0.612,
+          "text_ar": ""
         }
       ]
     },
@@ -292,8 +703,13 @@
       "image_id": 37,
       "sentences": [
         {
-          "text": "人E スト8トス1 0r or",
-          "confidence": 0.394,
+          "text": "시작부터 자궁까지 박아주는 거 좋아",
+          "confidence": 0.939,
+          "text_ar": "أحب أن تدقني حتى الرحم منذ البداية"
+        },
+        {
+          "text": "Yoo",
+          "confidence": 0.774,
           "text_ar": ""
         }
       ]
@@ -303,8 +719,13 @@
       "image_id": 38,
       "sentences": [
         {
-          "text": "TOON X",
-          "confidence": 0.104,
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.886,
+          "text_ar": ""
+        },
+        {
+          "text": "구",
+          "confidence": 0.576,
           "text_ar": ""
         }
       ]
@@ -314,13 +735,18 @@
       "image_id": 39,
       "sentences": [
         {
-          "text": "TOON 美",
-          "confidence": 0.119,
+          "text": "TOON 뉴엑스분",
+          "confidence": 0.785,
           "text_ar": ""
         },
         {
-          "text": "do",
-          "confidence": 0.24,
+          "text": "oo",
+          "confidence": 0.361,
+          "text_ar": ""
+        },
+        {
+          "text": "V",
+          "confidence": 0.164,
           "text_ar": ""
         }
       ]
@@ -330,29 +756,40 @@
       "image_id": 40,
       "sentences": [
         {
-          "text": "bro 015H ス2",
-          "confidence": 0.531,
-          "text_ar": "يا صديقي"
+          "text": "하앙 이상해 보지간다",
+          "confidence": 0.924,
+          "text_ar": "آه, إنه شعور غريب, أكاد أصل"
         },
         {
-          "text": "I",
-          "confidence": 0.12,
-          "text_ar": "أنا"
+          "text": "앗.",
+          "confidence": 0.602,
+          "text_ar": "آه."
         }
       ]
     },
     {
       "page": 41,
       "image_id": 41,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "수",
+          "confidence": 0.501,
+          "text_ar": ""
+        },
+        {
+          "text": "보지넣기만 했는데도 간다아",
+          "confidence": 0.968,
+          "text_ar": "لقد مجرد أدخلته في فرجي وأنا أصل بالفعلي"
+        }
+      ]
     },
     {
       "page": 42,
       "image_id": 42,
       "sentences": [
         {
-          "text": "TOON X",
-          "confidence": 0.049,
+          "text": "TOON 뉴엑스톤",
+          "confidence": 0.846,
           "text_ar": ""
         }
       ]
@@ -362,8 +799,18 @@
       "image_id": 43,
       "sentences": [
         {
-          "text": "TOON 叫人是",
-          "confidence": 0.564,
+          "text": "ø",
+          "confidence": 0.227,
+          "text_ar": ""
+        },
+        {
+          "text": "TOON 뉴엑스문",
+          "confidence": 0.876,
+          "text_ar": ""
+        },
+        {
+          "text": "^ I 20",
+          "confidence": 0.233,
           "text_ar": ""
         }
       ]
@@ -371,20 +818,82 @@
     {
       "page": 44,
       "image_id": 44,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "아ok",
+          "confidence": 0.536,
+          "text_ar": ""
+        },
+        {
+          "text": "ㅇㅇ",
+          "confidence": 0.603,
+          "text_ar": ""
+        },
+        {
+          "text": "헬",
+          "confidence": 0.328,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 45,
       "image_id": 45,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "하하린아!",
+          "confidence": 0.879,
+          "text_ar": "هاه, هارين!"
+        },
+        {
+          "text": "- o wa ~",
+          "confidence": 0.205,
+          "text_ar": ""
+        },
+        {
+          "text": "PSM 3",
+          "confidence": 0.176,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 46,
       "image_id": 46,
       "sentences": [
         {
-          "text": "TOON 发 人是 HOK tol. .",
-          "confidence": 0.046,
+          "text": "보지팡팡",
+          "confidence": 0.694,
+          "text_ar": "صفع الفرج"
+        },
+        {
+          "text": "TOON 뉴엑스문",
+          "confidence": 0.914,
+          "text_ar": ""
+        },
+        {
+          "text": "보지 팡짱해앗 하",
+          "confidence": 0.688,
+          "text_ar": "صفعة قوية على الفرج آه آه"
+        },
+        {
+          "text": "Dom Mo",
+          "confidence": 0.464,
+          "text_ar": ""
+        },
+        {
+          "text": "So",
+          "confidence": 0.384,
+          "text_ar": ""
+        },
+        {
+          "text": "헤",
+          "confidence": 0.748,
+          "text_ar": ""
+        },
+        {
+          "text": "Mo",
+          "confidence": 0.331,
           "text_ar": ""
         }
       ]
@@ -394,29 +903,55 @@
       "image_id": 47,
       "sentences": [
         {
-          "text": "TOON",
-          "confidence": 0.947,
+          "text": "SRON 공손하게 뉴액 다시 말해.",
+          "confidence": 0.571,
+          "text_ar": "أيتها المؤدبة, كرري الكلام مجدداً."
+        },
+        {
+          "text": "DR",
+          "confidence": 0.488,
           "text_ar": ""
         },
         {
-          "text": "吾 OF",
-          "confidence": 0.107,
+          "text": "O o",
+          "confidence": 0.173,
           "text_ar": ""
+        },
+        {
+          "text": "오후우 서방님,서방니임",
+          "confidence": 0.94,
+          "text_ar": "أوهو, زوجي, زوجي العزيز"
         }
       ]
     },
     {
       "page": 48,
       "image_id": 48,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "하린이보지에 진짜첫날밤 가르쳐 주세요 Oo",
+          "confidence": 0.352,
+          "text_ar": "علمني ليلة الدخلة الحقيقية في فرج هارين"
+        },
+        {
+          "text": "Do",
+          "confidence": 0.265,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 49,
       "image_id": 49,
       "sentences": [
         {
-          "text": "0510r5… 01H1,01H",
-          "confidence": 0.53,
+          "text": "앙아앙! 이게,이게 진짜섹스",
+          "confidence": 0.866,
+          "text_ar": "آه أاآه! هذا, هذا هو الجنس حقاً"
+        },
+        {
+          "text": "Do",
+          "confidence": 0.35,
           "text_ar": ""
         }
       ]
@@ -426,9 +961,14 @@
       "image_id": 50,
       "sentences": [
         {
-          "text": "$\\$\\ac}{$ ス台スト 分",
-          "confidence": 0.394,
-          "text_ar": ""
+          "text": "응응! 진짜남자가 해주는섹슈",
+          "confidence": 0.636,
+          "text_ar": "أجل أجل! الجنس الذي يمارسه رجل حقيقي"
+        },
+        {
+          "text": "작은 자지랑 HI며니?",
+          "confidence": 0.358,
+          "text_ar": "قضيب صغير و...؟"
         }
       ]
     },
@@ -437,9 +977,24 @@
       "image_id": 51,
       "sentences": [
         {
-          "text": "2 2Fス1丛27!",
-          "confidence": 0.27,
+          "text": "미교하면 이때?",
+          "confidence": 0.862,
+          "text_ar": "في هذه الحالة؟"
+        },
+        {
+          "text": "oo",
+          "confidence": 0.387,
           "text_ar": ""
+        },
+        {
+          "text": "자,작은자지",
+          "confidence": 0.935,
+          "text_ar": "قض, قضيب صغير"
+        },
+        {
+          "text": "작,자근 샤지쓰레기!",
+          "confidence": 0.862,
+          "text_ar": "قضيب, قضيب صغير تافه!"
         }
       ]
     },
@@ -448,24 +1003,40 @@
       "image_id": 52,
       "sentences": [
         {
-          "text": "GH从10",
-          "confidence": 0.38,
-          "text_ar": ""
+          "text": "덕배 씨의 꼬추는 허접꼬추예요!",
+          "confidence": 0.897,
+          "text_ar": "قضيب دوك-باي مجرد قضيب عديم الفائدة!"
         }
       ]
     },
     {
       "page": 53,
       "image_id": 53,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "덕배씨 저격하라고는 안 했는데?",
+          "confidence": 0.948,
+          "text_ar": "ألم أطلب منك عدم استهداف دوك-باي؟"
+        },
+        {
+          "text": "L",
+          "confidence": 0.452,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 54,
       "image_id": 54,
       "sentences": [
         {
-          "text": "2，スF. GUHM1.01H 01201..",
-          "confidence": 0.455,
+          "text": "오해, 오해하지마 덕배 씨이건 이거언",
+          "confidence": 0.879,
+          "text_ar": "سوء فهم, لا تفهمي خطأ يا هارين, هذا, هذا هو"
+        },
+        {
+          "text": "O스",
+          "confidence": 0.628,
           "text_ar": ""
         }
       ]
@@ -473,15 +1044,31 @@
     {
       "page": 55,
       "image_id": 55,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "오해같은거 아니야.하린아. 덕배 씨 보는 앞에서 보지에 싸줄게!",
+          "confidence": 0.978,
+          "text_ar": "ليس سوء فهم أو ما شابه يا هارين. سأقذف داخل فرجك أمام عيني دوك-باي!"
+        },
+        {
+          "text": "아아",
+          "confidence": 0.898,
+          "text_ar": "آآه"
+        }
+      ]
     },
     {
       "page": 56,
       "image_id": 56,
       "sentences": [
         {
-          "text": "。 4 YOHO a",
-          "confidence": 0.102,
+          "text": "오 01900",
+          "confidence": 0.62,
+          "text_ar": ""
+        },
+        {
+          "text": "YOHO",
+          "confidence": 0.542,
           "text_ar": ""
         }
       ]
@@ -489,20 +1076,62 @@
     {
       "page": 57,
       "image_id": 57,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "덕배씨 구해조!",
+          "confidence": 0.974,
+          "text_ar": "أنقذني يا دوك-باي!"
+        },
+        {
+          "text": "O",
+          "confidence": 0.503,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 58,
       "image_id": 58,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "W",
+          "confidence": 0.32,
+          "text_ar": ""
+        },
+        {
+          "text": "B",
+          "confidence": 0.196,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 59,
       "image_id": 59,
       "sentences": [
         {
-          "text": "不后，不后101 μF",
-          "confidence": 0.322,
+          "text": "뉴엑스트",
+          "confidence": 0.888,
+          "text_ar": ""
+        },
+        {
+          "text": "오오오 지금,지금보지에 싸질러지면 끝이야",
+          "confidence": 0.938,
+          "text_ar": "أوه أوه الآن, إن قُذف داخل فرجي الآن فهذه نهاية المطاف"
+        },
+        {
+          "text": "오호오오 서방님이 보지에 싸면나",
+          "confidence": 0.941,
+          "text_ar": "أوهوهو إن قذف الزوج في فرجي أنا"
+        },
+        {
+          "text": "결혼해버려 이자지랑결혼해",
+          "confidence": 0.989,
+          "text_ar": "سأتزوج, سأتزوج هذا القضيب"
+        },
+        {
+          "text": "LR",
+          "confidence": 0.363,
           "text_ar": ""
         }
       ]
@@ -510,41 +1139,104 @@
     {
       "page": 60,
       "image_id": 60,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "안린",
+          "confidence": 0.462,
+          "text_ar": ""
+        },
+        {
+          "text": "부결 류엑스분",
+          "confidence": 0.381,
+          "text_ar": ""
+        },
+        {
+          "text": "m",
+          "confidence": 0.552,
+          "text_ar": ""
+        },
+        {
+          "text": "하, 하지만 방해해서는 안 된다고.",
+          "confidence": 0.871,
+          "text_ar": "ول, ولكن قيل أنه يجب عدم التدخل."
+        },
+        {
+          "text": "W",
+          "confidence": 0.796,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 61,
       "image_id": 61,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "흐,흐오오옷 하린이 보지에 질내사정 해버릴거야.",
+          "confidence": 0.964,
+          "text_ar": "خ, خووووت سأقوم بالقذف داخل فرج هارين."
+        },
+        {
+          "text": "서방님이 내보지 뺏어갈 거야",
+          "confidence": 0.846,
+          "text_ar": "الزوج سيأخذ مني فرجي"
+        },
+        {
+          "text": "NE Lp",
+          "confidence": 0.629,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 62,
       "image_id": 62,
       "sentences": [
         {
-          "text": "7 GHHM1. D",
-          "confidence": 0.099,
+          "text": "구해줘 덕배씨 d",
+          "confidence": 0.599,
+          "text_ar": "أنقذني يا دوك-باي"
+        },
+        {
+          "text": "뉴엑스 8 5",
+          "confidence": 0.223,
           "text_ar": ""
         },
         {
-          "text": "R 打 。 天 3",
-          "confidence": 0.072,
-          "text_ar": ""
+          "text": "Y 하린아!",
+          "confidence": 0.372,
+          "text_ar": "يا هارين!"
         }
       ]
     },
     {
       "page": 63,
       "image_id": 63,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "싼다!!",
+          "confidence": 0.989,
+          "text_ar": "أنا أقذف!!"
+        },
+        {
+          "text": "뉴엑스문",
+          "confidence": 0.855,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 64,
       "image_id": 64,
       "sentences": [
         {
-          "text": "福 人 k 人",
-          "confidence": 0.053,
+          "text": "HOIO 는 4.0",
+          "confidence": 0.599,
+          "text_ar": ""
+        },
+        {
+          "text": "X 뉴엑스문",
+          "confidence": 0.282,
           "text_ar": ""
         }
       ]
@@ -559,13 +1251,18 @@
       "image_id": 66,
       "sentences": [
         {
-          "text": "双 礼 人是",
-          "confidence": 0.483,
+          "text": "다음화에계속",
+          "confidence": 1.0,
+          "text_ar": "يتبع في الفصل القادم"
+        },
+        {
+          "text": "원작오곡전도사 각색인간사료 그림 위린 삼찌 채생 뉴액스",
+          "confidence": 0.375,
           "text_ar": ""
         },
         {
-          "text": "THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.COM",
-          "confidence": 0.946,
+          "text": "THANKS FOR VISITING AND READING MANGA - MANHUA -MANHWA AT MANGA18FX.C0M",
+          "confidence": 0.948,
           "text_ar": ""
         }
       ]
@@ -573,15 +1270,26 @@
     {
       "page": 67,
       "image_id": 67,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "NGS",
+          "confidence": 0.408,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 68,
       "image_id": 68,
       "sentences": [
         {
-          "text": "吓意 t.w",
-          "confidence": 0.354,
+          "text": "열아효 하다 te..",
+          "confidence": 0.6,
+          "text_ar": ""
+        },
+        {
+          "text": "I",
+          "confidence": 0.314,
           "text_ar": ""
         }
       ]
