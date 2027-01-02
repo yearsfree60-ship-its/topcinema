@@ -7,7 +7,18 @@
     {
       "page": 1,
       "image_id": 1,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "F",
+          "confidence": 0.179,
+          "text_ar": ""
+        },
+        {
+          "text": "BANGHBROS",
+          "confidence": 0.974,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 2,
@@ -15,37 +26,42 @@
       "sentences": [
         {
           "text": "MANGA18FX.C0M",
-          "confidence": 0.976,
+          "confidence": 0.981,
           "text_ar": ""
         },
         {
           "text": "Read Manga Online in English Free!",
-          "confidence": 0.948,
+          "confidence": 0.97,
+          "text_ar": ""
+        },
+        {
+          "text": "최신화업데이트! 지금 바로 여기서 읽어보세요!",
+          "confidence": 0.947,
           "text_ar": ""
         },
         {
           "text": "newxtoon5.com",
-          "confidence": 0.997,
+          "confidence": 0.999,
           "text_ar": ""
         },
         {
-          "text": "HE",
-          "confidence": 0.631,
+          "text": "삼계탕",
+          "confidence": 0.837,
+          "text_ar": "حساء الدجاج بالجينسنغ"
+        },
+        {
+          "text": "T",
+          "confidence": 0.502,
           "text_ar": ""
         },
         {
-          "text": "TUOTOTUTU",
-          "confidence": 0.486,
+          "text": "N TU09 KTU09 TO9:EM TO9",
+          "confidence": 0.403,
           "text_ar": ""
         },
         {
-          "text": "X《TU093《T0093 TUO33 《TU0",
-          "confidence": 0.542,
-          "text_ar": ""
-        },
-        {
-          "text": "《海加田《 《TUO933X",
-          "confidence": 0.593,
+          "text": "(00 <TUOSEBX",
+          "confidence": 0.466,
           "text_ar": ""
         }
       ]
@@ -58,21 +74,63 @@
     {
       "page": 4,
       "image_id": 4,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "K",
+          "confidence": 0.368,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 5,
       "image_id": 5,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "AO",
+          "confidence": 0.703,
+          "text_ar": ""
+        },
+        {
+          "text": "가슴 정말 좋아하네. 당신?",
+          "confidence": 0.987,
+          "text_ar": "أنتِ حقاً تحبين الصدور، أليس كذلك؟"
+        },
+        {
+          "text": "너무커서 별로라는 말 많았는데",
+          "confidence": 0.945,
+          "text_ar": "رغم أن البعض قال إنها كبيرة جداً وليست مميزة"
+        },
+        {
+          "text": "E",
+          "confidence": 0.409,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 6,
       "image_id": 6,
       "sentences": [
         {
-          "text": "TOON 打",
-          "confidence": 0.15,
+          "text": "우리 누나도 이 정도 하는데, 난 좋아해.",
+          "confidence": 0.885,
+          "text_ar": "أختي أيضاً بهذا الحجم تقريباً، وأنا أحب ذلك."
+        },
+        {
+          "text": "TOON 뉴엑스문",
+          "confidence": 0.98,
           "text_ar": ""
+        },
+        {
+          "text": "그분께 감사드려야겠네.",
+          "confidence": 0.998,
+          "text_ar": "يجب أن أكون ممتناً لذلك الشخص."
+        },
+        {
+          "text": "음?",
+          "confidence": 0.994,
+          "text_ar": "مم؟"
         }
       ]
     },
@@ -86,8 +144,28 @@
       "image_id": 8,
       "sentences": [
         {
-          "text": "TOON 号0",
-          "confidence": 0.519,
+          "text": "지금의 당신을 만드는데,",
+          "confidence": 0.995,
+          "text_ar": "لأنها على ما يبدو كان لها تأثير كبير"
+        },
+        {
+          "text": "큰영향을 미쳤을것 같으니까",
+          "confidence": 0.997,
+          "text_ar": "في تكوين ما أنتِ عليه اليوم."
+        },
+        {
+          "text": "h",
+          "confidence": 0.352,
+          "text_ar": ""
+        },
+        {
+          "text": "TODN 뉴엑스트 누나몸이 개꼴려서 미칠 것 같긴 했지.",
+          "confidence": 0.774,
+          "text_ar": "على أي حال، جسد أختي مثير لدرجة تجعلني أجن."
+        },
+        {
+          "text": "어리브",
+          "confidence": 0.614,
           "text_ar": ""
         }
       ]
@@ -97,75 +175,178 @@
       "image_id": 9,
       "sentences": [
         {
-          "text": "O MNNG",
-          "confidence": 0.43,
+          "text": "O MRO",
+          "confidence": 0.396,
           "text_ar": ""
+        },
+        {
+          "text": "대단하네",
+          "confidence": 1.0,
+          "text_ar": "رائع."
         }
       ]
     },
     {
       "page": 10,
       "image_id": 10,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "앙 그렇게했는데 또 √",
+          "confidence": 0.384,
+          "text_ar": ""
+        },
+        {
+          "text": "하린이 몸도 존나 좋은가 봐. 내 자지가.",
+          "confidence": 0.862,
+          "text_ar": "يبدو أن جسد هارين رائع حقاً أيضاً. قضيبي يظن ذلك."
+        }
+      ]
     },
     {
       "page": 11,
       "image_id": 11,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "어떻 좋아",
+          "confidence": 0.865,
+          "text_ar": "كم هو رائع."
+        }
+      ]
     },
     {
       "page": 12,
       "image_id": 12,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "Y",
+          "confidence": 0.194,
+          "text_ar": ""
+        },
+        {
+          "text": "그렇게 침실을 시작으로",
+          "confidence": 0.99,
+          "text_ar": "وهكذا، بدءاً من غرفة النوم،"
+        },
+        {
+          "text": "뉴엑스톤",
+          "confidence": 0.888,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 13,
       "image_id": 13,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "D",
+          "confidence": 0.273,
+          "text_ar": ""
+        },
+        {
+          "text": "집안 구석구석 나와 하린의 흔적을 남겼고",
+          "confidence": 0.939,
+          "text_ar": "تركنا آثارنا أنا وهارين في كل زاوية من المنزل،"
+        }
+      ]
     },
     {
       "page": 14,
       "image_id": 14,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "Y000",
+          "confidence": 0.537,
+          "text_ar": ""
+        },
+        {
+          "text": "3 뉴엑스트",
+          "confidence": 0.328,
+          "text_ar": ""
+        },
+        {
+          "text": "덕배는",
+          "confidence": 0.979,
+          "text_ar": "وبدأ دوك-باي"
+        }
+      ]
     },
     {
       "page": 15,
       "image_id": 15,
       "sentences": [
         {
-          "text": "EF E",
-          "confidence": 0.187,
-          "text_ar": ""
+          "text": "자신의 성적 취향을 마주하기 시작했다.",
+          "confidence": 0.958,
+          "text_ar": "في مواجهة ميوله الجنسية."
+        },
+        {
+          "text": "E 탁",
+          "confidence": 0.595,
+          "text_ar": "تربيت"
+        },
+        {
+          "text": "탁",
+          "confidence": 0.916,
+          "text_ar": "تربيت"
         }
       ]
     },
     {
       "page": 16,
       "image_id": 16,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "을위로쓸어울리서장금해제",
+          "confidence": 0.728,
+          "text_ar": "إلغاء قفل الشاشة بالمسح لأعلى"
+        },
+        {
+          "text": "국리부",
+          "confidence": 0.731,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 17,
       "image_id": 17,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "AH",
+          "confidence": 0.488,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 18,
       "image_id": 18,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "하아암~ 역시 잠은 내 집에서 자야지.",
+          "confidence": 0.935,
+          "text_ar": "تآآه~ النوم في منزلي هو الأفضل حقاً."
+        }
+      ]
     },
     {
       "page": 19,
       "image_id": 19,
       "sentences": [
         {
-          "text": "Me",
-          "confidence": 0.606,
-          "text_ar": ""
+          "text": "굶적 굶적",
+          "confidence": 0.769,
+          "text_ar": "حك حك"
         },
         {
-          "text": "T 生 ON 中国人是",
-          "confidence": 0.142,
+          "text": "저",
+          "confidence": 0.326,
+          "text_ar": "أنا"
+        },
+        {
+          "text": "M ON V스D",
+          "confidence": 0.242,
           "text_ar": ""
         }
       ]
@@ -173,69 +354,167 @@
     {
       "page": 20,
       "image_id": 20,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "물 사와야겠네.",
+          "confidence": 0.958,
+          "text_ar": "عليّ شراء بعض الماء."
+        }
+      ]
     },
     {
       "page": 21,
       "image_id": 21,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "내",
+          "confidence": 0.186,
+          "text_ar": "أنا"
+        },
+        {
+          "text": "L",
+          "confidence": 0.233,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 22,
       "image_id": 22,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "9o1",
+          "confidence": 0.451,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 23,
       "image_id": 23,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "운석 떨어졌던 자리에 사람들이 모여있네.",
+          "confidence": 0.943,
+          "text_ar": "هناك حشد من الناس متجمع في مكان سقوط النيازك."
+        },
+        {
+          "text": "이상한 사람들도 있고.",
+          "confidence": 0.983,
+          "text_ar": "وهناك أشخاص أغرباء أيضاً."
+        },
+        {
+          "text": "T어어",
+          "confidence": 0.528,
+          "text_ar": "أه؟"
+        }
+      ]
     },
     {
       "page": 24,
       "image_id": 24,
       "sentences": [
         {
-          "text": "叶圣礼外？",
-          "confidence": 0.6,
-          "text_ar": ""
+          "text": "MM 지금눈 마주친 건가?",
+          "confidence": 0.601,
+          "text_ar": "هل تقاطعت نظراتنا للتو؟"
         }
       ]
     },
     {
       "page": 25,
       "image_id": 25,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "어어 내쪽으로 오는데?!",
+          "confidence": 0.948,
+          "text_ar": "هذا، إنه قادم في اتجاهي؟!"
+        },
+        {
+          "text": "에",
+          "confidence": 0.226,
+          "text_ar": "آه"
+        }
+      ]
     },
     {
       "page": 26,
       "image_id": 26,
       "sentences": [
         {
-          "text": "TOON X 人",
-          "confidence": 0.052,
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.78,
           "text_ar": ""
         },
         {
-          "text": "NOO",
-          "confidence": 0.383,
-          "text_ar": ""
+          "text": "여기 주민이세요?",
+          "confidence": 0.997,
+          "text_ar": "هل أنت من مقيمي هذا الحي؟"
+        },
+        {
+          "text": "아,예",
+          "confidence": 0.887,
+          "text_ar": "أه، نعم."
+        },
+        {
+          "text": "에어",
+          "confidence": 0.626,
+          "text_ar": "أه؟"
         }
       ]
     },
     {
       "page": 27,
       "image_id": 27,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "이거.기념으로 가지실래요?",
+          "confidence": 0.999,
+          "text_ar": "هل ترغب في أخذ هذا تذكاراً؟"
+        },
+        {
+          "text": "예?",
+          "confidence": 1.0,
+          "text_ar": "نعم؟"
+        }
+      ]
     },
     {
       "page": 28,
       "image_id": 28,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "슥",
+          "confidence": 0.689,
+          "text_ar": "تمرير"
+        },
+        {
+          "text": "이걸왜?",
+          "confidence": 0.999,
+          "text_ar": "لماذا أعطاني هذا؟"
+        },
+        {
+          "text": "그쪽이 가지시는 게 좋을 거 같아서요.",
+          "confidence": 0.917,
+          "text_ar": "لأنني أعتقد أنه سيكون من الأفضل لك أن تحتفظ به."
+        },
+        {
+          "text": "운석?",
+          "confidence": 0.599,
+          "text_ar": "نيزك؟"
+        }
+      ]
     },
     {
       "page": 29,
       "image_id": 29,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "예에그럼, 기념으로",
+          "confidence": 0.924,
+          "text_ar": "حسناً، إذن كتذكار..."
+        }
+      ]
     },
     {
       "page": 30,
@@ -245,66 +524,200 @@
     {
       "page": 31,
       "image_id": 31,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "왔어?",
+          "confidence": 1.0,
+          "text_ar": "أعُدتّ؟"
+        },
+        {
+          "text": "누나?",
+          "confidence": 0.999,
+          "text_ar": "أختي؟"
+        },
+        {
+          "text": "밥먹자 오는길에 고기랑 술좀 사왔어",
+          "confidence": 0.923,
+          "text_ar": "لنأكل، اشتريت بعض اللحم والشراب في طريق عودتي."
+        }
+      ]
     },
     {
       "page": 32,
       "image_id": 32,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "진짜사회인 냄새난다.누나.",
+          "confidence": 0.993,
+          "text_ar": "تبدين كشخص بالغ حقاً يا أختي."
+        },
+        {
+          "text": "왜,고기랑 술 말고 월 사 와야 하는데?",
+          "confidence": 0.935,
+          "text_ar": "لماذا، ماذا كان يجب أن أشتري غير اللحم والشراب؟"
+        },
+        {
+          "text": "아니,최고라고.",
+          "confidence": 0.995,
+          "text_ar": "لا، أعني أنه اختيار رائع."
+        }
+      ]
     },
     {
       "page": 33,
       "image_id": 33,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "주 .°",
+          "confidence": 0.374,
+          "text_ar": ""
+        },
+        {
+          "text": "AR Z",
+          "confidence": 0.184,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 34,
       "image_id": 34,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "그",
+          "confidence": 0.127,
+          "text_ar": "ذلك"
+        }
+      ]
     },
     {
       "page": 35,
       "image_id": 35,
       "sentences": [
         {
-          "text": "程 强 OON 人是",
-          "confidence": 0.439,
-          "text_ar": ""
+          "text": "우물 우 OON 뉴엑스문",
+          "confidence": 0.557,
+          "text_ar": "قضم قضم"
+        },
+        {
+          "text": "그때랑은 완전 딴판이야.",
+          "confidence": 0.99,
+          "text_ar": "الأمر مختلف تماماً مقارنة بذاك الوقت."
+        },
+        {
+          "text": "누나배고프다. 밥이나좀 해와봐.",
+          "confidence": 0.929,
+          "text_ar": "أنا جائع يا أختي. اذهبي وحضري بعض الطعام."
         }
       ]
     },
     {
       "page": 36,
       "image_id": 36,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "결혼도 한다는 사람이 직접 요리해주지는 않고 “",
+          "confidence": 0.152,
+          "text_ar": "الشخص الذي على وشك الزواج لا يطهو بنفسه حتى..."
+        },
+        {
+          "text": "N",
+          "confidence": 0.939,
+          "text_ar": ".."
+        },
+        {
+          "text": "하? 서방님한테 해줄 요리를 왜 너한테 해줘?",
+          "confidence": 0.881,
+          "text_ar": "هاه؟ لماذا أطهو لك ما يفترض أن أطهوه لعزيزي؟"
+        }
+      ]
     },
     {
       "page": 37,
       "image_id": 37,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "뉴얼",
+          "confidence": 0.485,
+          "text_ar": "..."
+        },
+        {
+          "text": "서방님 ∞00 존나 고풍스럽네 O°° 시발 °°",
+          "confidence": 0.42,
+          "text_ar": "عزيزي؟ هذا فخم للغاية، تبّاً."
+        }
+      ]
     },
     {
       "page": 38,
       "image_id": 38,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "그랬던 누나였는데",
+          "confidence": 0.972,
+          "text_ar": "تلك الأخت التي كانت كذلك..."
+        },
+        {
+          "text": "이런일상을 보낼줄 상상이나 했겠어",
+          "confidence": 0.96,
+          "text_ar": "هل تخيلت يوماً أنني سأقضي مثل هذه الحياة اليومية؟"
+        },
+        {
+          "text": "왜?얼굴에 뭐 묻었어?",
+          "confidence": 0.925,
+          "text_ar": "ما بك؟ هل علق شيء على وجهك؟"
+        }
+      ]
     },
     {
       "page": 39,
       "image_id": 39,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "예뻐서",
+          "confidence": 0.986,
+          "text_ar": "لأنك جميلة."
+        },
+        {
+          "text": "혹시 돈 필요해? 누나도 이번달 조금 힘들어",
+          "confidence": 0.954,
+          "text_ar": "هل تحتاج إلى مال لسبب ما؟ الأخت تعاني قليلاً هذا الشهر أيضاً."
+        },
+        {
+          "text": "아니,한번 말해봤어",
+          "confidence": 0.993,
+          "text_ar": "لا، كنت أقول هذا فقط."
+        }
+      ]
     },
     {
       "page": 40,
       "image_id": 40,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "철좀들었나 우리 동생.",
+          "confidence": 0.972,
+          "text_ar": "أعتقد أن أخينا الصغير قد عقل قليلاً."
+        },
+        {
+          "text": "나",
+          "confidence": 0.275,
+          "text_ar": "أنا"
+        },
+        {
+          "text": "탓 -",
+          "confidence": 0.158,
+          "text_ar": "-"
+        }
+      ]
     },
     {
       "page": 41,
       "image_id": 41,
       "sentences": [
         {
-          "text": "业 F 兴K",
-          "confidence": 0.093,
+          "text": "a",
+          "confidence": 0.76,
           "text_ar": ""
         }
       ]
@@ -312,38 +725,87 @@
     {
       "page": 42,
       "image_id": 42,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "데글",
+          "confidence": 0.286,
+          "text_ar": "تنهد"
+        },
+        {
+          "text": "갑자기 확 졸려오네.",
+          "confidence": 0.97,
+          "text_ar": "أشعر بالنعاس الشديد فجأة."
+        },
+        {
+          "text": "L T",
+          "confidence": 0.404,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 43,
       "image_id": 43,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "장석아? 괜찮아?",
+          "confidence": 0.973,
+          "text_ar": "جانغ-سوك؟ هل أنت بخير؟"
+        },
+        {
+          "text": "침대로가자 물 줄게",
+          "confidence": 0.856,
+          "text_ar": "دعنا نذهب إلى السرير، سأحضر لك بعض الماء."
+        }
+      ]
     },
     {
       "page": 44,
       "image_id": 44,
       "sentences": [
         {
-          "text": "TOON 打",
-          "confidence": 0.31,
+          "text": "TOON 뉴엑스문",
+          "confidence": 0.871,
           "text_ar": ""
         },
         {
-          "text": "XXXXX4km",
-          "confidence": 0.944,
-          "text_ar": ""
+          "text": "긴급 재난 문자 XXXXX남남서4km 방향지역내혜성관측, 거ㅈ이그매기L거ㅠ터",
+          "confidence": 0.556,
+          "text_ar": "رسالة كارثة طارئة: رصد مذنب في المنطقة على بعد 4 كم جنوب جنوب غرب..."
         }
       ]
     },
     {
       "page": 45,
       "image_id": 45,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "참고 대응XXXXX",
+          "confidence": 0.963,
+          "text_ar": "يرجى توخي الحذر والاستجابة..."
+        },
+        {
+          "text": "혜성",
+          "confidence": 0.965,
+          "text_ar": "مذنب..."
+        },
+        {
+          "text": "장석아일어나 들어가서 자라니까 OMON",
+          "confidence": 0.547,
+          "text_ar": "استيقظ يا جانغ-سوك، ألم أقل لك أن تدخل وتنام؟"
+        }
+      ]
     },
     {
       "page": 46,
       "image_id": 46,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "몸에힘이 들어가지 않아.",
+          "confidence": 0.966,
+          "text_ar": "لا أستطيع جمع أي قوة في جسدي."
+        }
+      ]
     },
     {
       "page": 47,
@@ -353,20 +815,47 @@
     {
       "page": 48,
       "image_id": 48,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "꿈인가",
+          "confidence": 0.999,
+          "text_ar": "أحلم؟"
+        }
+      ]
     },
     {
       "page": 49,
       "image_id": 49,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "일어났으면 여기와봐.",
+          "confidence": 0.95,
+          "text_ar": "إن استيقظت تعال إلى هنا."
+        }
+      ]
     },
     {
       "page": 50,
       "image_id": 50,
       "sentences": [
         {
-          "text": "rOON",
-          "confidence": 0.798,
+          "text": "잠들어서 미안. 지민아~!",
+          "confidence": 0.956,
+          "text_ar": "آسف للنوم. جي-مين!"
+        },
+        {
+          "text": "어제 못한 만큼 오늘도 질내사정 섹스할까?",
+          "confidence": 0.913,
+          "text_ar": "هل نمارس الجنس بالحقن الداخلي اليوم بقدر ما فاتنا بالأمس؟"
+        },
+        {
+          "text": "하하",
+          "confidence": 0.929,
+          "text_ar": "هاها"
+        },
+        {
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.832,
           "text_ar": ""
         }
       ]
@@ -376,8 +865,23 @@
       "image_id": 51,
       "sentences": [
         {
-          "text": "7 V o ~ m",
-          "confidence": 0.186,
+          "text": "그런 말이 나오지? 이쓰레기 새끼야",
+          "confidence": 0.946,
+          "text_ar": "كيف تتفوه بمثل هذا الكلام؟ أيها الحقير اللعين."
+        },
+        {
+          "text": "W",
+          "confidence": 0.354,
+          "text_ar": ""
+        },
+        {
+          "text": "CV",
+          "confidence": 0.239,
+          "text_ar": ""
+        },
+        {
+          "text": "√ v~ VVo V W",
+          "confidence": 0.238,
           "text_ar": ""
         }
       ]
@@ -385,17 +889,50 @@
     {
       "page": 52,
       "image_id": 52,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "어라? 화났나?",
+          "confidence": 0.998,
+          "text_ar": "أهذا؟ هل غضبتِ؟"
+        },
+        {
+          "text": "누나.내 자지 빨고 싶지 않아?",
+          "confidence": 0.94,
+          "text_ar": "أختي، ألا تريدين لعق قضيبي؟"
+        },
+        {
+          "text": "<M",
+          "confidence": 0.37,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 53,
       "image_id": 53,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "미친새끼!!",
+          "confidence": 0.948,
+          "text_ar": "أيتها الحقيرة المجنونة!!"
+        }
+      ]
     },
     {
       "page": 54,
       "image_id": 54,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "자..잠깐!!",
+          "confidence": 0.993,
+          "text_ar": "ان... انتظري!!"
+        },
+        {
+          "text": "뭐지?이상하다 자지로도 화가 안 풀린다고?",
+          "confidence": 0.978,
+          "text_ar": "ما هذا؟ الأمر غريب، ألا يهدأ غضبك حتى بالقضيب؟"
+        }
+      ]
     },
     {
       "page": 55,
@@ -407,8 +944,18 @@
       "image_id": 56,
       "sentences": [
         {
-          "text": "I",
-          "confidence": 0.099,
+          "text": "a",
+          "confidence": 0.369,
+          "text_ar": ""
+        },
+        {
+          "text": "나결혼할 사람 있다고 했잖아",
+          "confidence": 0.918,
+          "text_ar": "ألم أخبرك أن لدي شخصاً سأتزوجه؟"
+        },
+        {
+          "text": "을",
+          "confidence": 0.692,
           "text_ar": ""
         }
       ]
@@ -416,15 +963,51 @@
     {
       "page": 57,
       "image_id": 57,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "어?",
+          "confidence": 1.0,
+          "text_ar": "ها؟"
+        },
+        {
+          "text": "안에다가 하면 어떡해",
+          "confidence": 0.961,
+          "text_ar": "ماذا تفعلين بالقذف في الداخل؟"
+        },
+        {
+          "text": "KN",
+          "confidence": 0.633,
+          "text_ar": ""
+        },
+        {
+          "text": "LuM",
+          "confidence": 0.46,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 58,
       "image_id": 58,
       "sentences": [
         {
-          "text": "FL 会70.？",
-          "confidence": 0.288,
+          "text": "어째서 논 리부트적인 상황이 일어나고 있는 것이지?",
+          "confidence": 0.987,
+          "text_ar": "لماذا يحدث هذا الوضع غير المنطقي؟"
+        },
+        {
+          "text": "누나. 무슨 얘기야?",
+          "confidence": 0.958,
+          "text_ar": "أختي، عن ماذا تتحدثين؟"
+        },
+        {
+          "text": "안에다가 하는 건우리, 자, 자주 했었잖아? =",
+          "confidence": 0.554,
+          "text_ar": "ألم نكن نفعلها نحن الاثنين في الداخل مراراً وتكراراً؟"
+        },
+        {
+          "text": "안철",
+          "confidence": 0.769,
           "text_ar": ""
         }
       ]
@@ -434,8 +1017,23 @@
       "image_id": 59,
       "sentences": [
         {
-          "text": "TOON 无人",
-          "confidence": 0.155,
+          "text": "누나랑 결혼할 사람은 나고?",
+          "confidence": 0.985,
+          "text_ar": "ألسنا نحن من سيتزوج بعضنا يا أختي؟"
+        },
+        {
+          "text": "미쳤어? 내가너랑왜 결혼해?",
+          "confidence": 0.994,
+          "text_ar": "هل جننتِ؟ لماذا قد أتزوجكِ؟"
+        },
+        {
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.826,
+          "text_ar": ""
+        },
+        {
+          "text": "2K",
+          "confidence": 0.393,
           "text_ar": ""
         }
       ]
@@ -445,8 +1043,18 @@
       "image_id": 60,
       "sentences": [
         {
-          "text": "TOON X 人",
-          "confidence": 0.068,
+          "text": "TOON 뉴엑스문",
+          "confidence": 0.892,
+          "text_ar": ""
+        },
+        {
+          "text": "C A",
+          "confidence": 0.18,
+          "text_ar": ""
+        },
+        {
+          "text": "H –",
+          "confidence": 0.122,
           "text_ar": ""
         }
       ]
@@ -456,8 +1064,13 @@
       "image_id": 61,
       "sentences": [
         {
-          "text": "TOON 文 人",
-          "confidence": 0.102,
+          "text": "설마",
+          "confidence": 1.0,
+          "text_ar": "المستحيل"
+        },
+        {
+          "text": "TOON 뉴엑스트",
+          "confidence": 0.935,
           "text_ar": ""
         }
       ]
@@ -467,24 +1080,55 @@
       "image_id": 62,
       "sentences": [
         {
-          "text": "OK OF",
-          "confidence": 0.543,
+          "text": "어제 무슨 일이 있었어?",
+          "confidence": 0.915,
+          "text_ar": "ماذا حدث بالأمس؟"
+        },
+        {
+          "text": "O O",
+          "confidence": 0.442,
           "text_ar": ""
+        },
+        {
+          "text": "하! 네가 나 덮쳤잖아. 기억 안나?",
+          "confidence": 0.897,
+          "text_ar": "هاه! أنتِ من هاجمتني ألا تذكرين؟"
         }
       ]
     },
     {
       "page": 63,
       "image_id": 63,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "적",
+          "confidence": 0.403,
+          "text_ar": ""
+        },
+        {
+          "text": "FAL가rL 그IHㄷ ZOU",
+          "confidence": 0.608,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 64,
       "image_id": 64,
       "sentences": [
         {
-          "text": "H TOON 2 导A 80 …",
-          "confidence": 0.045,
+          "text": "돌아겠나.리루드 진으로.",
+          "confidence": 0.745,
+          "text_ar": "سأجن، هل عاد الزمن للوراء؟"
+        },
+        {
+          "text": "ajlo",
+          "confidence": 0.382,
+          "text_ar": ""
+        },
+        {
+          "text": "2 TOON 뉴엑스 8S •••",
+          "confidence": 0.244,
           "text_ar": ""
         }
       ]
@@ -494,13 +1138,23 @@
       "image_id": 65,
       "sentences": [
         {
-          "text": "TOON",
-          "confidence": 0.985,
+          "text": "다음화에계속",
+          "confidence": 1.0,
+          "text_ar": "يتبع في الفصل القادم"
+        },
+        {
+          "text": "원작오곡전도사 각색 인간사료 그림위린 채색삼찌",
+          "confidence": 0.904,
+          "text_ar": "القصة الأصلية: أوغوك جيونسا، الإعداد: إنسان ساريو، الرسم: وي-رين، التلوين: سام-جي"
+        },
+        {
+          "text": "TOON 뉴액스트",
+          "confidence": 0.849,
           "text_ar": ""
         },
         {
-          "text": "THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.COM",
-          "confidence": 0.957,
+          "text": "THANKS FOR VISITING AND READING MANGA - MANHUA - MANHWA AT MANGA18FX.C0M",
+          "confidence": 0.975,
           "text_ar": ""
         }
       ]
@@ -508,15 +1162,26 @@
     {
       "page": 66,
       "image_id": 66,
-      "sentences": []
+      "sentences": [
+        {
+          "text": "NGS",
+          "confidence": 0.408,
+          "text_ar": ""
+        }
+      ]
     },
     {
       "page": 67,
       "image_id": 67,
       "sentences": [
         {
-          "text": "吓意 t.w",
-          "confidence": 0.354,
+          "text": "열아효 하다 te..",
+          "confidence": 0.6,
+          "text_ar": ""
+        },
+        {
+          "text": "I",
+          "confidence": 0.314,
           "text_ar": ""
         }
       ]
