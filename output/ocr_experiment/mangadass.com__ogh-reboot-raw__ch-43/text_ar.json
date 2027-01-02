@@ -1,0 +1,522 @@
+{
+  "manga_id": "mangadass.com__ogh-reboot-raw",
+  "chapter_num": "43",
+  "manga_title": "Ogh Reboot Raw",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": []
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "jHA-RIN",
+          "confidence": 0.864,
+          "text_ar": "ها-رين"
+        },
+        {
+          "text": "ME VENGO..!!!",
+          "confidence": 0.9,
+          "text_ar": "أنا أوشك على الانقذاف...!!!"
+        },
+        {
+          "text": "YOIOIN H",
+          "confidence": 0.401,
+          "text_ar": "آه"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "AH...ESTA MUY CALIENTE.",
+          "confidence": 0.837,
+          "text_ar": "آه... إنه ساخن جداً."
+        },
+        {
+          "text": "ACTUASTE BIEN, HARIN.",
+          "confidence": 0.978,
+          "text_ar": "لقد أديتِ بشكل جيد، ها-رين."
+        },
+        {
+          "text": "wuo 8a",
+          "confidence": 0.181,
+          "text_ar": "آه"
+        },
+        {
+          "text": "who",
+          "confidence": 0.571,
+          "text_ar": "آه"
+        },
+        {
+          "text": "we",
+          "confidence": 0.649,
+          "text_ar": "آه"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "YO910",
+          "confidence": 0.689,
+          "text_ar": "آه"
+        },
+        {
+          "text": "m。 wvm",
+          "confidence": 0.33,
+          "text_ar": "آه"
+        },
+        {
+          "text": "有 MMNO 飞 7 . ) MNO",
+          "confidence": 0.149,
+          "text_ar": "آه"
+        },
+        {
+          "text": "ERA ACTUACIN... Y YO QUE...",
+          "confidence": 0.846,
+          "text_ar": "أكان تمثيلاً حقاً... وماذا عني أنا...؟"
+        },
+        {
+          "text": "DE AHORA EN ADELANTE,YO SOY TU ESPOSO. CENTENDIDO?",
+          "confidence": 0.941,
+          "text_ar": "من الآن فصاعداً، أنا زوجك. أفهِمتِ؟"
+        },
+        {
+          "text": "Siv A SEORIN TAMBIEN LE VA A GUSTAR SU NUEVO PAPA...",
+          "confidence": 0.87,
+          "text_ar": "أتمنى أن يعجب سيرين أيضاً والدها الجديد..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "AHORAQUE SOMOS ESPOSOS, DEBERiAMOS USAR LA CAMA MATRIMONIAL, CNO?",
+          "confidence": 0.799,
+          "text_ar": "بما أننا زوجان الآن، أليس جديراً بنا استخدام سرير الزوجية؟"
+        },
+        {
+          "text": "TOON Y",
+          "confidence": 0.173,
+          "text_ar": "نحر"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [
+        {
+          "text": "AH.. AHi....",
+          "confidence": 0.725,
+          "text_ar": "آه.. هناك...."
+        },
+        {
+          "text": "iPOR QUE? CHAY ALGUN PROBLEMA?",
+          "confidence": 0.902,
+          "text_ar": "لماذا؟ أهناك مشكلة ما؟"
+        },
+        {
+          "text": "AH,NO... USALO...",
+          "confidence": 0.894,
+          "text_ar": "آه، لا... استمر في استخدامه..."
+        },
+        {
+          "text": "TOON",
+          "confidence": 0.982,
+          "text_ar": "إدخال"
+        },
+        {
+          "text": "METELO RAPIDO, CARINO",
+          "confidence": 0.982,
+          "text_ar": "ادفعه بسرعة، يا حبيبي"
+        },
+        {
+          "text": "TOON N 王",
+          "confidence": 0.15,
+          "text_ar": "إدخال"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "Soo",
+          "confidence": 0.214,
+          "text_ar": "آه"
+        },
+        {
+          "text": "TOON S",
+          "confidence": 0.203,
+          "text_ar": "إدخال"
+        },
+        {
+          "text": "QUE RICO.TU CONO ESTA RIQUiSIMO.",
+          "confidence": 0.885,
+          "text_ar": "يا لها من لذة. جسدك لذيذ للغاية."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "ME ESTUVISTE SEDUCIENDO DESDE QUE VINISTEA ARREGLAR LA TUBERiA.iRYU HA-RIN!",
+          "confidence": 0.894,
+          "text_ar": "لقد كنتَ تغويني منذ أن أتيتَ لإصلاح الأنابيب، أيها اللعين ريو ها-رين!"
+        },
+        {
+          "text": "EL QUE ME SEDUJO FUE USTED,CARINO. ME SEDUJO CON SU PENE DE PRiNCIPE...",
+          "confidence": 0.898,
+          "text_ar": "بل أنتَ من غويتني، يا حبيبي. غويتني بذكورة أميرك..."
+        },
+        {
+          "text": "iiTE ATREVES ACULPARA MI PENE?!",
+          "confidence": 0.887,
+          "text_ar": "أَتجرؤين على اتهام رجولتي؟!"
+        },
+        {
+          "text": "iLO HICE PORQUE ME ENCANTA SU PENE!",
+          "confidence": 0.967,
+          "text_ar": "فعلتُ ذلك لأنني أعشق رجولتك!"
+        },
+        {
+          "text": "iiLO HICE \"PORQUE QUERiA SEGUIR QUERiASEGUTR TENIENDO SEXO!!",
+          "confidence": 0.9,
+          "text_ar": "فعلتُ ذلك \"لأنني أرغب في الاستمرار بممارسة الجنس!!\""
+        },
+        {
+          "text": "NO",
+          "confidence": 0.874,
+          "text_ar": "لا"
+        },
+        {
+          "text": "iTE VOY A SEGUIR DANDO SEXO! jCORRETE CON MI PENE DE PRINCIPE PERVERTIDO!",
+          "confidence": 0.899,
+          "text_ar": "سأستمر في إمتاعك! أفرغ شحنتك داخل رجولتي المتميزة!"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "ME VENGO. ME VENGO DENTRO.",
+          "confidence": 0.945,
+          "text_ar": "سأقذف. سأقذف داخلك."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": []
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "HAA... CARINO...",
+          "confidence": 0.91,
+          "text_ar": "هاه... يا حبيبي..."
+        },
+        {
+          "text": "AY...QUÉ PENA,SE SALIO TODO.",
+          "confidence": 0.811,
+          "text_ar": "آه... يا للأسف، لقد خرج كل شيء."
+        },
+        {
+          "text": "iYA TERMINASTE?",
+          "confidence": 0.744,
+          "text_ar": "أقد انتهيتِ؟"
+        },
+        {
+          "text": "NO.",
+          "confidence": 0.972,
+          "text_ar": "لا."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "CARINO, TODAVA FALTA MAS... iVERDAD?",
+          "confidence": 0.9,
+          "text_ar": "يا حبيبي، ما زال هناك المزيد... أليس كذلك؟"
+        },
+        {
+          "text": "HM",
+          "confidence": 0.334,
+          "text_ar": "همم"
+        },
+        {
+          "text": "POR SUPUESTO.",
+          "confidence": 0.992,
+          "text_ar": "بالتأكيد."
+        },
+        {
+          "text": "ESTA VEZ Tú ACUESTATE.",
+          "confidence": 0.866,
+          "text_ar": "هذه المرة استلقِ أنتَ."
+        },
+        {
+          "text": "LLENAME POR DENTRO",
+          "confidence": 0.98,
+          "text_ar": "املأني من الداخل"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [
+        {
+          "text": "TU CONO ESTA DELICIOSO, HA-RIN.",
+          "confidence": 0.916,
+          "text_ar": "جسدك لذيذ جداً، ها-رين."
+        },
+        {
+          "text": "A ME ENCANTA DEMASIADO TU CONO...",
+          "confidence": 0.75,
+          "text_ar": "أنا أعشق جسدك بلا حدود..."
+        },
+        {
+          "text": "Yo",
+          "confidence": 0.389,
+          "text_ar": "أنا"
+        },
+        {
+          "text": "iQUE PENE NO ODIA UN CONO?",
+          "confidence": 0.818,
+          "text_ar": "أي ذكر لا يشتهي جسداً مثيرآ؟"
+        },
+        {
+          "text": "AAH...HAY PENES QUE LOS ODIAN... Y TAMBIEN HAY PENES QUE NO PUEDEN PENETRAR.",
+          "confidence": 0.917,
+          "text_ar": "آه... هناك ذكور يكرهونها... وهناك أيضاً ذكور عاجزون عن الإيلاج."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "jYO TE LODOY TODO!",
+          "confidence": 0.782,
+          "text_ar": "أنا أمنحك إياها كلها!"
+        },
+        {
+          "text": "OH...ME ENCANTA.ME ENCANTA TU PENE QUE ME LO DA TODO.",
+          "confidence": 0.863,
+          "text_ar": "أوه... هذا رائع. أنا أعشق رجولتك التي تمنحني كل شيء."
+        },
+        {
+          "text": "ES DIFERENTE A LOS HOMBRES FALSOSDE CUERPO PEQUENO Y PENE CHICO",
+          "confidence": 0.935,
+          "text_ar": "أنت مختلف تماماً عن الرجال المزيفين ذوي الأجساد الضعيفة والذكورة الضئيلة"
+        },
+        {
+          "text": "Tu Si ERES UN HOMBRE DE VERDAD",
+          "confidence": 0.78,
+          "text_ar": "أنت حقاً رجل حقيقي"
+        },
+        {
+          "text": "ME VENGO DENTRO, HA-RIN.",
+          "confidence": 0.95,
+          "text_ar": "سأقذف داخلك، ها-رين."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "iAH..!TU, ERES INCREIBLE",
+          "confidence": 0.697,
+          "text_ar": "آه..! أنت، مذهل حقاً"
+        },
+        {
+          "text": "AHi... AHi SE SIENTE BIEN",
+          "confidence": 0.793,
+          "text_ar": "هناك... هناك الشعور رائع"
+        },
+        {
+          "text": "ME VENGO...",
+          "confidence": 0.959,
+          "text_ar": "أنا أقذف..."
+        },
+        {
+          "text": "ME VENGO EN TU CONO",
+          "confidence": 0.908,
+          "text_ar": "أقذف داخل جسدك"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.989,
+          "text_ar": "إدخال"
+        },
+        {
+          "text": "Aa A 自 −",
+          "confidence": 0.155,
+          "text_ar": "آه"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": [
+        {
+          "text": "otot M",
+          "confidence": 0.676,
+          "text_ar": "آه"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": "iCoMO ES QUE UN HOMBRE TAN GENIAL COMO TU ERA MI VECINO?",
+          "confidence": 0.812,
+          "text_ar": "كيف لرجل رائع مثلك أن يكون جاري؟"
+        },
+        {
+          "text": "iNO SERA QUE TE EMPEZASTE A ENCARINAR DESPUES DE HACERLO?",
+          "confidence": 0.897,
+          "text_ar": "ألا يعود السبب إلى تعلقك بي أكثر بعد ممارسة الحب؟"
+        },
+        {
+          "text": "ES CIERTO, TU ME ENSENASTE TODO SOBRE MI CUERPO POR PRIMERA VEZ...",
+          "confidence": 0.913,
+          "text_ar": "هذا صحيح، لقد علمتني كل شيء عن جسدي للمرة الأولى..."
+        },
+        {
+          "text": "ERES EL QUE MAS ME GUSTA.",
+          "confidence": 0.943,
+          "text_ar": "أنت الشخص المفضل لدي."
+        },
+        {
+          "text": "iVASA SEGUIR PONIENDOME CACHONDO?",
+          "confidence": 0.861,
+          "text_ar": "هل ستستمر في إشعال رغبتي؟"
+        },
+        {
+          "text": "TOON 人是",
+          "confidence": 0.542,
+          "text_ar": "إدخال"
+        },
+        {
+          "text": "CASTIGA MI CONO",
+          "confidence": 0.94,
+          "text_ar": "أشبع رغبتي"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [
+        {
+          "text": "CENTONCES PUEDO VENIRME DENTRO DE TI CUANTAS VECES QUIERA?",
+          "confidence": 0.931,
+          "text_ar": "إذن هل يمكنني القذف داخلك كمما شئت؟"
+        },
+        {
+          "text": "sivsi, PORQUE TU ESPOSA ES QUIEN SE HACE CARGO DE TU PENE",
+          "confidence": 0.923,
+          "text_ar": "نعم نعم، لأن زوجتك هي من تتولى أمر رجولتك"
+        },
+        {
+          "text": "TE AMO, TE AMO... CARINO.",
+          "confidence": 0.891,
+          "text_ar": "أحبك، أحبك... يا حبيبي."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": [
+        {
+          "text": "TOON 福 排山",
+          "confidence": 0.072,
+          "text_ar": "إدخال"
+        },
+        {
+          "text": "TU,ERES... HA,HAA...",
+          "confidence": 0.909,
+          "text_ar": "أنت، حقاً... ها، هاه..."
+        },
+        {
+          "text": "CONTINUARA EN EL PROXIMO EPISODIO",
+          "confidence": 0.93,
+          "text_ar": "يتبع في الفصل القادم"
+        },
+        {
+          "text": "MANGA &MANHWA &MANHUA INENGLISH FREE AT",
+          "confidence": 0.948,
+          "text_ar": "مانغا ومانهوا ومانها بالإنجليزية مجاناً على"
+        },
+        {
+          "text": "MANGADASS.COM",
+          "confidence": 0.983,
+          "text_ar": "MANGADASS.COM"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": []
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": [
+        {
+          "text": "吓意 t.w",
+          "confidence": 0.354,
+          "text_ar": "آه"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": []
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": []
+    }
+  ]
+}
