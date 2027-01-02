@@ -1,0 +1,551 @@
+{
+  "manga_id": "mangadass.com__ogh-reboot-raw",
+  "chapter_num": "45",
+  "manga_title": "Ogh Reboot Raw",
+  "translation_model": "gemini-3.5-flash-lite",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": []
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "newxtoon5.com . 0",
+          "confidence": 0.387,
+          "text_ar": ""
+        },
+        {
+          "text": "OH OH",
+          "confidence": 0.46,
+          "text_ar": "أه! أه!"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [
+        {
+          "text": "典 人是",
+          "confidence": 0.187,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": []
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": []
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": []
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "TOON 打",
+          "confidence": 0.224,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "从 of 。",
+          "confidence": 0.058,
+          "text_ar": ""
+        },
+        {
+          "text": "TOON",
+          "confidence": 0.97,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": []
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": []
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [
+        {
+          "text": "TOON X",
+          "confidence": 0.395,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": []
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": []
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": []
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "w WO",
+          "confidence": 0.401,
+          "text_ar": "وه!"
+        },
+        {
+          "text": "hwoo V",
+          "confidence": 0.097,
+          "text_ar": "فوش...!"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": []
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": []
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [
+        {
+          "text": ". OF",
+          "confidence": 0.564,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": []
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": []
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": [
+        {
+          "text": "TOON X 叫人是 A",
+          "confidence": 0.286,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": []
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": []
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.972,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_id": 25,
+      "sentences": []
+    },
+    {
+      "page": 26,
+      "image_id": 26,
+      "sentences": []
+    },
+    {
+      "page": 27,
+      "image_id": 27,
+      "sentences": []
+    },
+    {
+      "page": 28,
+      "image_id": 28,
+      "sentences": []
+    },
+    {
+      "page": 29,
+      "image_id": 29,
+      "sentences": []
+    },
+    {
+      "page": 30,
+      "image_id": 30,
+      "sentences": []
+    },
+    {
+      "page": 31,
+      "image_id": 31,
+      "sentences": []
+    },
+    {
+      "page": 32,
+      "image_id": 32,
+      "sentences": []
+    },
+    {
+      "page": 33,
+      "image_id": 33,
+      "sentences": []
+    },
+    {
+      "page": 34,
+      "image_id": 34,
+      "sentences": []
+    },
+    {
+      "page": 35,
+      "image_id": 35,
+      "sentences": []
+    },
+    {
+      "page": 36,
+      "image_id": 36,
+      "sentences": []
+    },
+    {
+      "page": 37,
+      "image_id": 37,
+      "sentences": []
+    },
+    {
+      "page": 38,
+      "image_id": 38,
+      "sentences": []
+    },
+    {
+      "page": 39,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "YONA ON A! YOF",
+          "confidence": 0.438,
+          "text_ar": "يونا!"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image_id": 40,
+      "sentences": []
+    },
+    {
+      "page": 41,
+      "image_id": 41,
+      "sentences": []
+    },
+    {
+      "page": 42,
+      "image_id": 42,
+      "sentences": []
+    },
+    {
+      "page": 43,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "OF.!!",
+          "confidence": 0.614,
+          "text_ar": "آه..!!"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image_id": 44,
+      "sentences": [
+        {
+          "text": "ON",
+          "confidence": 0.623,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image_id": 45,
+      "sentences": []
+    },
+    {
+      "page": 46,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "TOON 天 人是",
+          "confidence": 0.183,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "image_id": 47,
+      "sentences": []
+    },
+    {
+      "page": 48,
+      "image_id": 48,
+      "sentences": [
+        {
+          "text": "TOON ＃鸣人是",
+          "confidence": 0.455,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "image_id": 49,
+      "sentences": []
+    },
+    {
+      "page": 50,
+      "image_id": 50,
+      "sentences": []
+    },
+    {
+      "page": 51,
+      "image_id": 51,
+      "sentences": []
+    },
+    {
+      "page": 52,
+      "image_id": 52,
+      "sentences": []
+    },
+    {
+      "page": 53,
+      "image_id": 53,
+      "sentences": [
+        {
+          "text": "OH. ス…!!",
+          "confidence": 0.651,
+          "text_ar": "أه...!"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "image_id": 54,
+      "sentences": []
+    },
+    {
+      "page": 55,
+      "image_id": 55,
+      "sentences": []
+    },
+    {
+      "page": 56,
+      "image_id": 56,
+      "sentences": []
+    },
+    {
+      "page": 57,
+      "image_id": 57,
+      "sentences": [
+        {
+          "text": "TOON Y 打人是",
+          "confidence": 0.195,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "image_id": 58,
+      "sentences": []
+    },
+    {
+      "page": 59,
+      "image_id": 59,
+      "sentences": []
+    },
+    {
+      "page": 60,
+      "image_id": 60,
+      "sentences": []
+    },
+    {
+      "page": 61,
+      "image_id": 61,
+      "sentences": []
+    },
+    {
+      "page": 62,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "OH",
+          "confidence": 0.626,
+          "text_ar": "أه"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "image_id": 63,
+      "sentences": [
+        {
+          "text": "On W",
+          "confidence": 0.336,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "image_id": 64,
+      "sentences": []
+    },
+    {
+      "page": 65,
+      "image_id": 65,
+      "sentences": []
+    },
+    {
+      "page": 66,
+      "image_id": 66,
+      "sentences": []
+    },
+    {
+      "page": 67,
+      "image_id": 67,
+      "sentences": [
+        {
+          "text": "$$\\frac{} {}$",
+          "confidence": 0.681,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "image_id": 68,
+      "sentences": [
+        {
+          "text": "o OH ooo",
+          "confidence": 0.215,
+          "text_ar": "أوه... أوه!"
+        }
+      ]
+    },
+    {
+      "page": 69,
+      "image_id": 69,
+      "sentences": []
+    },
+    {
+      "page": 70,
+      "image_id": 70,
+      "sentences": [
+        {
+          "text": "0！ Or01 μFス!",
+          "confidence": 0.55,
+          "text_ar": "أه!"
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "image_id": 71,
+      "sentences": []
+    },
+    {
+      "page": 72,
+      "image_id": 72,
+      "sentences": []
+    },
+    {
+      "page": 73,
+      "image_id": 73,
+      "sentences": [
+        {
+          "text": "\\， 金 TOON",
+          "confidence": 0.07,
+          "text_ar": ""
+        },
+        {
+          "text": "MANGA &MANHWA &MANHUA INENGLISHFREEAT MANGADASS.COM",
+          "confidence": 0.96,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "image_id": 74,
+      "sentences": []
+    },
+    {
+      "page": 75,
+      "image_id": 75,
+      "sentences": [
+        {
+          "text": "吓意 t.w",
+          "confidence": 0.354,
+          "text_ar": ""
+        }
+      ]
+    },
+    {
+      "page": 76,
+      "image_id": 76,
+      "sentences": []
+    },
+    {
+      "page": 77,
+      "image_id": 77,
+      "sentences": []
+    }
+  ]
+}
