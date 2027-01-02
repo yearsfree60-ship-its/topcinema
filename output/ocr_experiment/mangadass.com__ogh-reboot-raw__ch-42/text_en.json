@@ -1,0 +1,705 @@
+{
+  "original_bytes": 9627127,
+  "compressed_bytes": 3226878,
+  "manga_id": "mangadass.com__ogh-reboot-raw",
+  "chapter_num": "42",
+  "source_url": "https://mangadass.com/manga/ogh-reboot-raw/chapter-42",
+  "chapter_slug": "mangadass.com__ogh-reboot-raw__ch-42",
+  "manga_title": "Ogh Reboot Raw",
+  "page_layout": "webtoon",
+  "text": "Page 001\n\nPage 002\n002-1. MANGA18FX.COM\n002-2. Read Manga Online in English Free!\n002-3. newxtoon5.com\n\nPage 003\n\nPage 004\n004-1. OK\n\nPage 005\n005-1. TOON '\n\nPage 006\n\nPage 007\n007-1. TOON 上\n007-2. ユ. 早会.！\n\nPage 008\n008-1. TOON 天\n\nPage 009\n009-1. 爸 希蕾\n009-2. TOON 爱\n\nPage 010\n010-1. ？ N w。 m uo\n\nPage 011\n\nPage 012\n012-1. OON\n\nPage 013\n\nPage 014\n014-1. TOON 生\n\nPage 015\n015-1. 24 TOON 文\n\nPage 016\n\nPage 017\n\nPage 018\n\nPage 019\n\nPage 020\n\nPage 021\n\nPage 022\n\nPage 023\n\nPage 024\n\nPage 025\n\nPage 026\n\nPage 027\n\nPage 028\n\nPage 029\n\nPage 030\n030-1. Yoo w\n030-2. yo\n\nPage 031\n\nPage 032\n032-1. do\n\nPage 033\n\nPage 034\n\nPage 035\n\nPage 036\n036-1. OH\n\nPage 037\n037-1. 人E スト8トス1 0r or\n\nPage 038\n038-1. TOON X\n\nPage 039\n039-1. TOON 美\n039-2. do\n\nPage 040\n040-1. bro 015H ス2\n040-2. I\n\nPage 041\n\nPage 042\n042-1. TOON X\n\nPage 043\n043-1. TOON 叫人是\n\nPage 044\n\nPage 045\n\nPage 046\n046-1. TOON 发 人是 HOK tol. .\n\nPage 047\n047-1. TOON\n047-2. 吾 OF\n\nPage 048\n\nPage 049\n049-1. 0510r5… 01H1,01H\n\nPage 050\n050-1. $\\$\\ac}{$ ス台スト 分\n\nPage 051\n051-1. 2 2Fス1丛27!\n\nPage 052\n052-1. GH从10\n\nPage 053\n\nPage 054\n054-1. 2，スF. GUHM1.01H 01201..\n\nPage 055\n\nPage 056\n056-1. 。 4 YOHO a\n\nPage 057\n\nPage 058\n\nPage 059\n059-1. 不后，不后101 μF\n\nPage 060\n\nPage 061\n\nPage 062\n062-1. 7 GHHM1. D\n062-2. R 打 。 天 3\n\nPage 063\n\nPage 064\n064-1. 福 人 k 人\n\nPage 065\n\nPage 066\n066-1. 双 礼 人是\n066-2. THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.COM\n\nPage 067\n\nPage 068\n068-1. 吓意 t.w\n\nPage 069\n\nPage 070",
+  "pages": [
+    {
+      "page": 1,
+      "image_id": 1,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 2,
+      "image_id": 2,
+      "sentences": [
+        {
+          "text": "MANGA18FX.COM",
+          "confidence": 0.984
+        },
+        {
+          "text": "Read Manga Online in English Free!",
+          "confidence": 0.98
+        },
+        {
+          "text": "newxtoon5.com",
+          "confidence": 0.997
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 3,
+      "image_id": 3,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 4,
+      "image_id": 4,
+      "sentences": [
+        {
+          "text": "OK",
+          "confidence": 0.61
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 5,
+      "image_id": 5,
+      "sentences": [
+        {
+          "text": "TOON '",
+          "confidence": 0.09
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 6,
+      "image_id": 6,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 7,
+      "image_id": 7,
+      "sentences": [
+        {
+          "text": "TOON 上",
+          "confidence": 0.212
+        },
+        {
+          "text": "ユ. 早会.！",
+          "confidence": 0.614
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 8,
+      "image_id": 8,
+      "sentences": [
+        {
+          "text": "TOON 天",
+          "confidence": 0.257
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 9,
+      "image_id": 9,
+      "sentences": [
+        {
+          "text": "爸 希蕾",
+          "confidence": 0.141
+        },
+        {
+          "text": "TOON 爱",
+          "confidence": 0.114
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 10,
+      "image_id": 10,
+      "sentences": [
+        {
+          "text": "？ N w。 m uo",
+          "confidence": 0.347
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 11,
+      "image_id": 11,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 12,
+      "image_id": 12,
+      "sentences": [
+        {
+          "text": "OON",
+          "confidence": 0.977
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 13,
+      "image_id": 13,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 14,
+      "image_id": 14,
+      "sentences": [
+        {
+          "text": "TOON 生",
+          "confidence": 0.439
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 15,
+      "image_id": 15,
+      "sentences": [
+        {
+          "text": "24 TOON 文",
+          "confidence": 0.241
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 16,
+      "image_id": 16,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 17,
+      "image_id": 17,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 18,
+      "image_id": 18,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 19,
+      "image_id": 19,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 20,
+      "image_id": 20,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 21,
+      "image_id": 21,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 22,
+      "image_id": 22,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 23,
+      "image_id": 23,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 24,
+      "image_id": 24,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 25,
+      "image_id": 25,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 26,
+      "image_id": 26,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 27,
+      "image_id": 27,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 28,
+      "image_id": 28,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 29,
+      "image_id": 29,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 30,
+      "image_id": 30,
+      "sentences": [
+        {
+          "text": "Yoo w",
+          "confidence": 0.155
+        },
+        {
+          "text": "yo",
+          "confidence": 0.43
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 31,
+      "image_id": 31,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 32,
+      "image_id": 32,
+      "sentences": [
+        {
+          "text": "do",
+          "confidence": 0.373
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 33,
+      "image_id": 33,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 34,
+      "image_id": 34,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 35,
+      "image_id": 35,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 36,
+      "image_id": 36,
+      "sentences": [
+        {
+          "text": "OH",
+          "confidence": 0.709
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 37,
+      "image_id": 37,
+      "sentences": [
+        {
+          "text": "人E スト8トス1 0r or",
+          "confidence": 0.394
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 38,
+      "image_id": 38,
+      "sentences": [
+        {
+          "text": "TOON X",
+          "confidence": 0.104
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 39,
+      "image_id": 39,
+      "sentences": [
+        {
+          "text": "TOON 美",
+          "confidence": 0.119
+        },
+        {
+          "text": "do",
+          "confidence": 0.24
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 40,
+      "image_id": 40,
+      "sentences": [
+        {
+          "text": "bro 015H ス2",
+          "confidence": 0.531
+        },
+        {
+          "text": "I",
+          "confidence": 0.12
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 41,
+      "image_id": 41,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 42,
+      "image_id": 42,
+      "sentences": [
+        {
+          "text": "TOON X",
+          "confidence": 0.049
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 43,
+      "image_id": 43,
+      "sentences": [
+        {
+          "text": "TOON 叫人是",
+          "confidence": 0.564
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 44,
+      "image_id": 44,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 45,
+      "image_id": 45,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 46,
+      "image_id": 46,
+      "sentences": [
+        {
+          "text": "TOON 发 人是 HOK tol. .",
+          "confidence": 0.046
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 47,
+      "image_id": 47,
+      "sentences": [
+        {
+          "text": "TOON",
+          "confidence": 0.947
+        },
+        {
+          "text": "吾 OF",
+          "confidence": 0.107
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 48,
+      "image_id": 48,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 49,
+      "image_id": 49,
+      "sentences": [
+        {
+          "text": "0510r5… 01H1,01H",
+          "confidence": 0.53
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 50,
+      "image_id": 50,
+      "sentences": [
+        {
+          "text": "$\\$\\ac}{$ ス台スト 分",
+          "confidence": 0.394
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 51,
+      "image_id": 51,
+      "sentences": [
+        {
+          "text": "2 2Fス1丛27!",
+          "confidence": 0.27
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 52,
+      "image_id": 52,
+      "sentences": [
+        {
+          "text": "GH从10",
+          "confidence": 0.38
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 53,
+      "image_id": 53,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 54,
+      "image_id": 54,
+      "sentences": [
+        {
+          "text": "2，スF. GUHM1.01H 01201..",
+          "confidence": 0.455
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 55,
+      "image_id": 55,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 56,
+      "image_id": 56,
+      "sentences": [
+        {
+          "text": "。 4 YOHO a",
+          "confidence": 0.102
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 57,
+      "image_id": 57,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 58,
+      "image_id": 58,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 59,
+      "image_id": 59,
+      "sentences": [
+        {
+          "text": "不后，不后101 μF",
+          "confidence": 0.322
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 60,
+      "image_id": 60,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 61,
+      "image_id": 61,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 62,
+      "image_id": 62,
+      "sentences": [
+        {
+          "text": "7 GHHM1. D",
+          "confidence": 0.099
+        },
+        {
+          "text": "R 打 。 天 3",
+          "confidence": 0.072
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 63,
+      "image_id": 63,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 64,
+      "image_id": 64,
+      "sentences": [
+        {
+          "text": "福 人 k 人",
+          "confidence": 0.053
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 65,
+      "image_id": 65,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 66,
+      "image_id": 66,
+      "sentences": [
+        {
+          "text": "双 礼 人是",
+          "confidence": 0.483
+        },
+        {
+          "text": "THANKS FOR VISITING AND READING MANGA-MANHUA -MANHWA AT MANGA18FX.COM",
+          "confidence": 0.946
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 67,
+      "image_id": 67,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 68,
+      "image_id": 68,
+      "sentences": [
+        {
+          "text": "吓意 t.w",
+          "confidence": 0.354
+        }
+      ],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 69,
+      "image_id": 69,
+      "sentences": [],
+      "order_method": "webtoon"
+    },
+    {
+      "page": 70,
+      "image_id": 70,
+      "sentences": [],
+      "order_method": "webtoon"
+    }
+  ],
+  "image_paths": [
+    "mangadass.com__ogh-reboot-raw/ch-42/001.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/002.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/003.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/004.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/005.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/006.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/007.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/008.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/009.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/010.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/011.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/012.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/013.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/014.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/015.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/016.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/017.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/018.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/019.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/020.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/021.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/022.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/023.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/024.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/025.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/026.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/027.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/028.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/029.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/030.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/031.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/032.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/033.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/034.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/035.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/036.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/037.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/038.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/039.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/040.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/041.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/042.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/043.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/044.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/045.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/046.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/047.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/048.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/049.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/050.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/051.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/052.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/053.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/054.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/055.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/056.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/057.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/058.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/059.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/060.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/061.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/062.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/063.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/064.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/065.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/066.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/067.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/068.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/069.webp",
+    "mangadass.com__ogh-reboot-raw/ch-42/070.webp"
+  ]
+}
